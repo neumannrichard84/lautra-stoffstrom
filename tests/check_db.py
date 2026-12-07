@@ -77,6 +77,9 @@ if os.path.exists(f"{D}/wege.csv"):
             outs = {f["material_id"] for s_ in DS.values() if s_["prozess_id"] == p and s_["satz_typ"] == "masse" for f in by.get(s_["satz_id"], []) if f["richtung"] == "output"}
             if outs and r["hauptoutput"] not in outs: err.append(f"{wid} Schritt {r['schritt']}: {r['hauptoutput']} ist kein Output von {p}")
             if not outs: warn.append(f"{wid} Schritt {r['schritt']}: {p} hat keinen Massen-Satz")
+            sz = r.get("satz_id", "")
+            if sz and (sz not in DS or DS[sz]["prozess_id"] != p or DS[sz]["satz_typ"] != "masse"):
+                err.append(f"{wid} Schritt {r['schritt']}: satz_id {sz} ist kein Massen-Satz von {p}")
             if i > 0 and PR[p]["bezug_material"] != st[i-1]["hauptoutput"]: err.append(f"{wid} Schritt {r['schritt']}: Input {PR[p]['bezug_material']} passt nicht zu {st[i-1]['hauptoutput']}")
     print("Wege geprueft:", len(W))
 

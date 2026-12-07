@@ -15,3 +15,5 @@ jobs:
           python-version: "3.12"
       - name: Pruefung data/db
         run: python tests/check_db.py
+      - name: Pruefung Rechner
+        run: python tests/test_rechner.py
