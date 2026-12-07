@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Literatur und Lizenzdaten nie ins Repo
+*.pdf
+ecoinvent*/
+
+# Office-Sperr- und Temp-Dateien
+~$*
+*.tmp
+
+# AnyLogic-Laufdateien
+anylogic/**/*.log
+anylogic/**/database/
+
+# grosse GIS-Daten
+gis/**/*.tif
+gis/**/*.gpkg
