@@ -2,11 +2,8 @@ name: Datenbank pruefen
 
 on:
   push:
-    paths:
-      - "data/db/**"
-      - "tests/**"
-      - ".github/workflows/check-db.yml"
   pull_request:
+  workflow_dispatch:
 
 jobs:
   check:
