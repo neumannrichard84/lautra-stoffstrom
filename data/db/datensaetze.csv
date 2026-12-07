@@ -57,15 +57,20 @@ BDG_MUS18;Bio_Degumming;MUS18;masse;1 t Schwingfaser;U;;IT;Volltext;
 BDG_MAT24;Bio_Degumming;MAT24;masse;1 t Schwingfaser;L;;US;Volltext (Labor);40 Grad C, 3 d
 BDG_MAT24_H;Bio_Degumming;MAT24;hilfsstoff;1 t Schwingfaser;L;;US;Volltext (Labor);1 % Pektinase, 1000 mL je 20 g Faser
 HED_MUS18;Hecheln_degummt;MUS18;masse;1 t Schwingfaser_degummt;U;;IT;Volltext (Rest berechnet);Verluste nicht berichtet
+SWL_DIS11_E;Schwinglinie;DIS11;energie;1 t Roeststroh_parallel;U;;;Sekundaerquelle;nur Brechen + Schwingen, bei 1 t/h
+SWL_GC21_E;Schwinglinie;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;ohne Hecheln
+SWL_MEM25;Schwinglinie;MEM25;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Chanvre teille FR, Branchendurchschnitt, ohne Hecheln
+SWL_MEM25_LIN;Schwinglinie;MEM25;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Lin fibre, Schwingerei gesamt
+SWL_WUR23;Schwinglinie;WUR23;masse;1 t Roeststroh_parallel;I;;NL;Volltext;Abb. 24, Schwingen von 900 kg Roeststroh, Abfall als nicht zugeordnet
+SWL_VDW08;Schwinglinie;VDW08;masse;1 t Roeststroh_parallel;I;;HU;Volltext (Industriepraxis);Hanfschwingmaschine, Tab. 2, Basis 6480 kg Roeststroh
+SWL_GC21;Schwinglinie;GC21;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;"Tab. 1, Basis 6230 kg; nicht zugeordnet = Flakes 490 + inerte Reste 630 kg"
+SWL_ALL26;Schwinglinie;ALL26;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Environmental Footprint Guide, Schwingen
 FLG_GRE21_L;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;L;;FR;Volltext;Tab. 1, Labor
 FLG_GRE21_I;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Industrie, nur Langfaser berichtet
 FLG_PIN23;Flachslinie_gesamt;PIN23;masse;1 t Roeststroh_parallel;U;;FR;Volltext;Schaeben nicht berichtet
-FLG_MEM25;Flachslinie_gesamt;MEM25;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Branchendurchschnitt Chanvre teille FR | Langfaser = Schwingfaser, ohne Hecheln
 FLG_WUR23;Flachslinie_gesamt;WUR23;masse;1 t Roeststroh_parallel;I;;NL;Volltext;Abb. 24, Basis 900 kg Roeststroh | Rest = Abfall 0,078 + Hechelverlust 0,027
 FLG_GC21;Flachslinie_gesamt;GC21;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Tab. 1, Basis 6230 kg | nicht zugeordnet = Flakes 0,079 + inerte Reste 0,101
-FLG_DIS11_E;Flachslinie_gesamt;DIS11;energie;1 t Roeststroh_parallel;U;;;Sekundaerquelle;nur Brechen + Schwingen, bei 1 t/h
 FLG_DEB19_E;Flachslinie_gesamt;DEB19;energie;1 t Roeststroh_parallel;U;Flachs;;Volltext;
-FLG_GC21_E1;Flachslinie_gesamt;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;ohne Hecheln
 FLG_GC21_E2;Flachslinie_gesamt;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;mit Hecheln
 GFL_ATB08;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;;DE;Volltext;
 GFL_DEB19;Gesamtfaserlinie_Prallaufschluss;DEB19;masse;1 t Roeststroh_wirr;U;;DE;Volltext;Faser 0,30 = 0,24 technisch + 0,04 kurz + 0,02 superkurz

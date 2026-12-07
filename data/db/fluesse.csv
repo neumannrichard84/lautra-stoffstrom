@@ -163,6 +163,43 @@ BDG_MAT24_H;input;Enzym;0,5;;;t/t;10 g Enzym / 20 g Faser
 HED_MUS18;input;Schwingfaser_degummt;1;;;t/t;Bezug
 HED_MUS18;output;Langfaser;0,25;;;t/t;
 HED_MUS18;output;Kurzfaser_Werg;0,75;;;t/t;1 - 0,25
+SWL_DIS11_E;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_DIS11_E;input;Energie_unspez;120;;;kWh/t;
+SWL_GC21_E;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_GC21_E;input;Strom;116;;;kWh/t;723 kWh / 6,23 t
+SWL_MEM25;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_MEM25;output;Schwingfaser;0,18;;;t/t;
+SWL_MEM25;output;Kurzfaser_Werg;0,2;;;t/t;
+SWL_MEM25;output;Schaeben_roh;0,55;;;t/t;
+SWL_MEM25;output;Staub;0,075;0,05;0,1;t/t;Mitte der Spanne 0,05-0,10
+SWL_MEM25_LIN;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_MEM25_LIN;output;Schwingfaser;0,225;0,2;0,25;t/t;Mitte der Spanne 0,20-0,25
+SWL_MEM25_LIN;output;Kurzfaser_Werg;0,115;0,08;0,15;t/t;Mitte der Spanne 0,08-0,15
+SWL_MEM25_LIN;output;Schaeben_roh;0,475;0,45;0,5;t/t;Mitte der Spanne 0,45-0,50
+SWL_MEM25_LIN;output;Staub;0,1;;;t/t;
+SWL_MEM25_LIN;output;nicht_zugeordnet;0,085;;;t/t;1 - 0,225 - 0,115 - 0,475 - 0,10
+SWL_WUR23;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_WUR23;output;Schwingfaser;0,111;;;t/t;100 / 900
+SWL_WUR23;output;Kurzfaser_Werg;0,133;;;t/t;120 / 900
+SWL_WUR23;output;Schaeben_roh;0,678;;;t/t;610 / 900
+SWL_WUR23;output;nicht_zugeordnet;0,078;;;t/t;70 / 900
+SWL_VDW08;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_VDW08;output;Schwingfaser;0,09;;;t/t;583 / 6480
+SWL_VDW08;output;Kurzfaser_Werg;0,23;;;t/t;1490 / 6480
+SWL_VDW08;output;Schaeben_roh;0,4;;;t/t;2592 / 6480
+SWL_VDW08;output;nicht_zugeordnet;0,28;;;t/t;1 - 0,09 - 0,23 - 0,40
+SWL_GC21;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_GC21;output;Schwingfaser;0,236;;;t/t;1470 / 6230
+SWL_GC21;output;Kurzfaser_Werg;0,124;;;t/t;770 / 6230
+SWL_GC21;output;Samen;0,056;;;t/t;350 / 6230
+SWL_GC21;output;Schaeben_roh;0,404;;;t/t;2520 / 6230
+SWL_GC21;output;nicht_zugeordnet;0,18;;;t/t;(490 + 630) / 6230
+SWL_ALL26;input;Roeststroh_parallel;1;;;t/t;Bezug
+SWL_ALL26;output;Schwingfaser;0,22;;;t/t;
+SWL_ALL26;output;Kurzfaser_Werg;0,11;;;t/t;
+SWL_ALL26;output;Schaeben_roh;0,5;;;t/t;
+SWL_ALL26;output;Samen;0,05;;;t/t;
+SWL_ALL26;output;Staub;0,12;;;t/t;
 FLG_GRE21_L;input;Roeststroh_parallel;1;;;t/t;Bezug
 FLG_GRE21_L;output;Langfaser;0,181;;;t/t;
 FLG_GRE21_L;output;Kurzfaser_Werg;0,12;;;t/t;
@@ -175,11 +212,6 @@ FLG_PIN23;input;Roeststroh_parallel;1;;;t/t;Bezug
 FLG_PIN23;output;Langfaser;0,174;;;t/t;
 FLG_PIN23;output;Kurzfaser_Werg;0,198;;;t/t;
 FLG_PIN23;output;nicht_zugeordnet;0,628;;;t/t;1 - 0,174 - 0,198
-FLG_MEM25;input;Roeststroh_parallel;1;;;t/t;Bezug
-FLG_MEM25;output;Langfaser;0,18;;;t/t;
-FLG_MEM25;output;Kurzfaser_Werg;0,2;;;t/t;
-FLG_MEM25;output;Schaeben_roh;0,55;;;t/t;
-FLG_MEM25;output;Staub;0,075;0,05;0,1;t/t;Mitte der Spanne 0,05-0,10
 FLG_WUR23;input;Roeststroh_parallel;1;;;t/t;Bezug
 FLG_WUR23;output;Langfaser;0,042;;;t/t;38 / 900
 FLG_WUR23;output;Kurzfaser_Werg;0,176;;;t/t;(120 + 38) / 900
@@ -192,12 +224,8 @@ FLG_GC21;output;Schaeben_roh;0,404;;;t/t;2520 / 6230
 FLG_GC21;output;Samen;0,056;;;t/t;350 / 6230
 FLG_GC21;output;Staub;0,011;;;t/t;70 / 6230
 FLG_GC21;output;nicht_zugeordnet;0,18;;;t/t;(490 + 630) / 6230
-FLG_DIS11_E;input;Roeststroh_parallel;1;;;t/t;Bezug
-FLG_DIS11_E;input;Energie_unspez;120;;;kWh/t;
 FLG_DEB19_E;input;Roeststroh_parallel;1;;;t/t;Bezug
 FLG_DEB19_E;input;Energie_unspez;84;;;kWh/t;laut Sheet berechnet
-FLG_GC21_E1;input;Roeststroh_parallel;1;;;t/t;Bezug
-FLG_GC21_E1;input;Strom;116;;;kWh/t;723 kWh / 6,23 t
 FLG_GC21_E2;input;Roeststroh_parallel;1;;;t/t;Bezug
 FLG_GC21_E2;input;Strom;246;;;kWh/t;(723 + 809) kWh / 6,23 t
 GFL_ATB08;input;Roeststroh_wirr;1;;;t/t;Bezug

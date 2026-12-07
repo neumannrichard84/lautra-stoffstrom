@@ -5,6 +5,13 @@ A_BLUETE_LANGFASER;Bluete;Parallelschwad, Tauroeste, Flachslinie bis Langfaser;3
 A_BLUETE_LANGFASER;Bluete;Parallelschwad, Tauroeste, Flachslinie bis Langfaser;4;Pressen_Ballen_parallel;Roeststroh_Ballen_parallel
 A_BLUETE_LANGFASER;Bluete;Parallelschwad, Tauroeste, Flachslinie bis Langfaser;5;Ballen_abrollen_parallel;Roeststroh_parallel
 A_BLUETE_LANGFASER;Bluete;Parallelschwad, Tauroeste, Flachslinie bis Langfaser;6;Flachslinie_gesamt;Langfaser
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;1;Mahd_Parallelschwad;Staengel_Schwad_parallel
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;2;Wenden;Staengel_Schwad_parallel
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;3;Taueroeste_parallel;Roeststroh_parallel
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;4;Pressen_Ballen_parallel;Roeststroh_Ballen_parallel
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;5;Ballen_abrollen_parallel;Roeststroh_parallel
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;6;Schwinglinie;Schwingfaser
+A2_BLUETE_SCHWINGLINIE;Bluete;Parallelschwad, Tauroeste, Schwinglinie, Hecheln bis Langfaser;7;Hecheln;Langfaser
 B_BLUETE_GESAMTFASER;Bluete;Wirrlage, Tauroeste, Gesamtfaserlinie bis Faser und Schaeben;1;Mahd_Wirrlage;Staengel_Schwad_wirr
 B_BLUETE_GESAMTFASER;Bluete;Wirrlage, Tauroeste, Gesamtfaserlinie bis Faser und Schaeben;2;Taueroeste_wirr;Roeststroh_wirr
 B_BLUETE_GESAMTFASER;Bluete;Wirrlage, Tauroeste, Gesamtfaserlinie bis Faser und Schaeben;3;Pressen_Ballen_wirr;Roeststroh_Ballen_wirr

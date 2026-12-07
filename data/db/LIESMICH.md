@@ -1,6 +1,7 @@
 # hanf_db – Hanf-Prozessdaten im Long-Format
 
-Stand: 07.12.2026, abgeleitet aus dem Sheet „Hanf Prozesstabelle Feld bis Halbzeug“, Reiter „Prozesse“, Revision 17.
+Stand: 07.12.2026. Ursprung: Sheet „Hanf Prozesstabelle Feld bis Halbzeug“, Revision 17. Das Sheet ist verworfen, gepflegt werden nur noch diese CSV-Dateien.
+Änderungen seitdem: neuer Prozess `Schwinglinie` (Brechen + Schwingen, ohne Hecheln), Memento aus `Flachslinie_gesamt` dorthin verschoben, Weg A2 ergänzt.
 Alle CSV-Dateien: Trenner `;`, Dezimalkomma, nur ASCII, Zeilenende CRLF. Sie lassen sich in Excel mit deutschen Einstellungen direkt öffnen.
 
 ## Dateien und Verknüpfung
@@ -19,6 +20,7 @@ quellen.csv  <-- datensaetze.csv --> prozesse.csv
 | `quellen.csv` | eine Literaturquelle | `quelle_id` |
 | `datensaetze.csv` | ein in sich stimmiger Wertesatz für einen Prozess aus einer Quelle | `satz_id` → `prozess_id`, `quelle_id` |
 | `fluesse.csv` | ein Input oder Output eines Datensatzes | `satz_id` + `material_id` |
+| `wege.csv` | ein Schritt einer Prozesskette | `weg_id` + `schritt` |
 
 Prozesse hängen über gleiche `material_id` zusammen: Was bei einem Prozess Output ist, kann bei einem anderen Input sein.
 
@@ -62,7 +64,8 @@ Beim Erstellen wurde geprüft:
 - genau einen Bezug je Satz
 - Massenbilanzen
 - min ≤ wert ≤ max
-- jeden unveränderten Wert gegen den Text des Sheets (123 Werte)
-- jeden einfachen Rechenweg durch Nachrechnen (54 Rechnungen)
+- beim ersten Aufbau: jeden unveränderten Wert gegen den Text des Sheets (123 Werte)
+- jeden einfachen Rechenweg durch Nachrechnen (jetzt 68 Rechnungen)
+- alle Wege: Prozesse vorhanden, Schritte lückenlos, Output passt zum nächsten Input
 
 Ergebnis beim Erstellen: 0 Fehler.
