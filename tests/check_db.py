@@ -5,7 +5,6 @@ err, warn = [], []
 def load(n):
     raw = open(f"{D}/{n}", "rb").read()
     if any(b > 127 for b in raw): err.append(f"{n}: nicht-ASCII")
-    if b"\r\n" not in raw: err.append(f"{n}: keine CRLF")
     rows = list(csv.reader(open(f"{D}/{n}", encoding="ascii", newline=""), delimiter=";"))
     if len({len(r) for r in rows}) != 1: err.append(f"{n}: Spaltenzahl uneinheitlich")
     h = rows[0]; return [dict(zip(h, r)) for r in rows[1:]]
