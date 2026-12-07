@@ -1,0 +1,40 @@
+material_id;beschreibung;einheit_basis;kategorie
+Bestand_oberirdisch;stehende oberirdische Biomasse laut Karte;t TM;Biomasse
+Verbleib_Feld;auf dem Feld verbleibende Masse (Stoppeln, Blaetter, Wurzeln);t TM;Verlust
+Staengel_Schwad_parallel;gemaehte Staengel, ausgerichtet abgelegt, ungeroestet | einziger Weg in die Flachslinie;t TM;Biomasse
+Staengel_Schwad_wirr;gemaehte Staengel, ungeordnet oder gehaeckselt, ungeroestet;t TM;Biomasse
+Samen;gedroschene Nuesse;t TM;Biomasse
+Dreschreste_Bluete;Bluetenstand-Reste aus dem Drusch;t TM;Biomasse
+Roeststroh_stehend;auf dem Halm geroesteter Bestand, noch nicht geerntet;t TM;Biomasse
+Roeststroh_parallel;geroestetes Stroh, ausgerichtet, lose;t TM;Biomasse
+Roeststroh_wirr;geroestetes Stroh, ungeordnet, lose;t TM;Biomasse
+Roeststroh_Ballen_parallel;Roeststroh in Flachs-Rundballen, Ordnung erhalten;t TM;Biomasse
+Roeststroh_Ballen_wirr;Roeststroh in Rund- oder Quaderballen, ungeordnet;t TM;Biomasse
+Roestverlust;durch Roeste oder Degumming abgebaute Masse;t TM;Verlust
+Roestwasser;Abwasser der Wasserroeste;m3;Abwasser
+Wasser;Prozesswasser;m3;Hilfsstoff
+Enzymloesung;Enzyme fuer Degumming;m3;Hilfsstoff
+NaOH_Loesung;Lauge fuer chemische Roeste;m3;Hilfsstoff
+Stroh_gebrochen;Roeststroh nach dem Brechen, Faser mit Rest-Schaeben;t TM;Biomasse
+Schwingfaser;Faserbuendel nach dem Schwingen, vor dem Hecheln;t TM;Biomasse
+Schwingfaser_degummt;Schwingfaser nach Bio-Degumming, vor dem Hecheln;t TM;Biomasse
+Langfaser;Halbzeug: gehechelte, parallele Langfaser;t TM;Biomasse
+Kurzfaser_Werg;Halbzeug: Kurzfaser aus Schwingen, Hecheln, Dekortikation oder Schaebenreinigung;t TM;Biomasse
+Gesamtfaser_roh;ungeordnete Gesamtfaser aus Brecherlinie, Dekortikation oder Kurzfaserlinie, ungereinigt;t TM;Biomasse
+Gesamtfaser_gereinigt;Halbzeug: technische Gesamtfaser nach Reinigung (Vliesfaser);t TM;Biomasse
+Gesamtfaser_degummt;Halbzeug: Gesamtfaser nach chemischer Behandlung;t TM;Biomasse
+Faser_cottonisiert;Halbzeug: gekuerzte, aufgespaltene Faser fuer Ring- und Rotorspinnen;t TM;Biomasse
+Faser_Schaeben_Gemisch;Fasergut aus Feldhaecksler, nur 35-52 % Faser;t TM;Biomasse
+Schaeben_roh;Holzkern-Partikel, ungereinigt;t TM;Biomasse
+Schaeben_gereinigt;Halbzeug: Schaeben nach Reinigung;t TM;Biomasse
+Staub;Feinanteil und Abscheidung;t TM;Rest
+Flaeche;bewirtschaftete Flaeche, Bezug fuer Diesel;ha;Bezug
+Diesel;Kraftstoff Feldarbeit;l;Energie
+Strom;elektrische Energie;kWh;Energie
+Waerme;Waerme, Art in datensaetze.hinweis;kWh;Energie
+Energie_unspez;Energie, Traeger in der Quelle nicht genannt;kWh;Energie
+NaOH;Natronlauge als Reinstoff;t;Hilfsstoff
+Enzym;Enzym als Reinstoff (Pektinase);t;Hilfsstoff
+Weichmacher;Weichmacher fuer Faserbehandlung;t;Hilfsstoff
+Saeure;Saeure fuer Neutralisation;t;Hilfsstoff
+nicht_zugeordnet;Rest, den die Quelle keinem Produkt zuordnet;t TM;Rest

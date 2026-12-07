@@ -1,0 +1,282 @@
+satz_id;richtung;material_id;wert;wert_min;wert_max;einheit;berechnung
+MPA_IVA14_7CM;input;Bestand_oberirdisch;1;;;t/t;Bezug
+MPA_IVA14_7CM;output;Staengel_Schwad_parallel;0,968;;;t/t;1 - 0,032
+MPA_IVA14_7CM;output;Verbleib_Feld;0,032;;;t/t;
+MPA_IVA14_18CM;input;Bestand_oberirdisch;1;;;t/t;Bezug
+MPA_IVA14_18CM;output;Staengel_Schwad_parallel;0,918;;;t/t;1 - 0,082
+MPA_IVA14_18CM;output;Verbleib_Feld;0,082;;;t/t;
+MPA_DEB19_D;input;Flaeche;1;;;ha/ha;Bezug
+MPA_DEB19_D;input;Diesel;15;;;l/ha;
+MPA_MH17_D;input;Flaeche;1;;;ha/ha;Bezug
+MPA_MH17_D;input;Diesel;24;22;26;l/ha;Mitte der Spanne 22-26
+MWI_IVA14_7CM;input;Bestand_oberirdisch;1;;;t/t;Bezug
+MWI_IVA14_7CM;output;Staengel_Schwad_wirr;0,968;;;t/t;1 - 0,032
+MWI_IVA14_7CM;output;Verbleib_Feld;0,032;;;t/t;
+MWI_IVA14_18CM;input;Bestand_oberirdisch;1;;;t/t;Bezug
+MWI_IVA14_18CM;output;Staengel_Schwad_wirr;0,918;;;t/t;1 - 0,082
+MWI_IVA14_18CM;output;Verbleib_Feld;0,082;;;t/t;
+MWI_DEB19_D;input;Flaeche;1;;;ha/ha;Bezug
+MWI_DEB19_D;input;Diesel;15;;;l/ha;
+MWI_MH17_D;input;Flaeche;1;;;ha/ha;Bezug
+MWI_MH17_D;input;Diesel;24;22;26;l/ha;Mitte der Spanne 22-26
+DMD_TAN16_MED;input;Bestand_oberirdisch;1;;;t/t;Bezug
+DMD_TAN16_MED;output;Samen;0,089;0,034;0,222;t/t;Samen / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_MED;output;Staengel_Schwad_wirr;0,811;0,509;0,937;t/t;Staengel / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_MED;output;Dreschreste_Bluete;0,1;0,016;0,269;t/t;Dreschrest / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_CZ;input;Bestand_oberirdisch;1;;;t/t;Bezug
+DMD_TAN16_CZ;output;Samen;0,074;;;t/t;Samen / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_CZ;output;Staengel_Schwad_wirr;0,842;;;t/t;Staengel / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_CZ;output;Dreschreste_Bluete;0,09;;;t/t;Dreschrest / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_FR;input;Bestand_oberirdisch;1;;;t/t;Bezug
+DMD_TAN16_FR;output;Samen;0,073;;;t/t;Samen / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_FR;output;Staengel_Schwad_wirr;0,865;;;t/t;Staengel / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_FR;output;Dreschreste_Bluete;0,066;;;t/t;Dreschrest / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_IT;input;Bestand_oberirdisch;1;;;t/t;Bezug
+DMD_TAN16_IT;output;Samen;0,157;;;t/t;Samen / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_IT;output;Staengel_Schwad_wirr;0,63;;;t/t;Staengel / (Staengel + Bluetenstand + Samen)
+DMD_TAN16_IT;output;Dreschreste_Bluete;0,218;;;t/t;Dreschrest / (Staengel + Bluetenstand + Samen)
+DMD_DEL06;input;Bestand_oberirdisch;1;;;t/t;Bezug
+DMD_DEL06;output;Samen;0,043;0,027;0,059;t/t;Mitte der Spanne 0,027-0,059
+DMD_DEL06;output;nicht_zugeordnet;0,957;;;t/t;1 - 0,043
+WEN_ANN;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+WEN_ANN;output;Staengel_Schwad_parallel;1;;;t/t;Annahme kein Masseverlust
+WEN_DEB19_D;input;Flaeche;1;;;ha/ha;Bezug
+WEN_DEB19_D;input;Diesel;3;;;l/ha;
+WEN_MH17_D;input;Flaeche;1;;;ha/ha;Bezug
+WEN_MH17_D;input;Diesel;5,98;;;l/ha;
+TRP_LFL03;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+TRP_LFL03;output;Roeststroh_parallel;0,8;;;t/t;
+TRP_LFL03;output;Roestverlust;0,2;;;t/t;
+TRP_DIS11;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+TRP_DIS11;output;Roeststroh_parallel;0,55;;;t/t;
+TRP_DIS11;output;Roestverlust;0,45;;;t/t;
+TRP_BLE20_BL;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+TRP_BLE20_BL;output;Roeststroh_parallel;0,82;;;t/t;
+TRP_BLE20_BL;output;Roestverlust;0,18;;;t/t;
+TRP_BLE20_SR;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+TRP_BLE20_SR;output;Roeststroh_parallel;0,86;;;t/t;
+TRP_BLE20_SR;output;Roestverlust;0,14;;;t/t;
+TRP_WUR23;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+TRP_WUR23;output;Roeststroh_parallel;0,9;;;t/t;
+TRP_WUR23;output;Roestverlust;0,1;;;t/t;
+TRP_GC21;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+TRP_GC21;output;Roeststroh_parallel;0,89;;;t/t;
+TRP_GC21;output;Roestverlust;0,11;;;t/t;
+TRW_LFL03;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
+TRW_LFL03;output;Roeststroh_wirr;0,8;;;t/t;
+TRW_LFL03;output;Roestverlust;0,2;;;t/t;
+TRW_DIS11;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
+TRW_DIS11;output;Roeststroh_wirr;0,55;;;t/t;
+TRW_DIS11;output;Roestverlust;0,45;;;t/t;
+TRW_BLE20_BL;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
+TRW_BLE20_BL;output;Roeststroh_wirr;0,82;;;t/t;
+TRW_BLE20_BL;output;Roestverlust;0,18;;;t/t;
+TRW_BLE20_SR;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
+TRW_BLE20_SR;output;Roeststroh_wirr;0,86;;;t/t;
+TRW_BLE20_SR;output;Roestverlust;0,14;;;t/t;
+TRW_WUR23;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
+TRW_WUR23;output;Roeststroh_wirr;0,9;;;t/t;
+TRW_WUR23;output;Roestverlust;0,1;;;t/t;
+TRW_GC21;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
+TRW_GC21;output;Roeststroh_wirr;0,89;;;t/t;
+TRW_GC21;output;Roestverlust;0,11;;;t/t;
+WRO_VDW08;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+WRO_VDW08;output;Roeststroh_parallel;0,81;;;t/t;6480 / 8000
+WRO_VDW08;output;Roestverlust;0,19;;;t/t;1 - 0,81
+WRO_VDW08_W;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+WRO_VDW08_W;input;Wasser;3,6;;;m3/t;(19,9 - 7,6) m3 je 100 kg Garn | 236 kg Garn und 8 t Staengel je ha
+WRO_VDW08_E;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+WRO_VDW08_E;input;Waerme;376;;;kWh/t;18 % von 25500 MJ je 100 kg Garn, auf t Staengel umgerechnet
+WRO_DIS11;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+WRO_DIS11;output;Roeststroh_parallel;0,8;;;t/t;
+WRO_DIS11;output;Roestverlust;0,2;;;t/t;
+WRO_ATT18_W;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+WRO_ATT18_W;input;Wasser;10,45;;;m3/t;
+OSM_ROZ23_W;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
+OSM_ROZ23_W;input;Wasser;10;;;m3/t;
+PBP_IVA14_H;input;Roeststroh_parallel;1;;;t/t;Bezug
+PBP_IVA14_H;output;Roeststroh_Ballen_parallel;0,97;;;t/t;1 - 0,03
+PBP_IVA14_H;output;Verbleib_Feld;0,03;;;t/t;
+PBP_IVA14_F;input;Roeststroh_parallel;1;;;t/t;Bezug
+PBP_IVA14_F;output;Roeststroh_Ballen_parallel;0,825;0,77;0,88;t/t;1 - Verlust
+PBP_IVA14_F;output;Verbleib_Feld;0,175;0,12;0,23;t/t;Mitte der Spanne 0,12-0,23
+PBP_DEB19_D;input;Flaeche;1;;;ha/ha;Bezug
+PBP_DEB19_D;input;Diesel;7,5;;;l/ha;
+PBP_MH17_D;input;Flaeche;1;;;ha/ha;Bezug
+PBP_MH17_D;input;Diesel;5,925;5,15;6,7;l/ha;Mitte der Spanne 5,15-6,70
+PBW_IVA14_H;input;Roeststroh_wirr;1;;;t/t;Bezug
+PBW_IVA14_H;output;Roeststroh_Ballen_wirr;0,97;;;t/t;1 - 0,03
+PBW_IVA14_H;output;Verbleib_Feld;0,03;;;t/t;
+PBW_IVA14_F;input;Roeststroh_wirr;1;;;t/t;Bezug
+PBW_IVA14_F;output;Roeststroh_Ballen_wirr;0,825;0,77;0,88;t/t;1 - Verlust
+PBW_IVA14_F;output;Verbleib_Feld;0,175;0,12;0,23;t/t;Mitte der Spanne 0,12-0,23
+PBW_DEB19_D;input;Flaeche;1;;;ha/ha;Bezug
+PBW_DEB19_D;input;Diesel;7,5;;;l/ha;
+PBW_MH17_D;input;Flaeche;1;;;ha/ha;Bezug
+PBW_MH17_D;input;Diesel;5,925;5,15;6,7;l/ha;Mitte der Spanne 5,15-6,70
+BAB_ANN;input;Roeststroh_Ballen_parallel;1;;;t/t;Bezug
+BAB_ANN;output;Roeststroh_parallel;1;;;t/t;Annahme kein Masseverlust
+BAU_LFL03;input;Roeststroh_Ballen_wirr;1;;;t/t;Bezug
+BAU_LFL03;output;Roeststroh_wirr;0,855;;;t/t;470 / 550
+BAU_LFL03;output;Staub;0,145;;;t/t;1 - 0,855
+BRE_GRE21;input;Roeststroh_parallel;1;;;t/t;Bezug
+BRE_GRE21;output;Stroh_gebrochen;0,69;;;t/t;1 - 0,31
+BRE_GRE21;output;Schaeben_roh;0,31;;;t/t;0,45 x 0,69
+SCH_GRE21_W4;input;Stroh_gebrochen;1;;;t/t;Bezug
+SCH_GRE21_W4;output;Schwingfaser;0,55;;;t/t;(0,69 - 0,297 - 0,012) / 0,69
+SCH_GRE21_W4;output;Schaeben_roh;0,43;;;t/t;43 % aller Schaeben
+SCH_GRE21_W4;output;Kurzfaser_Werg;0,017;;;t/t;0,04 x 0,30 / 0,69
+SCH_GRE21_W7;input;Stroh_gebrochen;1;;;t/t;Bezug
+SCH_GRE21_W7;output;Schwingfaser;0,54;;;t/t;(0,69 - 0,297 - 0,021) / 0,69
+SCH_GRE21_W7;output;Schaeben_roh;0,43;;;t/t;43 % aller Schaeben
+SCH_GRE21_W7;output;Kurzfaser_Werg;0,03;;;t/t;0,07 x 0,30 / 0,69
+HEC_GRE21_L;input;Schwingfaser;1;;;t/t;Bezug
+HEC_GRE21_L;output;Langfaser;0,63;;;t/t;
+HEC_GRE21_L;output;Kurzfaser_Werg;0,37;;;t/t;
+HEC_GRE21_I;input;Schwingfaser;1;;;t/t;Bezug
+HEC_GRE21_I;output;Langfaser;0,56;;;t/t;
+HEC_GRE21_I;output;Kurzfaser_Werg;0,44;;;t/t;
+HEC_MUS18;input;Schwingfaser;1;;;t/t;Bezug
+HEC_MUS18;output;Langfaser;0,485;;;t/t;
+HEC_MUS18;output;Kurzfaser_Werg;0,515;;;t/t;1 - 0,485
+HEC_WUR23;input;Schwingfaser;1;;;t/t;Bezug
+HEC_WUR23;output;Langfaser;0,38;;;t/t;38 / 100
+HEC_WUR23;output;Kurzfaser_Werg;0,38;;;t/t;38 / 100
+HEC_WUR23;output;nicht_zugeordnet;0,24;;;t/t;1 - 0,38 - 0,38
+HEC_GC21;input;Schwingfaser;1;;;t/t;Bezug
+HEC_GC21;output;Langfaser;0,667;;;t/t;980 / 1470
+HEC_GC21;output;Kurzfaser_Werg;0,286;;;t/t;420 / 1470
+HEC_GC21;output;Staub;0,048;;;t/t;70 / 1470
+HEC_GC21_E;input;Schwingfaser;1;;;t/t;Bezug
+HEC_GC21_E;input;Strom;550;;;kWh/t;809 kWh / 1,47 t
+BDG_VDW08;input;Schwingfaser;1;;;t/t;Bezug
+BDG_VDW08;output;Schwingfaser_degummt;0,658;;;t/t;658 / 1000
+BDG_VDW08;output;Roestverlust;0,342;;;t/t;1 - 0,658
+BDG_MUS18;input;Schwingfaser;1;;;t/t;Bezug
+BDG_MUS18;output;Schwingfaser_degummt;0,722;;;t/t;
+BDG_MUS18;output;Roestverlust;0,278;;;t/t;
+BDG_MAT24;input;Schwingfaser;1;;;t/t;Bezug
+BDG_MAT24;output;Schwingfaser_degummt;0,8;;;t/t;1 / 1,25
+BDG_MAT24;output;Roestverlust;0,2;;;t/t;1 - 0,80
+BDG_MAT24_H;input;Schwingfaser;1;;;t/t;Bezug
+BDG_MAT24_H;input;Enzym;0,5;;;t/t;10 g Enzym / 20 g Faser
+HED_MUS18;input;Schwingfaser_degummt;1;;;t/t;Bezug
+HED_MUS18;output;Langfaser;0,25;;;t/t;
+HED_MUS18;output;Kurzfaser_Werg;0,75;;;t/t;1 - 0,25
+FLG_GRE21_L;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_GRE21_L;output;Langfaser;0,181;;;t/t;
+FLG_GRE21_L;output;Kurzfaser_Werg;0,12;;;t/t;
+FLG_GRE21_L;output;Schaeben_roh;0,69;;;t/t;
+FLG_GRE21_L;output;Staub;0,009;;;t/t;
+FLG_GRE21_I;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_GRE21_I;output;Langfaser;0,051;;;t/t;
+FLG_GRE21_I;output;nicht_zugeordnet;0,949;;;t/t;1 - 0,051
+FLG_PIN23;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_PIN23;output;Langfaser;0,174;;;t/t;
+FLG_PIN23;output;Kurzfaser_Werg;0,198;;;t/t;
+FLG_PIN23;output;nicht_zugeordnet;0,628;;;t/t;1 - 0,174 - 0,198
+FLG_MEM25;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_MEM25;output;Langfaser;0,18;;;t/t;
+FLG_MEM25;output;Kurzfaser_Werg;0,2;;;t/t;
+FLG_MEM25;output;Schaeben_roh;0,55;;;t/t;
+FLG_MEM25;output;Staub;0,075;0,05;0,1;t/t;Mitte der Spanne 0,05-0,10
+FLG_WUR23;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_WUR23;output;Langfaser;0,042;;;t/t;38 / 900
+FLG_WUR23;output;Kurzfaser_Werg;0,176;;;t/t;(120 + 38) / 900
+FLG_WUR23;output;Schaeben_roh;0,678;;;t/t;610 / 900
+FLG_WUR23;output;nicht_zugeordnet;0,104;;;t/t;1 - 0,042 - 0,176 - 0,678
+FLG_GC21;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_GC21;output;Langfaser;0,157;;;t/t;980 / 6230
+FLG_GC21;output;Kurzfaser_Werg;0,191;;;t/t;(770 + 420) / 6230
+FLG_GC21;output;Schaeben_roh;0,404;;;t/t;2520 / 6230
+FLG_GC21;output;Samen;0,056;;;t/t;350 / 6230
+FLG_GC21;output;Staub;0,011;;;t/t;70 / 6230
+FLG_GC21;output;nicht_zugeordnet;0,18;;;t/t;(490 + 630) / 6230
+FLG_DIS11_E;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_DIS11_E;input;Energie_unspez;120;;;kWh/t;
+FLG_DEB19_E;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_DEB19_E;input;Energie_unspez;84;;;kWh/t;laut Sheet berechnet
+FLG_GC21_E1;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_GC21_E1;input;Strom;116;;;kWh/t;723 kWh / 6,23 t
+FLG_GC21_E2;input;Roeststroh_parallel;1;;;t/t;Bezug
+FLG_GC21_E2;input;Strom;246;;;kWh/t;(723 + 809) kWh / 6,23 t
+GFL_ATB08;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_ATB08;output;Gesamtfaser_gereinigt;0,25;;;t/t;
+GFL_ATB08;output;Schaeben_gereinigt;0,55;;;t/t;
+GFL_ATB08;output;Staub;0,2;;;t/t;
+GFL_DEB19;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_DEB19;output;Gesamtfaser_gereinigt;0,3;;;t/t;
+GFL_DEB19;output;Schaeben_gereinigt;0,55;;;t/t;
+GFL_DEB19;output;Staub;0,15;;;t/t;
+GFL_ATB08_NOVA;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_ATB08_NOVA;output;Gesamtfaser_gereinigt;0,28;;;t/t;
+GFL_ATB08_NOVA;output;Schaeben_gereinigt;0,6;;;t/t;
+GFL_ATB08_NOVA;output;Staub;0,12;;;t/t;
+GFL_ECO312;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_ECO312;output;Gesamtfaser_gereinigt;0,33;;;t/t;25 000 / 76 000
+GFL_ECO312;output;Schaeben_gereinigt;0,51;;;t/t;39 000 / 76 000
+GFL_ECO312;output;Staub;0,16;;;t/t;12 000 / 76 000
+GFL_MEM25;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_MEM25;output;Gesamtfaser_gereinigt;0,285;0,27;0,3;t/t;Mitte der Spanne
+GFL_MEM25;output;Schaeben_gereinigt;0,5;0,45;0,55;t/t;Mitte der Spanne
+GFL_MEM25;output;Staub;0,195;0,15;0,24;t/t;Mitte der Spanne
+GFL_MEM25;output;nicht_zugeordnet;0,02;;;t/t;1 - 0,285 - 0,50 - 0,195
+GFL_DEB19_E;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_DEB19_E;input;Energie_unspez;93;;;kWh/t;310 kWh/t Faser x 0,30
+GFL_MH17_E;input;Roeststroh_wirr;1;;;t/t;Bezug
+GFL_MH17_E;input;Strom;90;;;kWh/t;300 kWh/t Faser x 0,30
+DEK_PAT;input;Roeststroh_wirr;1;;;t/t;Bezug
+DEK_PAT;output;Gesamtfaser_roh;0,225;0,2;0,25;t/t;Mitte der Spanne
+DEK_PAT;output;Kurzfaser_Werg;0,025;0;0,05;t/t;Mitte der Spanne
+DEK_PAT;output;Schaeben_roh;0,45;0,4;0,5;t/t;Mitte der Spanne
+DEK_PAT;output;nicht_zugeordnet;0,3;;;t/t;1 - 0,225 - 0,025 - 0,45
+DEK_MH17_E;input;Roeststroh_wirr;1;;;t/t;Bezug
+DEK_MH17_E;input;Strom;72;;;kWh/t;240 kWh/t Faser x 0,30
+DEK_HEMPT_E;input;Roeststroh_wirr;1;;;t/t;Bezug
+DEK_HEMPT_E;input;Strom;60;;60;kWh/t;60 kW / 1 t/h
+DEK_SEI05_E;input;Roeststroh_wirr;1;;;t/t;Bezug
+DEK_SEI05_E;input;Energie_unspez;45;;;kWh/t;540 MJ/t Faser = 150 kWh/t x 0,30
+KFL_NOV20_1;input;Roeststroh_wirr;1;;;t/t;Bezug
+KFL_NOV20_1;output;Gesamtfaser_roh;0,285;;;t/t;
+KFL_NOV20_1;output;nicht_zugeordnet;0,715;;;t/t;1 - 0,285
+KFL_NOV20_2;input;Roeststroh_wirr;1;;;t/t;Bezug
+KFL_NOV20_2;output;Gesamtfaser_roh;0,225;0,22;0,23;t/t;Mitte der Spanne
+KFL_NOV20_2;output;nicht_zugeordnet;0,775;;;t/t;1 - 0,225
+FRE_MH17_E;input;Gesamtfaser_roh;1;;;t/t;Bezug
+FRE_MH17_E;input;Strom;60;;;kWh/t;
+COT_WUR23;input;Gesamtfaser_roh;1;;;t/t;Bezug
+COT_WUR23;output;Faser_cottonisiert;0,825;0,8;0,85;t/t;Mitte der Spanne
+COT_WUR23;output;nicht_zugeordnet;0,175;0,15;0,2;t/t;1 - Ausbeute
+CHR_SEI05;input;Gesamtfaser_roh;1;;;t/t;Bezug
+CHR_SEI05;output;Gesamtfaser_degummt;0,725;0,7;0,75;t/t;1 - Abkochverlust
+CHR_SEI05;output;Roestverlust;0,275;0,25;0,3;t/t;Mitte der Spanne
+CHR_SEI05_H;input;Gesamtfaser_roh;1;;;t/t;Bezug
+CHR_SEI05_H;input;NaOH_Loesung;0,2;;;m3/t;
+CHR_SEI05_H;input;Wasser;40;;;m3/t;
+CHR_SEI05_H;input;Weichmacher;0,01;;;t/t;
+CHR_SEI05_H;input;Saeure;0,01;;;t/t;
+CHR_SEI05_E;input;Gesamtfaser_roh;1;;;t/t;Bezug
+CHR_SEI05_E;input;Waerme;3851;;;kWh/t;13863 MJ/t / 3,6
+CHR_FAN17_H;input;Gesamtfaser_roh;1;;;t/t;Bezug
+CHR_FAN17_H;input;NaOH;0,025;;;t/t;0,0625 mol/L x 40 g/mol x 10 L/kg
+CHR_MAT24;input;Gesamtfaser_roh;1;;;t/t;Bezug
+CHR_MAT24;output;Gesamtfaser_degummt;0,55;;;t/t;1 / 1,82
+CHR_MAT24;output;Roestverlust;0,45;;;t/t;1 - 0,55
+CHR_MAT24_H;input;Gesamtfaser_roh;1;;;t/t;Bezug
+CHR_MAT24_H;input;NaOH;2,5;;;t/t;4,55 / 1,82
+SRE_LUE15;input;Schaeben_roh;1;;;t/t;Bezug
+SRE_LUE15;output;Schaeben_gereinigt;0,85;0,8;0,9;t/t;Mitte der Spanne
+SRE_LUE15;output;Kurzfaser_Werg;0,04;0,03;0,05;t/t;Mitte der Spanne
+SRE_LUE15;output;Staub;0,03;0,01;0,05;t/t;Mitte der Spanne
+SRE_LUE15;output;nicht_zugeordnet;0,075;0,05;0,1;t/t;Mitte der Spanne Mischfraktion
+SRE_LUE12;input;Schaeben_roh;1;;;t/t;Bezug
+SRE_LUE12;output;Kurzfaser_Werg;0,05;;0,05;t/t;Obergrenze
+SRE_LUE12;output;nicht_zugeordnet;0,95;;;t/t;1 - 0,05
+FOE_GRE19_V;input;Roeststroh_wirr;1;;;t/t;Bezug
+FOE_GRE19_V;output;Gesamtfaser_roh;0,43;;;t/t;
+FOE_GRE19_V;output;Schaeben_roh;0,49;;;t/t;
+FOE_GRE19_V;output;Staub;0,08;;;t/t;
+FOE_GRE19_S;input;Roeststroh_wirr;1;;;t/t;Bezug
+FOE_GRE19_S;output;Gesamtfaser_roh;0,29;;;t/t;
+FOE_GRE19_S;output;Schaeben_roh;0,57;;;t/t;
+FOE_GRE19_S;output;Staub;0,14;;;t/t;

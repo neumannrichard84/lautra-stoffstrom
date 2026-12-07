@@ -1,0 +1,94 @@
+satz_id;prozess_id;quelle_id;satz_typ;bezug;reifegrad;proxy_kultur;land;datenlage;hinweis
+MPA_IVA14_7CM;Mahd_Parallelschwad;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 7 cm | Aufnahmeverlust unter 1 %
+MPA_IVA14_18CM;Mahd_Parallelschwad;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 18 cm
+MPA_DEB19_D;Mahd_Parallelschwad;DEB19;diesel;1 ha;U;;;Volltext;nur Maehen | Schwaden zusaetzlich 3 l/ha
+MPA_MH17_D;Mahd_Parallelschwad;MH17;diesel;1 ha;U;;DE;Volltext;Trommelmaehwerk | Schwaden zusaetzlich 3,27 l/ha nach KTBL 2015
+MWI_IVA14_7CM;Mahd_Wirrlage;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 7 cm | Aufnahmeverlust unter 1 %
+MWI_IVA14_18CM;Mahd_Wirrlage;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 18 cm
+MWI_DEB19_D;Mahd_Wirrlage;DEB19;diesel;1 ha;U;;;Volltext;nur Maehen | Schwaden zusaetzlich 3 l/ha
+MWI_MH17_D;Mahd_Wirrlage;MH17;diesel;1 ha;U;;DE;Volltext;Trommelmaehwerk | Schwaden zusaetzlich 3,27 l/ha nach KTBL 2015
+DMD_TAN16_MED;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;CZ, FR, IT;Volltext (berechnet);Median 14 Sorten x 3 Orte | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_TAN16_CZ;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;CZ;Volltext (berechnet);CZ | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_TAN16_FR;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;FR;Volltext (berechnet);FR | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_TAN16_IT;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;IT;Volltext (berechnet);IT | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_DEL06;Doppelschnitt_Maehdrusch;DEL06;masse;1 t Bestand_oberirdisch;V;;DK;Volltext;1 Monat nach Bluehbeginn | Basis oberirdische Gesamt-TM | nur Samen berichtet
+WEN_ANN;Wenden;ANN;masse;1 t Staengel_Schwad_parallel;A;;;Annahme;Masseverlust in keiner Quelle berichtet
+WEN_DEB19_D;Wenden;DEB19;diesel;1 ha;U;;;Volltext;2 Wendegaenge zusammen
+WEN_MH17_D;Wenden;MH17;diesel;1 ha;U;;DE;Volltext;nach KTBL 2015
+TRP_LFL03;Taueroeste_parallel;LFL03;masse;1 t Staengel_Schwad_parallel;A;;;Annahme;Rechenannahme
+TRP_DIS11;Taueroeste_parallel;DIS11;masse;1 t Staengel_Schwad_parallel;U;;;Sekundaerquelle;Verlust der gruenen Staengel-TM
+TRP_BLE20_BL;Taueroeste_parallel;BLE20;masse;1 t Staengel_Schwad_parallel;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Bluete
+TRP_BLE20_SR;Taueroeste_parallel;BLE20;masse;1 t Staengel_Schwad_parallel;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife
+TRP_WUR23;Taueroeste_parallel;WUR23;masse;1 t Staengel_Schwad_parallel;I;;NL;Volltext;Abb. 24, 1000 auf 900 kg
+TRP_GC21;Taueroeste_parallel;GC21;masse;1 t Staengel_Schwad_parallel;I;Flachs;FR;Volltext;Flachs, Feuchtmasse
+TRW_LFL03;Taueroeste_wirr;LFL03;masse;1 t Staengel_Schwad_wirr;A;;;Annahme;Rechenannahme | Wert gilt fuer Tauroeste allgemein
+TRW_DIS11;Taueroeste_wirr;DIS11;masse;1 t Staengel_Schwad_wirr;U;;;Sekundaerquelle;Verlust der gruenen Staengel-TM | Wert gilt fuer Tauroeste allgemein
+TRW_BLE20_BL;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Bluete | Wert gilt fuer Tauroeste allgemein
+TRW_BLE20_SR;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife | Wert gilt fuer Tauroeste allgemein
+TRW_WUR23;Taueroeste_wirr;WUR23;masse;1 t Staengel_Schwad_wirr;I;;NL;Volltext;Abb. 24, 1000 auf 900 kg | Wert gilt fuer Tauroeste allgemein
+TRW_GC21;Taueroeste_wirr;GC21;masse;1 t Staengel_Schwad_wirr;I;Flachs;FR;Volltext;Flachs, Feuchtmasse | Wert gilt fuer Tauroeste allgemein
+WRO_VDW08;Wasserroeste;VDW08;masse;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);8000 auf 6480 kg, inkl. 10 % Lagerverlust im Freien
+WRO_VDW08_W;Wasserroeste;VDW08;hilfsstoff;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);Wasser fuer die Roeste
+WRO_VDW08_E;Wasserroeste;VDW08;energie;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);Primaerenergie fuer Beheizen mit Erdgas statt Thermalwasser
+WRO_DIS11;Wasserroeste;DIS11;masse;1 t Staengel_Schwad_parallel;U;;;Sekundaerquelle;
+WRO_ATT18_W;Wasserroeste;ATT18;hilfsstoff;1 t Staengel_Schwad_parallel;U;Flachs;EG;Volltext;je t Stroh
+OSM_ROZ23_W;Osmotisches_Degumming;ROZ23;hilfsstoff;1 t Staengel_Schwad_parallel;L;Flachs;PL;Volltext (Labor);Flotte 1:10 aus Flachsversuchen, Kreislauf mit Filter | Masseverlust nicht berichtet
+PBP_IVA14_H;Pressen_Ballen_parallel;IVA14;masse;1 t Roeststroh_parallel;V;;LV;Volltext (Tagungsband);Herbst | Verlust = abgefallene Schaeben, Hoechstwert
+PBP_IVA14_F;Pressen_Ballen_parallel;IVA14;masse;1 t Roeststroh_parallel;V;;LV;Volltext (Tagungsband);Fruehjahr | Verlust = abgefallene Schaeben
+PBP_DEB19_D;Pressen_Ballen_parallel;DEB19;diesel;1 ha;U;;;Volltext;Quaderballen
+PBP_MH17_D;Pressen_Ballen_parallel;MH17;diesel;1 ha;U;;DE;Volltext;Quaderballen, nach KTBL 2015
+PBW_IVA14_H;Pressen_Ballen_wirr;IVA14;masse;1 t Roeststroh_wirr;V;;LV;Volltext (Tagungsband);Herbst | Verlust = abgefallene Schaeben, Hoechstwert
+PBW_IVA14_F;Pressen_Ballen_wirr;IVA14;masse;1 t Roeststroh_wirr;V;;LV;Volltext (Tagungsband);Fruehjahr | Verlust = abgefallene Schaeben
+PBW_DEB19_D;Pressen_Ballen_wirr;DEB19;diesel;1 ha;U;;;Volltext;Quaderballen
+PBW_MH17_D;Pressen_Ballen_wirr;MH17;diesel;1 ha;U;;DE;Volltext;Quaderballen, nach KTBL 2015
+BAB_ANN;Ballen_abrollen_parallel;ANN;masse;1 t Roeststroh_Ballen_parallel;A;;;Annahme;Schritt in keiner Quelle beschrieben
+BAU_LFL03;Ballenaufloesen;LFL03;masse;1 t Roeststroh_Ballen_wirr;V;;DE;Volltext;ein Versuch: 550 kg Ballen ergaben 470 kg Stroh
+BRE_GRE21;Brechen;GRE21;masse;1 t Roeststroh_parallel;L;;FR;Volltext (berechnet);Tauroeste-Stroh | 45 % der Schaeben fallen beim Brechen
+SCH_GRE21_W4;Schwingen;GRE21;masse;1 t Stroh_gebrochen;L;;FR;Volltext (berechnet);Werg ca. 4 % der Faser
+SCH_GRE21_W7;Schwingen;GRE21;masse;1 t Stroh_gebrochen;L;;FR;Volltext (berechnet);Werg ca. 7 % der Faser
+HEC_GRE21_L;Hecheln;GRE21;masse;1 t Schwingfaser;L;;FR;Volltext;Labor
+HEC_GRE21_I;Hecheln;GRE21;masse;1 t Schwingfaser;I;;FR;Volltext;Industrielinie
+HEC_MUS18;Hecheln;MUS18;masse;1 t Schwingfaser;U;;IT;Volltext;Tauroeste
+HEC_WUR23;Hecheln;WUR23;masse;1 t Schwingfaser;I;;NL;Volltext;Abb. 24, 38 + 38 von 100 kg
+HEC_GC21;Hecheln;GC21;masse;1 t Schwingfaser;I;Flachs;FR;Volltext;Kaemmen 1470 kg
+HEC_GC21_E;Hecheln;GC21;energie;1 t Schwingfaser;I;Flachs;FR;Volltext;Strom Kaemmen
+BDG_VDW08;Bio_Degumming;VDW08;masse;1 t Schwingfaser;P;;IT;Volltext (Pilotanlage);Fibranova, gruen geschwungene Langfaser, 35 Grad C Wasser mit Bakterien
+BDG_MUS18;Bio_Degumming;MUS18;masse;1 t Schwingfaser;U;;IT;Volltext;
+BDG_MAT24;Bio_Degumming;MAT24;masse;1 t Schwingfaser;L;;US;Volltext (Labor);40 Grad C, 3 d
+BDG_MAT24_H;Bio_Degumming;MAT24;hilfsstoff;1 t Schwingfaser;L;;US;Volltext (Labor);1 % Pektinase, 1000 mL je 20 g Faser
+HED_MUS18;Hecheln_degummt;MUS18;masse;1 t Schwingfaser_degummt;U;;IT;Volltext (Rest berechnet);Verluste nicht berichtet
+FLG_GRE21_L;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;L;;FR;Volltext;Tab. 1, Labor
+FLG_GRE21_I;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Industrie, nur Langfaser berichtet
+FLG_PIN23;Flachslinie_gesamt;PIN23;masse;1 t Roeststroh_parallel;U;;FR;Volltext;Schaeben nicht berichtet
+FLG_MEM25;Flachslinie_gesamt;MEM25;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Branchendurchschnitt Chanvre teille FR | Langfaser = Schwingfaser, ohne Hecheln
+FLG_WUR23;Flachslinie_gesamt;WUR23;masse;1 t Roeststroh_parallel;I;;NL;Volltext;Abb. 24, Basis 900 kg Roeststroh | Rest = Abfall 0,078 + Hechelverlust 0,027
+FLG_GC21;Flachslinie_gesamt;GC21;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Tab. 1, Basis 6230 kg | nicht zugeordnet = Flakes 0,079 + inerte Reste 0,101
+FLG_DIS11_E;Flachslinie_gesamt;DIS11;energie;1 t Roeststroh_parallel;U;;;Sekundaerquelle;nur Brechen + Schwingen, bei 1 t/h
+FLG_DEB19_E;Flachslinie_gesamt;DEB19;energie;1 t Roeststroh_parallel;U;Flachs;;Volltext;
+FLG_GC21_E1;Flachslinie_gesamt;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;ohne Hecheln
+FLG_GC21_E2;Flachslinie_gesamt;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;mit Hecheln
+GFL_ATB08;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;;DE;Volltext;
+GFL_DEB19;Gesamtfaserlinie_Prallaufschluss;DEB19;masse;1 t Roeststroh_wirr;U;;DE;Volltext;Faser 0,30 = 0,24 technisch + 0,04 kurz + 0,02 superkurz
+GFL_ATB08_NOVA;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;;DE;Volltext;nova-Rechnung
+GFL_ECO312;Gesamtfaserlinie_Prallaufschluss;ECO312;masse;1 t Roeststroh_wirr;I;;FR;LCI-Datenbank;FR 2024, 25 000 t Faser, 39 000 t Schaeben, 12 000 t Reste
+GFL_MEM25;Gesamtfaserlinie_Prallaufschluss;MEM25;masse;1 t Roeststroh_wirr;I;;FR;Volltext;Chanvre industriel FR, Branchendurchschnitt
+GFL_DEB19_E;Gesamtfaserlinie_Prallaufschluss;DEB19;energie;1 t Roeststroh_wirr;U;;DE;Volltext;
+GFL_MH17_E;Gesamtfaserlinie_Prallaufschluss;MH17;energie;1 t Roeststroh_wirr;U;;DE;Volltext;nach Essel 2013 | 4 t/h | 80 % Entholzung, 20 % Feinoeffnen
+DEK_PAT;Dekortikation;PAT;masse;1 t Roeststroh_wirr;U;;US;Patent;Patent nennt Staub 25-40 %, nicht als Output gesetzt
+DEK_MH17_E;Dekortikation;MH17;energie;1 t Roeststroh_wirr;U;;DE;Volltext;Entholzungsanteil der Gesamtfaserlinie
+DEK_HEMPT_E;Dekortikation;HEMPT;energie;1 t Roeststroh_wirr;U;;;Herstellerangabe;Obergrenze: 60 kW bei 1 t/h
+DEK_SEI05_E;Dekortikation;SEI05;energie;1 t Roeststroh_wirr;U;;UK;Volltext (Bericht);nach Cranfield 2003
+KFL_NOV20_1;Kurzfaserlinie_Fruehjahrsstroh;NOV20;masse;1 t Roeststroh_wirr;U;;;Abstract;1 Durchgang | Schaeben nicht berichtet | ausserhalb EU
+KFL_NOV20_2;Kurzfaserlinie_Fruehjahrsstroh;NOV20;masse;1 t Roeststroh_wirr;U;;;Abstract;2 Durchgaenge | Schaeben nicht berichtet | ausserhalb EU
+FRE_MH17_E;Faserreinigung;MH17;energie;1 t Gesamtfaser_roh;U;;DE;Volltext;Feinoeffnen und Reinigung, nach Frank 2015
+COT_WUR23;Cottonisierung;WUR23;masse;1 t Gesamtfaser_roh;I;;NL;Volltext;Abschn. 7,3.1 | Art des Abgangs nicht berichtet
+CHR_SEI05;Chemische_Roeste;SEI05;masse;1 t Gesamtfaser_roh;V;;UK;Volltext (Bericht);UK-Versuche, Abkochen
+CHR_SEI05_H;Chemische_Roeste;SEI05;hilfsstoff;1 t Gesamtfaser_roh;V;;UK;Volltext (Bericht);Konzentration der Lauge nicht genannt
+CHR_SEI05_E;Chemische_Roeste;SEI05;energie;1 t Gesamtfaser_roh;V;;UK;Volltext (Bericht);Waerme fuer Heisswasser
+CHR_FAN17_H;Chemische_Roeste;FAN17;hilfsstoff;1 t Gesamtfaser_roh;L;;CN;Volltext (Labor);vorher Pektinase
+CHR_MAT24;Chemische_Roeste;MAT24;masse;1 t Gesamtfaser_roh;L;;US;Volltext (Labor);5 % NaOH bei 160 Grad C, 1 h
+CHR_MAT24_H;Chemische_Roeste;MAT24;hilfsstoff;1 t Gesamtfaser_roh;L;;US;Volltext (Labor);
+SRE_LUE15;Schaebenreinigung;LUE15;masse;1 t Schaeben_roh;V;;DE;Volltext;Tab. 2 | nicht zugeordnet = Mischfraktion 0,05-0,10 (ungereinigt) zzgl. Absaugung | Quelle gibt keine geschlossene Bilanz
+SRE_LUE12;Schaebenreinigung;LUE12;masse;1 t Schaeben_roh;V;;DE;Volltext;nur Obergrenze Kurzfaser berichtet
+FOE_GRE19_V;Faseroeffner_Allfaser;GRE19;masse;1 t Roeststroh_wirr;P;;FR;Volltext;Vlies, Faser nur 65 % rein | 175 kg/h
+FOE_GRE19_S;Faseroeffner_Allfaser;GRE19;masse;1 t Roeststroh_wirr;P;;FR;Volltext;nach Sieben | 175 kg/h
