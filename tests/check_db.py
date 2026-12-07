@@ -63,6 +63,23 @@ for r in fl:
     ncal += 1; w = f(r["wert"])
     if abs(v - w) > max(0.0015, 0.01 * abs(w)): err.append(f"{r['satz_id']} {r['material_id']}: Rechnung '{b}' = {v:.4f}, eingetragen {w}")
 print("Rechenwege nachgerechnet:", ncal)
+# Wege pruefen (falls vorhanden)
+if os.path.exists(f"{D}/wege.csv"):
+    wg = load("wege.csv"); W = {}
+    for r in wg: W.setdefault(r["weg_id"], []).append(r)
+    for wid, st in W.items():
+        st.sort(key=lambda r: int(r["schritt"]))
+        if [int(r["schritt"]) for r in st] != list(range(1, len(st) + 1)): err.append(f"{wid}: Schritte nicht lueckenlos")
+        for i, r in enumerate(st):
+            p = r["prozess_id"]
+            if p not in PR: err.append(f"{wid} Schritt {r['schritt']}: Prozess {p} fehlt"); continue
+            if r["hauptoutput"] not in M: err.append(f"{wid} Schritt {r['schritt']}: Material {r['hauptoutput']} fehlt")
+            outs = {f["material_id"] for s_ in DS.values() if s_["prozess_id"] == p and s_["satz_typ"] == "masse" for f in by.get(s_["satz_id"], []) if f["richtung"] == "output"}
+            if outs and r["hauptoutput"] not in outs: err.append(f"{wid} Schritt {r['schritt']}: {r['hauptoutput']} ist kein Output von {p}")
+            if not outs: warn.append(f"{wid} Schritt {r['schritt']}: {p} hat keinen Massen-Satz")
+            if i > 0 and PR[p]["bezug_material"] != st[i-1]["hauptoutput"]: err.append(f"{wid} Schritt {r['schritt']}: Input {PR[p]['bezug_material']} passt nicht zu {st[i-1]['hauptoutput']}")
+    print("Wege geprueft:", len(W))
+
 print(f"Pruefung: {len(mat)} Materialien, {len(pro)} Prozesse, {len(ds)} Saetze, {len(fl)} Fluesse")
 print("FEHLER:", len(err)); [print("  ", e) for e in err]
 print("HINWEISE:", len(warn)); [print("  ", w) for w in warn]
