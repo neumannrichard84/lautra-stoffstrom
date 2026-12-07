@@ -1,0 +1,72 @@
+"""Prueft die Prozessdatenbank data/db. Aufruf: python tests/check_db.py"""
+import csv, re, sys, os
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'db')
+err, warn = [], []
+def load(n):
+    raw = open(f"{D}/{n}", "rb").read()
+    if any(b > 127 for b in raw): err.append(f"{n}: nicht-ASCII")
+    if b"\r\n" not in raw: err.append(f"{n}: keine CRLF")
+    rows = list(csv.reader(open(f"{D}/{n}", encoding="ascii", newline=""), delimiter=";"))
+    if len({len(r) for r in rows}) != 1: err.append(f"{n}: Spaltenzahl uneinheitlich")
+    h = rows[0]; return [dict(zip(h, r)) for r in rows[1:]]
+f = lambda s: None if s == "" else float(s.replace(",", "."))
+mat, pro, que, ds, fl = (load(x) for x in ("materialien.csv", "prozesse.csv", "quellen.csv", "datensaetze.csv", "fluesse.csv"))
+M = {r["material_id"] for r in mat}; PR = {r["prozess_id"]: r for r in pro}; Q = {r["quelle_id"] for r in que}; DS = {r["satz_id"]: r for r in ds}
+for name, lst, key in (("materialien", mat, "material_id"), ("prozesse", pro, "prozess_id"), ("quellen", que, "quelle_id"), ("datensaetze", ds, "satz_id")):
+    ids = [r[key] for r in lst]
+    if len(ids) != len(set(ids)): err.append(f"{name}: doppelte IDs")
+for r in ds:
+    if r["prozess_id"] not in PR: err.append(f"{r['satz_id']}: Prozess fehlt")
+    if r["quelle_id"] not in Q: err.append(f"{r['satz_id']}: Quelle fehlt")
+    if r["reifegrad"] not in "IPVLAU" or len(r["reifegrad"]) != 1: err.append(f"{r['satz_id']}: Reifegrad")
+    if r["satz_typ"] not in ("masse", "energie", "diesel", "hilfsstoff"): err.append(f"{r['satz_id']}: Typ")
+for r in pro:
+    if r["bezug_material"] not in M: err.append(f"{r['prozess_id']}: Bezugsmaterial fehlt")
+unused = Q - {r["quelle_id"] for r in ds}
+if unused: warn.append(f"Quellen ohne Datensatz: {sorted(unused)}")
+by = {}
+for r in fl:
+    if r["satz_id"] not in DS: err.append(f"Fluss ohne Satz {r['satz_id']}")
+    if r["material_id"] not in M: err.append(f"{r['satz_id']}: Material {r['material_id']} fehlt")
+    w, mn, mx = f(r["wert"]), f(r["wert_min"]), f(r["wert_max"])
+    if w is None: err.append(f"{r['satz_id']}: leerer Wert")
+    if mn is not None and mn > w + 1e-9: err.append(f"{r['satz_id']} {r['material_id']}: min > wert")
+    if mx is not None and mx < w - 1e-9: err.append(f"{r['satz_id']} {r['material_id']}: max < wert")
+    by.setdefault(r["satz_id"], []).append(r)
+for sid, d in DS.items():
+    F = by.get(sid, [])
+    bz = [r for r in F if r["berechnung"] == "Bezug"]
+    if len(bz) != 1: err.append(f"{sid}: {len(bz)} Bezugszeilen"); continue
+    b = bz[0]
+    soll = "Flaeche" if d["satz_typ"] == "diesel" else PR[d["prozess_id"]]["bezug_material"]
+    if b["material_id"] != soll or f(b["wert"]) != 1 or b["richtung"] != "input": err.append(f"{sid}: Bezug falsch ({b['material_id']})")
+    if d["bezug"] != ("1 ha" if d["satz_typ"] == "diesel" else "1 t " + soll): err.append(f"{sid}: Bezugstext")
+    if d["satz_typ"] == "masse":
+        outs = [r for r in F if r["richtung"] == "output"]
+        if any(r["einheit"] != "t/t" for r in outs): err.append(f"{sid}: Einheit Masse")
+        if [r for r in F if r["richtung"] == "input" and r is not b]: err.append(f"{sid}: weiterer Input im Massensatz")
+        s = sum(f(r["wert"]) for r in outs)
+        if not 0.99 <= s <= 1.01: err.append(f"{sid}: Summe Outputs {s:.4f}")
+    else:
+        if [r for r in F if r["richtung"] == "output"]: err.append(f"{sid}: Output in Nicht-Massensatz")
+        if len(F) < 2: err.append(f"{sid}: kein Verbrauchswert")
+# Rechenwege nachrechnen
+ncal = 0
+for r in fl:
+    b = r["berechnung"]
+    if b in ("", "Bezug") or "Spanne" in b or "Annahme" in b or "Obergrenze" in b: continue
+    e = b.replace(",", ".")
+    e = re.sub(r"\b(kWh|t|kg|g|mol/L|g/mol|L/kg|MJ/t|m3|je|Faser|Garn|Staengel|ha|kW|h|Enzym|laut|Sheet|berechnet)\b", " ", e)
+    e = e.replace(" x ", "*").replace("/t", "").replace("/h", "")
+    if not re.fullmatch(r"[0-9.+\-*/() ]+", e): continue
+    try: v = eval(e)
+    except Exception: continue
+    ncal += 1; w = f(r["wert"])
+    if abs(v - w) > max(0.0015, 0.01 * abs(w)): err.append(f"{r['satz_id']} {r['material_id']}: Rechnung '{b}' = {v:.4f}, eingetragen {w}")
+print("Rechenwege nachgerechnet:", ncal)
+print(f"Pruefung: {len(mat)} Materialien, {len(pro)} Prozesse, {len(ds)} Saetze, {len(fl)} Fluesse")
+print("FEHLER:", len(err)); [print("  ", e) for e in err]
+print("HINWEISE:", len(warn)); [print("  ", w) for w in warn]
+print("Prozesse ohne Massenbilanz:", [r["prozess_id"] for r in pro if r["massenbilanz_vorhanden"] == "nein"])
+
+sys.exit(1 if err else 0)

@@ -1,0 +1,20 @@
+name: Datenbank pruefen
+
+on:
+  push:
+    paths:
+      - "data/db/**"
+      - "tests/**"
+      - ".github/workflows/check-db.yml"
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pruefung data/db
+        run: python tests/check_db.py
