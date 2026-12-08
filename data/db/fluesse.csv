@@ -80,6 +80,18 @@ TRW_WUR23;output;Roestverlust;0,1;;;t/t;
 TRW_GC21;input;Staengel_Schwad_wirr;1;;;t/t;Bezug
 TRW_GC21;output;Roeststroh_wirr;0,89;;;t/t;
 TRW_GC21;output;Roestverlust;0,11;;;t/t;
+WST_PRA11B;input;Bestand_Winter;1;;;t/t;Bezug
+WST_PRA11B;output;Bestand_Fruehjahr;0,6875;;;t/t;9,9 / 14,4
+WST_PRA11B;output;Winterverlust;0,3125;;;t/t;1 - 9,9 / 14,4
+FWS_SWE_FRU;input;Bestand_Fruehjahr;1;;;t/t;Bezug
+FWS_SWE_FRU;output;Roeststroh_Ballen_wirr;0,66;;;t/t;1 - 0,34
+FWS_SWE_FRU;output;Ernteverlust_Fruehjahr;0,34;;;t/t;
+FWS_PRA11;input;Bestand_Fruehjahr;1;;;t/t;Bezug
+FWS_PRA11;output;Roeststroh_Ballen_wirr;0,75;;;t/t;1 - 0,25
+FWS_PRA11;output;Ernteverlust_Fruehjahr;0,25;;;t/t;
+FNH_IVA15;input;Staengel_stehend_nach_Drusch;1;;;t/t;Bezug
+FNH_IVA15;output;Roeststroh_Ballen_wirr;0,35;0,2;0,5;t/t;1 - Verlust
+FNH_IVA15;output;Verlust_Winter_Ernte;0,65;0,5;0,8;t/t;Mitte der Spanne 0,50-0,80
 WRO_VDW08;input;Staengel_Schwad_parallel;1;;;t/t;Bezug
 WRO_VDW08;output;Roeststroh_parallel;0,81;;;t/t;6480 / 8000
 WRO_VDW08;output;Roestverlust;0,19;;;t/t;1 - 0,81

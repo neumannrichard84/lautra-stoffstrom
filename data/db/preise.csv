@@ -1,0 +1,20 @@
+eintrag_id;objekt;material_id;groesse;wert;wert_min;wert_max;einheit;bezug;bedingung;proxy_kultur;land;jahr;datenart;quelle_id;fundstelle;berechnung;hinweis
+PR01;Hanfstroh_Wittrock_Ernte;;Preis;150;;;EUR/t;netto frei Werk Prenzlau, 12 % Verrechnungsfeuchte;"gute Roestqualitaet; nicht fuer Fruehjahrsstroh und Winterhanf";;DE;2026;Praxisangabe;UCK26;Preise;;"veroeffentlichte Ankaufkondition; Zuordnung parallel/wirr offen"
+PR02;Hanfstroh_Direktdrusch;;Preis;150;;;EUR/t;netto frei Werk Prenzlau, 12 % Verrechnungsfeuchte;"gute Roestqualitaet; nicht fuer Fruehjahrsstroh und Winterhanf";;DE;2026;Praxisangabe;UCK26;Preise;;kurze Sorten
+PR03;Hanfstroh_Bluecher_Ernte;;Preis;190;;;EUR/t;netto frei Werk Prenzlau, 12 % Verrechnungsfeuchte;"gute Roestqualitaet; nicht fuer Fruehjahrsstroh und Winterhanf";;DE;2026;Praxisangabe;UCK26;Preise;;qualitaets- und verfahrensabhaengig
+PR04;Hanfstroh_Wittrock_Ernte;;Preis_TM;170,45;;;EUR/t TM;netto frei Werk Prenzlau;nicht fuer Fruehjahrsstroh und Winterhanf;;DE;2026;berechnet;UCK26;Preise;150 / 0,88;
+PR05;Hanfstroh_Bluecher_Ernte;;Preis_TM;215,91;;;EUR/t TM;netto frei Werk Prenzlau;nicht fuer Fruehjahrsstroh und Winterhanf;;DE;2026;berechnet;UCK26;Preise;190 / 0,88;
+PR06;Hanfstroh;;Erzeugerpreis;180;140;220;EUR/t;Faser und Schaeben gemeinsam, Feuchte nicht genannt;;;AT;2024;Praxisangabe;BAB24;Folie 20;Mitte der Spanne;Roestgrad nicht genannt
+PR07;Hanfroeststroh_Ballen;;Einkaufspreis;95;90;100;EUR/t;Einkauf Verarbeitungsanlage;;;DE;2004;Kalkulationswert;SAX04;S. 36, Tab. 39;Mitte der Spanne;historisch, Pilotanlage Jocketa
+PR08;Hanfroeststroh_lose;;Einkaufspreis;80;;;EUR/t;Einkauf Verarbeitungsanlage;;;DE;2004;Kalkulationswert;SAX04;S. 36;;"ca.; historisch"
+PR09;Gesamtfaser_technisch;Gesamtfaser_gereinigt;Preis;650;;;EUR/t;Produkt der mechanischen Gesamtfaserlinie;;;EU;2013;Kalkulationswert;EIHA13;Folie 14;;historischer Wert fuer oekonomische Allokation
+PR10;Hanffaser_textil;;Preis;1200;;;EUR/t;textile Faserqualitaet, nicht naeher bestimmt;;;EU;2023;Praxisangabe;ZVI23;Abschn. 1;;"ca.; Sekundaerangabe; Langfaser oder cottonisiert unklar"
+PR11;Faser_cottonisiert;Faser_cottonisiert;Preis;3000;;;EUR/t;Preis fuer oekonomische Allokation;;;FR;2024;Kalkulationswert;ECO312C;Economic allocation;;kein Handelspreis
+PR12;Hanfschaeben;;Preis;325;200;450;EUR/t;unterschiedliche Qualitaeten;;;EU;2022;Praxisangabe;ZVI23;Abschn. 1;Mitte der Spanne;Sekundaerangabe
+PR13;Hanfschaeben_Gesamtfaserlinie;;Preis;400;;;EUR/t;Preis fuer oekonomische Allokation;;;EU;2013;Kalkulationswert;EIHA13;Folie 14;;historisch
+PR14;Hanfsamen_konventionell;Samen;Erzeugerpreis;1300;;;EUR/t;Feuchte nicht genannt;;;AT;2024;Praxisangabe;BAB24;Folie 20;;aus EUR/kg umgerechnet
+PR15;Hanfsamen_hoeheres_Segment;Samen;Erzeugerpreis;2250;2000;2500;EUR/t;Feuchte nicht genannt;;;AT;2024;Praxisangabe;BAB24;Folie 20;Mitte der Spanne;vermutlich Bio, auf der Folie nicht so bezeichnet
+PR16;Hanfsamen_konventionell;Samen;Erzeugerpreis;1300;;;EUR/t;Erzeugerpreis;;;AT;2022;Praxisangabe;BAB22;Abschnitt Projektergebnisse;;
+PR17;Hanfsamen_bio;Samen;Erzeugerpreis;2200;;;EUR/t;Erzeugerpreis;;;AT;2022;Praxisangabe;BAB22;Abschnitt Projektergebnisse;;
+PR18;Hanfsamen;Samen;Erzeugerpreis;900;;;EUR/t;Deckungsbeitragsrechnung, Bio und konventionell nicht getrennt;;;DE;2025;Kalkulationswert;UCK25;Erloese;;kein gesicherter Marktpreis
+PR19;Staub_Faseraufschluss;Staub;Preis;50;;;EUR/t;positiver Produktwert;;;EU;2013;Kalkulationswert;EIHA13;Folie 14;;historischer Allokationswert, keine Entsorgungsgebuehr

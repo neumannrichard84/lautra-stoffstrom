@@ -1,31 +1,52 @@
-quelle_id;zitat;doi
-IVA14;Ivanovs et al. 2014, Engineering for Rural Development, Jelgava;
-DEB19;de Beus et al. 2019, nova-Institut, Tab. B;
-MH17;MultiHemp D7,3 2017 (nach Frank 2015, KTBL 2015, Essel 2013);
-TAN16;Tang et al. 2016, Ind. Crops Prod. 87, Tab. 9;10.1016/j.indcrop.2016.04.026
-DEL06;Deleuran und Flengmark 2006, J. Ind. Hemp;
-LFL03;LfL Sachsen 2003, Hanf-Abschlussbericht (Jocketa);
-DIS11;Dissanayake 2011 nach Turunen und van der Werf;
-BLE20;Bleuze et al. 2020, Ind. Crops Prod. 145, 112122;10.1016/j.indcrop.2020.112122
-WUR23;van den Oever et al. 2023, WUR Report 2509, Handbook of hemp cultivation;10.18174/642557
-GC21;Gomez-Campos et al. 2021, J. Clean. Prod. 281, 125177;10.1016/j.jclepro.2020.125177
-VDW08;van der Werf und Turunen 2008, Ind. Crops Prod. 27, 1-10;10.1016/j.indcrop.2007.05.003
-ATT18;Attafy 2018 (Flachs, Aegypten);
-ROZ23;Rozanska et al. 2023, Materials 16(23), 7436;10.3390/ma16237436
-GRE21;Gregoire et al. 2021, Ind. Crops Prod.;
-MUS18;Musio et al. 2018;
-MAT24;Comparative LCA of Bacterial and Thermochemical Retting of Hemp, Materials 2024, 17(16), 4164;
-PIN23;Pinsard 2023, Dissertation Toulouse INP;
-MEM25;Memento 2025 Fibres vegetales techniques (Novabuild);
-ATB08;ATB 2008 (Gusovius et al.);
-ECO312;ecoinvent 3,12 Doku 'decorticated fibre production, hemp, FR';
-PAT;US-Patent 11535954;
-HEMPT;Hempterra, Herstellerangabe;
-SEI05;SEI 2005 (Cherrett et al.), nach R. Gledhill Ltd 2004 bzw. Cranfield 2003;
-NOV20;Novikov 2020 (Abstract);
-FAN17;Fang et al. 2017, BioResources 12(1);
-LUE15;Luehr et al. 2015, Agronomy Research 13(1), 130-140;
-LUE12;Luehr et al. 2012, Landtechnik 67(4);
-GRE19;Gregoire et al. 2019, Ind. Crops Prod. 145, 111988;
-ANN;keine Quelle, Annahme;
-ALL26;Alliance for European Flax-Linen and Hemp 2026, Environmental Footprint Guide;
+quelle_id;zitat;doi;url
+IVA14;Ivanovs et al. 2014, Engineering for Rural Development, Jelgava;;
+DEB19;de Beus et al. 2019, nova-Institut, Tab. B;;
+MH17;MultiHemp D7,3 2017 (nach Frank 2015, KTBL 2015, Essel 2013);;https://multihemp.eu/media/2018/07/Deliverable_report_final_D7.3.pdf
+TAN16;Tang et al. 2016, Ind. Crops Prod. 87, Tab. 9;10.1016/j.indcrop.2016.04.026;
+DEL06;Deleuran und Flengmark 2006, J. Ind. Hemp;;
+LFL03;LfL Sachsen 2003, Hanf-Abschlussbericht (Jocketa);;
+DIS11;Dissanayake 2011 nach Turunen und van der Werf;;
+BLE20;Bleuze et al. 2020, Ind. Crops Prod. 145, 112122;10.1016/j.indcrop.2020.112122;
+WUR23;van den Oever et al. 2023, WUR Report 2509, Handbook of hemp cultivation;10.18174/642557;
+GC21;Gomez-Campos et al. 2021, J. Clean. Prod. 281, 125177;10.1016/j.jclepro.2020.125177;
+VDW08;van der Werf und Turunen 2008, Ind. Crops Prod. 27, 1-10;10.1016/j.indcrop.2007.05.003;
+ATT18;Attafy 2018 (Flachs, Aegypten);;
+ROZ23;Rozanska et al. 2023, Materials 16(23), 7436;10.3390/ma16237436;
+GRE21;Gregoire et al. 2021, Ind. Crops Prod.;;
+MUS18;Musio et al. 2018;;
+MAT24;Comparative LCA of Bacterial and Thermochemical Retting of Hemp, Materials 2024, 17(16), 4164;;
+PIN23;Pinsard 2023, Dissertation Toulouse INP;;
+MEM25;Memento 2025 Fibres vegetales techniques (Novabuild);;
+ATB08;ATB 2008 (Gusovius et al.);;
+ECO312;ecoinvent 3,12 Doku 'decorticated fibre production, hemp, FR';;
+PAT;US-Patent 11535954;;
+HEMPT;Hempterra, Herstellerangabe;;
+SEI05;SEI 2005 (Cherrett et al.), nach R. Gledhill Ltd 2004 bzw. Cranfield 2003;;
+NOV20;Novikov 2020 (Abstract);;
+FAN17;Fang et al. 2017, BioResources 12(1);;
+LUE15;Luehr et al. 2015, Agronomy Research 13(1), 130-140;;
+LUE12;Luehr et al. 2012, Landtechnik 67(4);;
+GRE19;Gregoire et al. 2019, Ind. Crops Prod. 145, 111988;;
+ANN;keine Quelle, Annahme;;
+ALL26;Alliance for European Flax-Linen and Hemp 2026, Environmental Footprint Guide;;
+PRA11;Prade 2011, Industrial Hemp (Cannabis sativa L.) - a high-yielding energy crop, Dissertation SLU Alnarp;;https://pub.epsilon.slu.se/8415/1/prade_t_111102.pdf
+SWE_FRU;Olsson und Nilsson 2008, Teknik foer vaarskoerd av hampa till straabraensle, SLU Studentarbeit (OSTI ETDEWEB 941242);;https://stud.epsilon.slu.se/13014/
+IVA15;Ivanovs et al. 2015, Agronomy Research;;
+PRA11B;Prade et al. 2011, Biomass and energy yield of industrial hemp grown for biogas and solid fuel, Biomass and Bioenergy 35, 3040-3049;10.1016/j.biombioe.2011.04.006;
+AG19;Agroscope 2019, Agroscope Transfer 291 (Strohballen);;https://ira.agroscope.ch/de-CH/Page/Einzelpublikation/Download?einzelpublikationId=43772
+LWKNI26;LWK Niedersachsen 2026, Den Naehrstoffentzug von Stroh richtig bewerten;;https://www.lwk-niedersachsen.de/lwk/news/35985_Den_Naehrstoffentzug_von_Stroh_richtig_bewerten
+NHN;Nutzhanf-Netzwerk, Exkursionsbericht Vogtlandfaser und Pahren Agrar (Jahr nicht geprueft);;https://nutzhanfnetzwerk.de/aktuelles/
+TLL05;Graf et al. 2005, TLL Leitlinie Faserhanf;;https://www.tlllr.de/www/daten/publikationen/leitlinien/hanf0805.pdf
+NAT24;NATUVALIS 2024, Anbaurichtlinien fuer Hanfstroh;;https://natuvalis.de/wp-content/uploads/2024/02/NATUVALIS_Anbaurichtlinien-fuer-Hanfstroh.pdf
+UCK26;Hanffaser Uckermark 2026, Strohankauf Landwirtschaft;;https://www.hanffaser.de/index.php/strohankauf-landwirtschaft
+UCK25;Hanffaser Uckermark, Seite Landwirtschaft (Deckungsbeitrag);;https://www.hanffaser.de/index.php/landwirtschaft
+GEI;Hanffaser Geiseltal, Info Hanfanbau fuer Landwirte (ohne Jahr);;https://hanffaser-geiseltal.de/.cm4all/uproc.php/0/aktuell/Info%20Hanfanbau.pdf
+DBFZ12;DBFZ 2012, DBFZ Report 13, Landwirtschaftliche Reststoffe;;https://www.dbfz.de/fileadmin/user_upload/Referenzen/DBFZ_Reports/DBFZ_Report_13.pdf
+DLR17;Hartfuss 2017, Lebenszyklusanalyse synthetischen Flugturbinentreibstoffes, Masterarbeit DLR;;https://elib.dlr.de/117812/1/Masterarbeit_Georg%20Hartfu%C3%9F.pdf
+ENE19;Economic Distance to Gather Agricultural Residues, Energies 12(16), 3086, 2019;10.3390/en12163086;
+BAB24;Bundesanstalt fuer Agrarwirtschaft und Bergbauernfragen 2024, Seminar 003, Hanfanalyse;;https://bab.gv.at/jdownloads/Publikationen/BAB/Seminarunterlagen/2024/
+BAB22;Bundesanstalt fuer Agrarwirtschaft und Bergbauernfragen 2022, BAB 053/22 Sektoranalyse Hanf;;https://bab.gv.at/index.php?Itemid=412&catid=110&id=2134
+SAX04;Saechsische Landesanstalt fuer Landwirtschaft 2004, Erprobung vereinfachter Anbau-, Ernte- und Verarbeitungstechnologien Hanf (evtl. gleicher Bericht wie LFL03, pruefen);;https://publikationen.sachsen.de/bdb/artikel/13585/documents/15496
+EIHA13;nova-Institut und EIHA 2013, Hemp LCA (Folien);;https://eiha.org/media/attach/1051/13-11-28_Hemp_LCA.pdf
+ZVI23;Zvirgzds et al. 2023, Particleboard Creation from Agricultural Waste Residue of Seed Hemp, Materials 16, 5316;10.3390/ma16155316;
+ECO312C;ecoinvent 3,12 Doku 'cottonized fibre production, hemp, FR' (nur Beschreibung, Datensatz nicht eingesehen);;https://ecoquery.ecoinvent.org/3.12/cutoff/dataset/276186

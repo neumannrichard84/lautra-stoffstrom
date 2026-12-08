@@ -21,8 +21,6 @@ for r in ds:
     if r["satz_typ"] not in ("masse", "energie", "diesel", "hilfsstoff"): err.append(f"{r['satz_id']}: Typ")
 for r in pro:
     if r["bezug_material"] not in M: err.append(f"{r['prozess_id']}: Bezugsmaterial fehlt")
-unused = Q - {r["quelle_id"] for r in ds}
-if unused: warn.append(f"Quellen ohne Datensatz: {sorted(unused)}")
 by = {}
 for r in fl:
     if r["satz_id"] not in DS: err.append(f"Fluss ohne Satz {r['satz_id']}")
@@ -51,17 +49,48 @@ for sid, d in DS.items():
         if len(F) < 2: err.append(f"{sid}: kein Verbrauchswert")
 # Rechenwege nachrechnen
 ncal = 0
-for r in fl:
+def nachrechnen(r, name):
+    global ncal
     b = r["berechnung"]
-    if b in ("", "Bezug") or "Spanne" in b or "Annahme" in b or "Obergrenze" in b: continue
+    if b in ("", "Bezug") or "Spanne" in b or "Annahme" in b or "Obergrenze" in b: return
     e = b.replace(",", ".")
     e = re.sub(r"\b(kWh|t|kg|g|mol/L|g/mol|L/kg|MJ/t|m3|je|Faser|Garn|Staengel|ha|kW|h|Enzym|laut|Sheet|berechnet)\b", " ", e)
     e = e.replace(" x ", "*").replace("/t", "").replace("/h", "")
-    if not re.fullmatch(r"[0-9.+\-*/() ]+", e): continue
+    if not re.fullmatch(r"[0-9.+\-*/() ]+", e): return
     try: v = eval(e)
-    except Exception: continue
+    except Exception: return
     ncal += 1; w = f(r["wert"])
-    if abs(v - w) > max(0.0015, 0.01 * abs(w)): err.append(f"{r['satz_id']} {r['material_id']}: Rechnung '{b}' = {v:.4f}, eingetragen {w}")
+    if abs(v - w) > max(0.0015, 0.01 * abs(w)): err.append(f"{name}: Rechnung '{b}' = {v:.4f}, eingetragen {w}")
+for r in fl: nachrechnen(r, f"{r['satz_id']} {r['material_id']}")
+# Zusatztabellen: ballen, fahrzeuge, preise (gleiche Spalten)
+DATENART = ("Messwert", "Praxisangabe", "Kalkulationswert", "berechnet")
+genutzt = {r["quelle_id"] for r in ds}
+zusatz = {}
+for n in ("ballen.csv", "fahrzeuge.csv", "preise.csv"):
+    if not os.path.exists(f"{D}/{n}"): continue
+    rows = load(n); zusatz[n] = rows
+    ids = [r["eintrag_id"] for r in rows]
+    if len(ids) != len(set(ids)): err.append(f"{n}: doppelte IDs")
+    for r in rows:
+        i = f"{n} {r['eintrag_id']}"
+        genutzt.add(r["quelle_id"])
+        if r["quelle_id"] not in Q: err.append(f"{i}: Quelle {r['quelle_id']} fehlt")
+        if r["material_id"] and r["material_id"] not in M: err.append(f"{i}: Material {r['material_id']} fehlt")
+        if r["datenart"] not in DATENART: err.append(f"{i}: datenart '{r['datenart']}'")
+        if r["jahr"] and not re.fullmatch(r"(19|20)[0-9]{2}", r["jahr"]): err.append(f"{i}: Jahr '{r['jahr']}'")
+        if not r["objekt"] or not r["groesse"] or not r["einheit"]: err.append(f"{i}: objekt, groesse oder einheit leer")
+        try:
+            w, mn, mx = f(r["wert"]), f(r["wert_min"]), f(r["wert_max"])
+        except ValueError:
+            err.append(f"{i}: Zahl nicht lesbar"); continue
+        if w is None: err.append(f"{i}: leerer Wert"); continue
+        if mn is not None and mn > w + 1e-9: err.append(f"{i}: min > wert")
+        if mx is not None and mx < w - 1e-9: err.append(f"{i}: max < wert")
+        if (mn is None) != (mx is None): err.append(f"{i}: nur min oder nur max")
+        if r["datenart"] == "berechnet" and not r["berechnung"]: err.append(f"{i}: berechnet ohne Rechenweg")
+        nachrechnen(r, i)
+unused = Q - genutzt
+if unused: warn.append(f"Quellen ohne Verwendung: {sorted(unused)}")
 print("Rechenwege nachgerechnet:", ncal)
 # Wege pruefen (falls vorhanden)
 if os.path.exists(f"{D}/wege.csv"):
@@ -82,8 +111,24 @@ if os.path.exists(f"{D}/wege.csv"):
                 err.append(f"{wid} Schritt {r['schritt']}: satz_id {sz} ist kein Massen-Satz von {p}")
             if i > 0 and PR[p]["bezug_material"] != st[i-1]["hauptoutput"]: err.append(f"{wid} Schritt {r['schritt']}: Input {PR[p]['bezug_material']} passt nicht zu {st[i-1]['hauptoutput']}")
     print("Wege geprueft:", len(W))
+# Ausschluesse: Prozesse, die nicht in derselben Kette vorkommen duerfen
+if os.path.exists(f"{D}/ausschluesse.csv"):
+    au = load("ausschluesse.csv")
+    for r in au:
+        for k in ("prozess_vorher", "prozess_nachher"):
+            if r[k] not in PR: err.append(f"{r['regel_id']}: Prozess {r[k]} fehlt")
+        if r["quelle_id"] not in Q: err.append(f"{r['regel_id']}: Quelle fehlt")
+    if os.path.exists(f"{D}/wege.csv"):
+        for wid, st in W.items():
+            ps = [r["prozess_id"] for r in st]
+            for r in au:
+                a, b = r["prozess_vorher"], r["prozess_nachher"]
+                if a in ps and b in ps and ps.index(a) < ps.index(b):
+                    err.append(f"{wid}: {a} vor {b} ist ausgeschlossen ({r['regel_id']})")
+    print("Ausschlussregeln geprueft:", len(au))
 
 print(f"Pruefung: {len(mat)} Materialien, {len(pro)} Prozesse, {len(ds)} Saetze, {len(fl)} Fluesse")
+for n, rows in zusatz.items(): print(f"  {n}: {len(rows)} Eintraege")
 print("FEHLER:", len(err)); [print("  ", e) for e in err]
 print("HINWEISE:", len(warn)); [print("  ", w) for w in warn]
 print("Prozesse ohne Massenbilanz:", [r["prozess_id"] for r in pro if r["massenbilanz_vorhanden"] == "nein"])

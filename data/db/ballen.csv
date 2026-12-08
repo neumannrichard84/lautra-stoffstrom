@@ -1,0 +1,17 @@
+eintrag_id;objekt;material_id;groesse;wert;wert_min;wert_max;einheit;bezug;bedingung;proxy_kultur;land;jahr;datenart;quelle_id;fundstelle;berechnung;hinweis
+BA01;Rundballen_120x120;;Masse;160;;;kg;Breite 1,20 m, Durchmesser 1,20 m;;Getreidestroh;CH;2019;Kalkulationswert;AG19;Tab. 7;;
+BA02;Rundballen_120x150;;Masse;250;;;kg;Breite 1,20 m, Durchmesser 1,50 m;;Getreidestroh;CH;2019;Kalkulationswert;AG19;Tab. 7;;
+BA03;Rundballen;;Masse;260;240;280;kg;Ballenmass nicht genannt;;Getreidestroh;DE;2026;Praxisangabe;LWKNI26;Abschnitt Strohverkauf;Mitte der Spanne;
+BA04;Quaderballen;;Masse;450;;;kg;"Ballenmass nicht genannt; Fruehjahrspressung von ueberwintertem Schwad";;;DE;;Praxisangabe;NHN;Exkursionsbericht;;"ca.; laut Recherche, nicht selbst geprueft"
+BA05;Quaderballen_200x80x90;;Masse;180;;;kg;2,00 x 0,80 x 0,90 m;;Getreidestroh;CH;2019;Kalkulationswert;AG19;Tab. 7;;
+BA06;Quaderballen_240x120x70;;Masse;300;;;kg;2,40 x 1,20 x 0,70 m;;Getreidestroh;CH;2019;Kalkulationswert;AG19;Tab. 7;;
+BA07;Quaderballen;;Pressdichte;170;;;kg/m3;Roeststroh;;;DE;2005;Kalkulationswert;TLL05;S. 11, Tab. 5;;Kalkulationsannahme auf KTBL-Basis
+BA08;Rundballen_120x120;;Ballendichte;118;;;kg/m3;Masse / Zylindervolumen;;Getreidestroh;CH;2019;berechnet;AG19;Tab. 7;160 / (3,1416 x 0,6 x 0,6 x 1,2);
+BA09;Rundballen_120x150;;Ballendichte;118;;;kg/m3;Masse / Zylindervolumen;;Getreidestroh;CH;2019;berechnet;AG19;Tab. 7;250 / (3,1416 x 0,75 x 0,75 x 1,2);
+BA10;Quaderballen_240x120x70;;Ballendichte;149;;;kg/m3;Masse / Quadervolumen;;Getreidestroh;CH;2019;berechnet;AG19;Tab. 7;300 / (2,4 x 1,2 x 0,7);
+BA11;Rundballen;;Lagerdichte;80;;;kg/m3;Lagerraum mit Zwischenraeumen;;Getreidestroh;CH;2019;Kalkulationswert;AG19;Tab. 7;;nicht mit Pressdichte gleichsetzen
+BA12;Quaderballen;;Lagerdichte;122,5;115;130;kg/m3;Lagerraum mit Zwischenraeumen;;Getreidestroh;CH;2019;Kalkulationswert;AG19;Tab. 7;Mitte der Spanne;kleine bzw. grosse Quaderballen
+BA13;Quaderballen;;Feuchte;12;10;14;%;Wassergehalt bei Fruehjahrspressung nach Ueberwinterung im Schwad;;;DE;;Praxisangabe;NHN;Exkursionsbericht;Mitte der Spanne;laut Recherche, nicht selbst geprueft
+BA14;Ballen;;Feuchte_max;15;;;%;Wassergehalt bei Anlieferung;;;DE;2024;Praxisangabe;NAT24;S. 3;;Lieferanforderung
+BA15;Ballen;;Feuchte_max;15;;;%;Wassergehalt Stroh;;;DE;2005;Praxisangabe;TLL05;S. 10, Tab. 4;;Qualitaetsziel
+BA16;Ballen;;Feuchte_max_Annahme;30;;;%;Restfeuchte bei Anlieferung;;;DE;2026;Praxisangabe;UCK26;Preise;;betriebsspezifisch, keine Empfehlung zur Lagerfeuchte

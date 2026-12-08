@@ -38,3 +38,10 @@ Enzym;Enzym als Reinstoff (Pektinase);t;Hilfsstoff
 Weichmacher;Weichmacher fuer Faserbehandlung;t;Hilfsstoff
 Saeure;Saeure fuer Neutralisation;t;Hilfsstoff
 nicht_zugeordnet;Rest, den die Quelle keinem Produkt zuordnet;t TM;Rest
+Bestand_Winter;oberirdischer Bestand im Herbst, der ueber Winter stehen bleibt (Bezug: Herbstbestand);t TM;Biomasse
+Winterverlust;"Verlust ueber Winter: abgefallene Blaetter, Blueten und Samen sowie Abbau; ohne Ernteverlust";t TM;Verlust
+Bestand_Samenreife;oberirdischer Bestand zur Samenreife;t TM;Biomasse
+Staengel_stehend_nach_Drusch;Staengel, die nach dem Herbstdrusch ueber Winter stehen bleiben;t TM;Biomasse
+Bestand_Fruehjahr;oberirdischer Bestand im Fruehjahr nach Winterstand, vor der Ernte;t TM;Biomasse
+Ernteverlust_Fruehjahr;Verlust beim Abwalzen, Schwaden und Pressen des ueberwinterten Bestands;t TM;Verlust
+Verlust_Winter_Ernte;Winterverlust und Ernteverlust zusammen, wenn die Quelle beides nicht trennt;t TM;Verlust

@@ -27,6 +27,10 @@ TRW_BLE20_BL;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;;FR;Volltext
 TRW_BLE20_SR;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife | Wert gilt fuer Tauroeste allgemein
 TRW_WUR23;Taueroeste_wirr;WUR23;masse;1 t Staengel_Schwad_wirr;I;;NL;Volltext;Abb. 24, 1000 auf 900 kg | Wert gilt fuer Tauroeste allgemein
 TRW_GC21;Taueroeste_wirr;GC21;masse;1 t Staengel_Schwad_wirr;I;Flachs;FR;Volltext;Flachs, Feuchtmasse | Wert gilt fuer Tauroeste allgemein
+WST_PRA11B;Winterstand;PRA11B;masse;1 t Bestand_Winter;V;;SE;Abstract;"mehrjaehrige Feldversuche Suedschweden: oberirdische Biomasse Herbst 14,4, Februar-April 9,9 t TM/ha; laut Recherche stehender Bestand vor Ernteverlusten, im Volltext nicht selbst geprueft"
+FWS_SWE_FRU;Fruehjahrsernte_Winterstand;SWE_FRU;masse;1 t Bestand_Fruehjahr;V;;SE;Abstract;"Feldversuch bei Lund, Brennstoff-Hanf: Ertrag im Feld geschaetzt 12 t TM/ha, Ballen gewogen; laut Recherche Verlust vom stehenden Fruehjahrsbestand bis Ballen"
+FWS_PRA11;Fruehjahrsernte_Winterstand;PRA11;masse;1 t Bestand_Fruehjahr;A;;SE;Volltext;Kalkulationsannahme in Oekobilanz (Abschn. 2.6.2): Ernteverlust Fruehjahr 25 % (Herbst 10 %), kein Messwert
+FNH_IVA15;Fruehjahrsernte_nach_Herbstdrusch;IVA15;masse;1 t Staengel_stehend_nach_Drusch;V;;LV;Volltext (Tagungsband);"zweistufig: Samen im Herbst gedroschen, Staengel im Fruehjahr; Verlust bezogen auf Staengel"
 WRO_VDW08;Wasserroeste;VDW08;masse;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);8000 auf 6480 kg, inkl. 10 % Lagerverlust im Freien
 WRO_VDW08_W;Wasserroeste;VDW08;hilfsstoff;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);Wasser fuer die Roeste
 WRO_VDW08_E;Wasserroeste;VDW08;energie;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);Primaerenergie fuer Beheizen mit Erdgas statt Thermalwasser

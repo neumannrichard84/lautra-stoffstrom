@@ -1,16 +1,20 @@
 # hanf_db – Hanf-Prozessdaten im Long-Format
 
-Stand: 07.12.2026. Ursprung: Sheet „Hanf Prozesstabelle Feld bis Halbzeug“, Revision 17. Das Sheet ist verworfen, gepflegt werden nur noch diese CSV-Dateien.
-Änderungen seitdem: neuer Prozess `Schwinglinie` (Brechen + Schwingen, ohne Hecheln), Memento aus `Flachslinie_gesamt` dorthin verschoben, Weg A2 ergänzt.
+Stand: 08.12.2026. Ursprung: Sheet „Hanf Prozesstabelle Feld bis Halbzeug“, Revision 17. Das Sheet ist verworfen, gepflegt werden nur noch diese CSV-Dateien.
+Änderungen seitdem:
+- neuer Prozess `Schwinglinie` (Brechen + Schwingen, ohne Hecheln), Memento aus `Flachslinie_gesamt` dorthin verschoben, Weg A2 ergänzt
+- 08.12.2026: Winterstand in zwei Prozesse geteilt (`Winterstand`, `Fruehjahrsernte_Winterstand`); neue Tabellen `ballen.csv`, `fahrzeuge.csv`, `preise.csv`, `ausschluesse.csv`; `quellen.csv` hat eine Spalte `url`
 Alle CSV-Dateien: Trenner `;`, Dezimalkomma, nur ASCII, Zeilenende CRLF. Sie lassen sich in Excel mit deutschen Einstellungen direkt öffnen.
 
 ## Dateien und Verknüpfung
 
 ```
-quellen.csv  <-- datensaetze.csv --> prozesse.csv
-                      |
-                      v
-                 fluesse.csv --> materialien.csv
+quellen.csv  <-- datensaetze.csv --> prozesse.csv <-- wege.csv
+     ^                |                     ^
+     |                v                     |
+     |           fluesse.csv --> materialien.csv     ausschluesse.csv
+     |                                ^
+     +-- ballen.csv, fahrzeuge.csv, preise.csv (material_id nur bei preise, optional)
 ```
 
 | Datei | Ein Eintrag ist … | Schlüssel |
@@ -21,6 +25,10 @@ quellen.csv  <-- datensaetze.csv --> prozesse.csv
 | `datensaetze.csv` | ein in sich stimmiger Wertesatz für einen Prozess aus einer Quelle | `satz_id` → `prozess_id`, `quelle_id` |
 | `fluesse.csv` | ein Input oder Output eines Datensatzes | `satz_id` + `material_id` |
 | `wege.csv` | ein Schritt einer Prozesskette | `weg_id` + `schritt` |
+| `ausschluesse.csv` | ein Prozesspaar, das nicht in derselben Kette vorkommen darf | `regel_id` |
+| `ballen.csv` | ein Wert zu einem Ballentyp (Masse, Dichte, Feuchte) aus einer Quelle | `eintrag_id` |
+| `fahrzeuge.csv` | ein Wert zu einem Fahrzeug oder einer Logistikvariante (Zuladung, Diesel, Kosten) | `eintrag_id` |
+| `preise.csv` | ein Preis für ein Produkt aus einer Quelle | `eintrag_id` |
 
 Prozesse hängen über gleiche `material_id` zusammen: Was bei einem Prozess Output ist, kann bei einem anderen Input sein.
 
@@ -32,6 +40,37 @@ Prozesse hängen über gleiche `material_id` zusammen: Was bei einem Prozess Out
 4. Spannen stehen in `wert_min` und `wert_max`. `wert` ist dann die Mitte. Leer heißt: Die Quelle nennt einen Einzelwert.
 5. `berechnung` ist leer, wenn der Wert so in der Quelle steht. Sonst steht dort der Rechenweg.
 6. `satz_typ`: `masse`, `energie`, `diesel` oder `hilfsstoff`. Ein Modell kombiniert je Prozess einen Massen-Satz mit passenden Energie-, Diesel- und Hilfsstoff-Sätzen.
+
+## Winterstand (08.12.2026)
+
+Der Weg über den Winter hat jetzt zwei Verluste, die nacheinander wirken:
+
+| Prozess | Bezug | Sätze |
+|---|---|---|
+| `Winterstand` | 1 t Herbstbestand (`Bestand_Winter`) | `WST_PRA11B`: 31,25 % `Winterverlust` (Prade et al. 2011: 14,4 → 9,9 t TM/ha) |
+| `Fruehjahrsernte_Winterstand` | 1 t Frühjahrsbestand (`Bestand_Fruehjahr`) | `FWS_SWE_FRU`: 34 % `Ernteverlust_Fruehjahr` (Feldversuch, V); `FWS_PRA11`: 25 % (Annahme, A) |
+
+Gesamtverlust: 1 − (1 − 0,3125) × (1 − 0,34) = 54,6 %, mit der Annahme 25 % sind es 48,4 %.
+`Fruehjahrsernte_nach_Herbstdrusch` (Ivanovs 2015) trennt beide Verluste nicht. Dort heißt der Output `Verlust_Winter_Ernte`.
+
+Winterhanf und Frühjahrsstroh gehen nicht in die Langfaserkette. Das steht als Regel in `ausschluesse.csv`, die Prüfung meldet einen Fehler, wenn ein Weg dagegen verstößt. Hanffaser Uckermark nimmt Frühjahrsstroh nicht an. Welche Abnehmer es gibt, legen die Prozessketten fest.
+
+## Ballen, Fahrzeuge, Preise
+
+Alle drei Tabellen haben dieselben Spalten. Eine Zeile ist ein Wert aus einer Quelle:
+`objekt` (Ballentyp, Fahrzeug oder Produkt), `groesse` (zum Beispiel `Masse`, `Diesel_beladen`, `Preis`), `wert`, `wert_min`, `wert_max`, `einheit`, `bezug`, `bedingung`, `proxy_kultur`, `land`, `jahr`, `datenart`, `quelle_id`, `fundstelle`, `berechnung`, `hinweis`.
+In `preise.csv` verweist `material_id` auf `materialien.csv`, wenn das Produkt eindeutig zugeordnet werden kann. Sonst bleibt die Spalte leer.
+
+| `datenart` | Bedeutung |
+|---|---|
+| `Messwert` | gemessen |
+| `Praxisangabe` | Angabe eines Betriebs oder Verbands, nicht gemessen |
+| `Kalkulationswert` | Annahme oder Planwert in einer Kalkulation oder einem Modell |
+| `berechnet` | von uns aus Quellenwerten berechnet, Rechenweg in `berechnung` |
+
+Übernommen aus der ChatGPT-Recherche vom 08.12.2026 (Nutzhanf_Stoffstrommodell_Lausitz_Recherche.pdf). Werte mit „laut Recherche, nicht selbst geprüft“ im Hinweis sind nicht im Original nachgesehen. Werte, die die Recherche nicht gefunden hat, stehen nicht in den Tabellen.
+
+**Diesel beim Transport:** MultiHemp D7.3 (S. 30) rechnet 0,4 l/t so: Lkw EURO5 mit 9 t, 6 l/100 km, 60 km **Hin- und Rückfahrt**. Die 6 l/100 km sind eine Annahme ohne Quelle und für einen Lkw sehr niedrig. Hartfuß (DLR 2017) rechnet mit 22,7 l/100 km leer und 29,2 l/100 km beladen. Beide stehen in `fahrzeuge.csv`, keiner ist Standard.
 
 ## Reifegrad (`reifegrad`)
 
@@ -53,7 +92,7 @@ Vorgeschlagene Auswahlregel: Industrie zuerst (I, P, V, U, L, A), mit Laborwerte
 
 ## Prozesse ohne Massenbilanz
 
-`Maehen_Haeckseln`, `Standroeste_Ueberwintern`, `Fruehjahrsernte`, `Osmotisches_Degumming`, `Brecherlinie`, `Faserreinigung` und `Feldhaecksler_Trennung` haben keinen Massen-Satz. Die Werte im Sheet reichen dafür nicht, oder sie lassen sich nicht eindeutig einem Output zuordnen. Bei `Standroeste_Ueberwintern` und `Fruehjahrsernte` sind die Stängelverluste nach Ivanovs 2014/2015 Ernteverluste und kein Röstverlust. Sie stehen deshalb nur in `prozesse.hinweis_aus_sheet`.
+`Maehen_Haeckseln`, `Herbstdrusch_stehend`, `Osmotisches_Degumming`, `Brecherlinie`, `Faserreinigung` und `Feldhaecksler_Trennung` haben keinen Massen-Satz. Die Werte reichen dafür nicht, oder sie lassen sich nicht eindeutig einem Output zuordnen.
 
 ## Prüfung
 
@@ -65,7 +104,9 @@ Beim Erstellen wurde geprüft:
 - Massenbilanzen
 - min ≤ wert ≤ max
 - beim ersten Aufbau: jeden unveränderten Wert gegen den Text des Sheets (123 Werte)
-- jeden einfachen Rechenweg durch Nachrechnen (jetzt 68 Rechnungen)
+- jeden einfachen Rechenweg durch Nachrechnen (jetzt 86 Rechnungen)
 - alle Wege: Prozesse vorhanden, Schritte lückenlos, Output passt zum nächsten Input
+- kein Weg verstößt gegen `ausschluesse.csv`
+- `ballen`, `fahrzeuge`, `preise`: Quelle vorhanden, `datenart` erlaubt, Zahlen lesbar, min ≤ wert ≤ max, Rechenweg bei `berechnet` vorhanden und nachgerechnet
 
 Ergebnis beim Erstellen: 0 Fehler.

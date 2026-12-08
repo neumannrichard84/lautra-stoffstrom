@@ -1,0 +1,42 @@
+eintrag_id;objekt;material_id;groesse;wert;wert_min;wert_max;einheit;bezug;bedingung;proxy_kultur;land;jahr;datenart;quelle_id;fundstelle;berechnung;hinweis
+FA01;Traktor_Strohhaenger;;Zuladung;7,5;7;8;t/Fuhre;Hanfstrohballen, tatsaechliche Ladung;;;DE;;Praxisangabe;GEI;S. 7;Mitte der Spanne;nicht die technische Nutzlast
+FA02;Lkw;;Zuladung;10,5;10;11;t/Fuhre;Hanfstrohballen, tatsaechliche Ladung;;;DE;;Praxisangabe;GEI;S. 7;Mitte der Spanne;Bauart nicht genannt
+FA03;Sattelzug;;Ladevolumen;91,8;;;m3;Ladeflaeche 13,6 x 2,5 m, Stapelhoehe 2,7 m;;Getreidestroh;DE;2012;berechnet;DBFZ12;S. 70-71;13,6 x 2,5 x 2,7;
+FA04;Lkw_Anhaenger;;Ladevolumen;105,3;;;m3;zwei Plattformen 7,8 x 2,5 m, Stapelhoehe 2,7 m;;Getreidestroh;DE;2012;berechnet;DBFZ12;S. 70-71;2 x 7,8 x 2,5 x 2,7;
+FA05;Traktor_2_Plattformanhaenger;;Ladevolumen;105,3;;;m3;zwei Plattformen 7,8 x 2,5 m, Stapelhoehe 2,7 m;;Getreidestroh;DE;2012;berechnet;DBFZ12;S. 70-71;2 x 7,8 x 2,5 x 2,7;
+FA06;Sattelzug;;Ballen_je_Fuhre;36;;;Ballen;Quaderballen 2,2 x 1,2 x 0,9 m, drei Lagen;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 70;;
+FA07;Lkw_Anhaenger;;Ballen_je_Fuhre;36;;;Ballen;Quaderballen 2,2 x 1,2 x 0,9 m, drei Lagen;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 70;;
+FA08;Traktor_2_Plattformanhaenger;;Ballen_je_Fuhre;36;;;Ballen;Quaderballen 2,2 x 1,2 x 0,9 m, drei Lagen;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 70;;
+FA09;Transportgespann_landw;;Ballen_je_Fuhre;48;;;Ballen;Quaderballen 2,2 x 1,2 x 0,9 m;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71;;Feld bis Zwischenlager, nicht pauschal fuer Strassenverkehr
+FA10;Lkw_schwer_26t;;Nutzlast;26;;;t;technische Modellnutzlast;;Getreidestroh;DE;2017;Kalkulationswert;DLR17;S. 24, Tab. 20;;
+FA11;Lkw_schwer_26t;;Ladevolumen;78,34;;;m3;Transportmodell;;Getreidestroh;DE;2017;Kalkulationswert;DLR17;S. 25, Tab. 21;;
+FA12;Lkw_schwer_26t;;Zuladung;11,75;;;t/Fuhre;78,34 m3 bei 150 kg/m3, volumenbegrenzt;;Getreidestroh;DE;2017;berechnet;DLR17;S. 25, Tab. 21;78,34 x 0,15;
+FA13;Lkw_schwer_26t;;Auslastung_Nutzlast;45,2;;;%;Zuladung / Nutzlast;;Getreidestroh;DE;2017;berechnet;DLR17;S. 25, Tab. 21;11,75 / 26 x 100;
+FA14;Lkw_schwer_26t;;Diesel_leer;22,7;;;l/100 km;Leerfahrt;;Getreidestroh;DE;2017;Kalkulationswert;DLR17;S. 25, Tab. 21;;Modell nach DIN EN 16258
+FA15;Lkw_schwer_26t;;Diesel_beladen;29,2;;;l/100 km;11,75 t Strohballen;;Getreidestroh;DE;2017;Kalkulationswert;DLR17;S. 25, Tab. 21;;
+FA16;Lkw_schwer_26t;;Diesel_voll;37,1;;;l/100 km;26 t Ladung;;Getreidestroh;DE;2017;Kalkulationswert;DLR17;S. 24-25, Tab. 20-21;;Vergleichswert
+FA17;Lkw_schwer_26t;;Diesel_je_tkm;0,0249;;;l/(t km);Lastfahrt ohne Rueckfahrt;;Getreidestroh;DE;2017;berechnet;DLR17;S. 25, Tab. 21;29,2 / 100 / 11,75;
+FA18;Lkw_schwer_26t;;Diesel_je_tkm_mit_Leerfahrt;0,0442;;;l/(t km);Lastfahrt plus gleich lange Leerfahrt, je km einfache Entfernung;;Getreidestroh;DE;2017;berechnet;DLR17;S. 25, Tab. 21;(29,2 + 22,7) / 100 / 11,75;
+FA19;Lkw_schwer_26t;;Be_Entladezeit;1,3;;;min/t;Strohballenumschlag;;Getreidestroh;DE;2017;Kalkulationswert;DLR17;S. 26, Tab. 23;;Laden und Entladen nicht getrennt
+FA20;Lkw_EURO5_9t;;Nutzlast;9;;;t;Roeststroh;;;EU;2017;Kalkulationswert;MH17;S. 30, Abschn. 3.1.3;;Annahme der Autoren, keine Quelle genannt
+FA21;Lkw_EURO5_9t;;Diesel_Fahrt;6;;;l/100 km;Mittel der Fahrt;;;EU;2017;Kalkulationswert;MH17;S. 30, Abschn. 3.1.3;;"Annahme ohne Quelle; fuer einen Lkw unplausibel niedrig (DLR17: 22,7 leer, 29,2 beladen)"
+FA22;Lkw_EURO5_9t;;Fahrstrecke;60;;;km;Hin- und Rueckfahrt Feld-Werk;;;EU;2017;Kalkulationswert;MH17;S. 30, Abschn. 3.1.3;;60 km ist die Rundfahrt, also 30 km einfache Entfernung
+FA23;Lkw_EURO5_9t;;Diesel_je_t;0,4;;;l/t;60 km Rundfahrt, 9 t;;;EU;2017;berechnet;MH17;S. 30, Abschn. 3.1.3;6 / 100 x 60 / 9;
+FA24;Lkw_EURO5_9t;;Geschwindigkeit;50;;;km/h;Mittel;;;EU;2017;Kalkulationswert;MH17;S. 30, Abschn. 3.1.3;;
+FA25;Lkw_EURO5_9t;;Ladezeit;0,5;;;h/Fuhre;Beladen;;;EU;2017;Kalkulationswert;MH17;S. 30, Abschn. 3.1.3;;
+FA26;Lkw_EURO5_9t;;Entladezeit;0,5;;;h/Fuhre;Entladen;;;EU;2017;Kalkulationswert;MH17;S. 30, Abschn. 3.1.3;;
+FA27;Logistik_Direktanlieferung;;Kraftstoff_je_t;2;;;l/t;10 km zum Verarbeiter, mit Umschlag;;;DE;2005;Kalkulationswert;TLL05;Tab. 8, Variante C;;Kraft- und Schmierstoff, nicht reiner Fahrdiesel
+FA28;Traktor_Strohhaenger;;Transportkosten;10;;;EUR/t;Entfernung bis ca. 30 km;;;DE;;Praxisangabe;GEI;S. 7;;"ca.; Preisstand nicht genannt"
+FA29;Lkw;;Transportkosten;25;;;EUR/t;100 km einfache Entfernung;;;DE;;Praxisangabe;GEI;S. 7;;"ca.; Preisstand nicht genannt"
+FA30;Lkw;;Transportkosten_je_km;0,25;;;EUR/(t km);100 km einfache Entfernung;;;DE;;berechnet;GEI;S. 7;25 / 100;mittlere Kosten, keine Grenzkosten je km
+FA31;Logistik_Direktanlieferung;;Transport_Umschlagkosten;6;;;EUR/t;10 km zum Verarbeiter, ohne Zwischenlager;;;DE;2005;Kalkulationswert;TLL05;Tab. 5 und 8, Variante C;;historisch
+FA32;Logistik_Zwischenlager;;Transport_Lagerkosten;30,5;19;42;EUR/t;mit Zwischenlager, verschiedene Varianten;;;DE;2005;Kalkulationswert;TLL05;Tab. 8;Mitte der Spanne;historisch
+FA33;Traktor_120kW;;Kosten_fix;12,2;;;EUR/h;Standardtraktor 120 kW, ohne Anhaenger;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA34;Traktor_120kW;;Kosten_variabel;32,88;;;EUR/h;Standardtraktor 120 kW, ohne Anhaenger;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA35;Plattformanhaenger;;Kosten_fix;2,78;;;EUR/h;Tabellenposition Anhaenger;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;"historisch; Einzelanhaenger oder Gespann unklar"
+FA36;Plattformanhaenger;;Kosten_variabel;1,6;;;EUR/h;Tabellenposition Anhaenger;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA37;Lkw_Anhaenger;;Kosten_fix;10,75;;;EUR/h;Fahrzeuggespann 300 kW;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA38;Lkw_Anhaenger;;Kosten_variabel;46,94;;;EUR/h;Fahrzeuggespann 300 kW;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA39;Sattelzug;;Kosten_fix;11,79;;;EUR/h;Zugmaschine mit Plattformauflieger;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA40;Sattelzug;;Kosten_variabel;49,04;;;EUR/h;Zugmaschine mit Plattformauflieger;;Getreidestroh;DE;2012;Kalkulationswert;DBFZ12;S. 71, Tab. 19;;historisch
+FA41;Traktor_Selbstladewagen;;Transportkosten_je_km;1,02;;;EUR/(t km);Weizenstroh, Selbstladewagen;;Getreidestroh;ES;2019;Kalkulationswert;ENE19;Tab. 4, Abschn. 3.2;;kein Plattformwagen
