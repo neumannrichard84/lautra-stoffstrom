@@ -18,7 +18,8 @@ for r in ds:
     if r["prozess_id"] not in PR: err.append(f"{r['satz_id']}: Prozess fehlt")
     if r["quelle_id"] not in Q: err.append(f"{r['satz_id']}: Quelle fehlt")
     if r["reifegrad"] not in "IPVLAU" or len(r["reifegrad"]) != 1: err.append(f"{r['satz_id']}: Reifegrad")
-    if r["satz_typ"] not in ("masse", "energie", "diesel", "hilfsstoff"): err.append(f"{r['satz_id']}: Typ")
+    if r["satz_typ"] not in ("masse", "energie", "diesel", "hilfsstoff", "kosten"): err.append(f"{r['satz_id']}: Typ")
+    if not r.get("kultur"): err.append(f"{r['satz_id']}: kultur leer")
 for r in pro:
     if r["bezug_material"] not in M: err.append(f"{r['prozess_id']}: Bezugsmaterial fehlt")
 by = {}
@@ -37,7 +38,7 @@ for sid, d in DS.items():
     b = bz[0]
     soll = "Flaeche" if d["satz_typ"] == "diesel" else PR[d["prozess_id"]]["bezug_material"]
     if b["material_id"] != soll or f(b["wert"]) != 1 or b["richtung"] != "input": err.append(f"{sid}: Bezug falsch ({b['material_id']})")
-    if d["bezug"] != ("1 ha" if d["satz_typ"] == "diesel" else "1 t " + soll): err.append(f"{sid}: Bezugstext")
+    if d["bezug"] != ("1 ha" if soll == "Flaeche" else "1 t " + soll): err.append(f"{sid}: Bezugstext")
     if d["satz_typ"] == "masse":
         outs = [r for r in F if r["richtung"] == "output"]
         if any(r["einheit"] != "t/t" for r in outs): err.append(f"{sid}: Einheit Masse")
@@ -46,7 +47,23 @@ for sid, d in DS.items():
         if not 0.99 <= s <= 1.01: err.append(f"{sid}: Summe Outputs {s:.4f}")
     else:
         if [r for r in F if r["richtung"] == "output"]: err.append(f"{sid}: Output in Nicht-Massensatz")
-        if len(F) < 2: err.append(f"{sid}: kein Verbrauchswert")
+        if len(F) < 2 and d["satz_typ"] != "kosten": err.append(f"{sid}: kein Verbrauchswert")
+# Kosten (kosten.csv): Satz vorhanden und vom Typ kosten, Zahlen lesbar, Summen nachrechnen
+if os.path.exists(f"{D}/kosten.csv"):
+    ko = load("kosten.csv"); KS = {}
+    for r in ko:
+        if r["satz_id"] not in DS or DS[r["satz_id"]]["satz_typ"] != "kosten": err.append(f"kosten.csv: {r['satz_id']} kein Kostensatz")
+        try: KS.setdefault(r["satz_id"], {})[r["kostenart"]] = f(r["wert"])
+        except Exception: err.append(f"kosten.csv: {r['satz_id']} {r['kostenart']} Zahl")
+    for sid, d in DS.items():
+        if d["satz_typ"] == "kosten" and sid not in KS: err.append(f"{sid}: keine Zeilen in kosten.csv")
+    for sid, k in KS.items():
+        dk = sum(v for a, v in k.items() if a.startswith("Direktkosten_"))
+        ae = k["Maschinen_variabel"] + k["Dienstleistung"] + k["Zins_Arbeitserledigung"] + k["Maschinen_fix"] + k["Lohn"]
+        for name, soll_, ist in (("Direktkosten", dk, k["Direktkosten"]), ("Arbeitserledigungskosten", ae, k["Arbeitserledigungskosten"]),
+                                  ("Gesamtkosten", k["Direktkosten"] + k["Arbeitserledigungskosten"], k["Gesamtkosten"])):
+            if abs(soll_ - ist) > 0.03: err.append(f"{sid}: {name} {ist} statt {soll_:.2f}")
+    print(f"  kosten.csv: {len(KS)} Kostensaetze geprueft")
 # Rechenwege nachrechnen
 ncal = 0
 def nachrechnen(r, name):
@@ -66,7 +83,7 @@ for r in fl: nachrechnen(r, f"{r['satz_id']} {r['material_id']}")
 DATENART = ("Messwert", "Praxisangabe", "Kalkulationswert", "berechnet")
 genutzt = {r["quelle_id"] for r in ds}
 zusatz = {}
-for n in ("ballen.csv", "fahrzeuge.csv", "preise.csv"):
+for n in ("ballen.csv", "fahrzeuge.csv", "preise.csv", "anbau.csv"):
     if not os.path.exists(f"{D}/{n}"): continue
     rows = load(n); zusatz[n] = rows
     ids = [r["eintrag_id"] for r in rows]

@@ -1,0 +1,20 @@
+id;typ;name;betriebsstelle;adresse;plz;ort;land;erreichbarkeit;gleis;nutzlaenge_m;oberleitung_m;anbindung;produktkategorie;verladung;ladekante_m;flaeche_m2;status;quelle;hinweis
+U01;Ladestelle;Bautzen Ladestrasse 1;Bautzen - DBZ;Liselotte-Herrmann-Strasse 13;02625;Bautzen;Sachsen;A4, B96, ca. 3 km;46;310;0;einseitig;Be-,Entladung 3;S;180;;in Betrieb;DBIL26;Seite 120
+U02;Ladestelle;Bautzen Ladestrasse 2;Bautzen - DBZ;Liselotte-Herrmann-Strasse 13;02625;Bautzen;Sachsen;A4, B96, ca. 3 km;40;205;0;einseitig;Be-,Entladung 2 - EB -;L;110;2150;in Betrieb;DBIL26;Seite 121
+U03;Ladestelle;Bautzen Ladestrasse 3;Bautzen - DBZ;Liselotte-Herrmann-Strasse 13;02625;Bautzen;Sachsen;A4, B96, ca. 3 km;31;190;0;einseitig;Be-,Entladung 2;S;130;1520;in Betrieb;DBIL26;Seite 122
+U04;Ladestelle;Bischofswerda;Bischofswerda - DBW;Neustaedter Strasse;01877;Bischofswerda;Sachsen;A4, S102, ca. 8 km;15;315;0;einseitig;Be-,Entladung 1;L;230;800;in Betrieb;DBIL26;Seite 123
+U05;Ladestelle;Horka Gbf;Horka Gbf - BHG;Am Gueterbahnhof;02923;Horka;Sachsen;A4 (ca. 13 km), B115;1;320;50;einseitig;Be-,Entladung 2;L;170;1302;in Betrieb;DBIL26;Seite 146
+U06;Ladestelle;Hosena;Hosena - BHC;Bahnhofstrasse;01996;Hosena;Brandenburg;A13, B169, ca. 14 km;12;240;0;einseitig;Be-,Entladung 2 - EB -;L;153;1680;in Betrieb;DBIL26;Seite 147
+U07;Ladestelle;Loebau (Sachs);Loebau (Sachs) - DL;Gueterstrasse;02708;Loebau;Sachsen;A4, S55, ca. 18 km;56;250;0;einseitig;Be-,Entladung 1;S;250;900;in Betrieb;DBIL26;Seite 152
+U08;Ladestelle;Niesky;Niesky - BNY;Am Bahnhof;02906;Niesky;Sachsen;A4, S122, ca. 13 km;23;70;0;einseitig;Be-,Entladung 3;L;56;;in Betrieb;DBIL26;Seite 158
+U09;Ladestelle;Radeberg;Radeberg - DRAG;Gueterbahnhofstrasse;01454;Radeberg;Sachsen;A13, K6211, ca. 15 km;14 und 15;260;0;einseitig;Be-,Entladung 2;L;200;1200;in Betrieb;DBIL26;Seite 169 | Gleis 14: 260 m, Gleis 15: 230 m
+U10;Ladestelle;Ruhland;Ruhland - BRU;;01945;Ruhland;Brandenburg;A13, B169, ca. 2 km;43;245;0;einseitig;Be-,Entladung 2;L;155;1600;in Betrieb;DBIL26;Seite 170
+U11;Ladestelle;Senftenberg Ladestrasse 1;Senftenberg - BSN;;01968;Senftenberg;Brandenburg;A13, L551, ca. 11 km;156;245;0;einseitig;Be-,Entladung 2 - EB -;L;196;2468;in Betrieb;DBIL26;Seite 177 | Gleis 157 nur Baulogistik lang (nicht anmeldbar)
+U12;Ladestelle;Senftenberg Ladestrasse 2;Senftenberg - BSN;;01968;Senftenberg;Brandenburg;A13, L551, ca. 11 km;158;37;0;einseitig;Be-,Entladung 3 - EB -;KS;30;;in Betrieb;DBIL26;Seite 178
+U13;Ladestelle;Strassgraebchen-Bernsdorf;Strassgraebchen-Bernsdorf (Oberlausitz) - DSTR;Dresdner Strasse;02994;Bernsdorf;Sachsen;A4, B97, ca. 32 km;8;375;0;zweiseitig;Be-,Entladung 2;L;195;;in Betrieb;DBIL26;Seite 182
+U14;Ladestelle;Forst (Lausitz);Forst (Lausitz) - BFO;Sorauer Strasse;03149;Forst (Lausitz);Brandenburg;A15, B122, ca. 5 km;19;285;0;einseitig;Be-,Entladung 2 - EB -;S;180;;in Betrieb;DBIL26;Seite 44
+U15;KV-Terminal;LION-Logistics Container Terminal Kodersdorf;;;;Kodersdorf;Sachsen;;;;;;;;;;in Betrieb;IHKKV;Lage von Hand setzen
+U16;KV-Terminal;Frachtterminal Lausitz (LION Logistics);;;;Forst (Lausitz);Brandenburg;;;;;;;;;;in Betrieb;IHKKV;Lage von Hand setzen
+U17;KV-Terminal;KV-Terminal Bautzen;;;;Bautzen;Sachsen;;;;;;;;;;geplant;VERMOL;Planung, Lage von Hand setzen
+U18;KV-Terminal;KV-Terminal Horka;;;;Horka;Sachsen;;;;;;;;;;geplant;VERMOL;Planung, Lage von Hand setzen
+U19;KV-Terminal;KV-Terminal Loebau;;;;Loebau;Sachsen;;;;;;;;;;geplant;VERMOL;Planung, Lage von Hand setzen

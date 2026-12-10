@@ -45,3 +45,4 @@ Staengel_stehend_nach_Drusch;Staengel, die nach dem Herbstdrusch ueber Winter st
 Bestand_Fruehjahr;oberirdischer Bestand im Fruehjahr nach Winterstand, vor der Ernte;t TM;Biomasse
 Ernteverlust_Fruehjahr;Verlust beim Abwalzen, Schwaden und Pressen des ueberwinterten Bestands;t TM;Verlust
 Verlust_Winter_Ernte;Winterverlust und Ernteverlust zusammen, wenn die Quelle beides nicht trennt;t TM;Verlust
+Diesel_Energie;Energieinhalt des verbrauchten Diesels (unterer Heizwert), direkter Energieaufwand;MJ;Energie

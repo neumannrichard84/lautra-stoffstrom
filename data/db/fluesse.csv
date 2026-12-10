@@ -320,3 +320,178 @@ FOE_GRE19_S;input;Roeststroh_wirr;1;;;t/t;Bezug
 FOE_GRE19_S;output;Gesamtfaser_roh;0,29;;;t/t;
 FOE_GRE19_S;output;Schaeben_roh;0,57;;;t/t;
 FOE_GRE19_S;output;Staub;0,14;;;t/t;
+AVE_HANF01_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_HANF01_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_HANF01_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_HANF01_D;input;Diesel;24,23;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_HANF01_E;input;Diesel_Energie;876,3;;;MJ/ha;24,23 x 36,166
+AVE_KTBLA01_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA01_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA01_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA01_D;input;Diesel;36,62;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA01_E;input;Diesel_Energie;1324,4;;;MJ/ha;36,62 x 36,166
+AVE_KTBLA02_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA02_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA02_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA02_D;input;Diesel;50,92;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA02_E;input;Diesel_Energie;1841,6;;;MJ/ha;50,92 x 36,166
+AVE_KTBLA03_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA03_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA03_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA03_D;input;Diesel;33,14;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA03_E;input;Diesel_Energie;1198,5;;;MJ/ha;33,14 x 36,166
+AVE_KTBLA04_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA04_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA04_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA04_D;input;Diesel;47,30;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA04_E;input;Diesel_Energie;1710,7;;;MJ/ha;47,30 x 36,166
+AVE_KTBLA05_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA05_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA05_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA05_D;input;Diesel;31,53;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA05_E;input;Diesel_Energie;1140,3;;;MJ/ha;31,53 x 36,166
+AVE_KTBLA06_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA06_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA06_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA06_D;input;Diesel;44,95;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA06_E;input;Diesel_Energie;1625,7;;;MJ/ha;44,95 x 36,166
+AVE_KTBLA07_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA07_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA07_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA07_D;input;Diesel;33,18;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA07_E;input;Diesel_Energie;1200,0;;;MJ/ha;33,18 x 36,166
+AVE_KTBLA08_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA08_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA08_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA08_D;input;Diesel;47,32;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA08_E;input;Diesel_Energie;1711,4;;;MJ/ha;47,32 x 36,166
+AVE_KTBLA09_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA09_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA09_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA09_D;input;Diesel;29,42;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA09_E;input;Diesel_Energie;1064,0;;;MJ/ha;29,42 x 36,166
+AVE_KTBLA10_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA10_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA10_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA10_D;input;Diesel;43,95;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA10_E;input;Diesel_Energie;1589,5;;;MJ/ha;43,95 x 36,166
+AVE_KTBLA11_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA11_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA11_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA11_D;input;Diesel;29,34;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA11_E;input;Diesel_Energie;1061,1;;;MJ/ha;29,34 x 36,166
+AVE_KTBLA12_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA12_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA12_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA12_D;input;Diesel;42,78;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA12_E;input;Diesel_Energie;1547,2;;;MJ/ha;42,78 x 36,166
+AVE_KTBLA13_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA13_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA13_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA13_D;input;Diesel;40,34;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA13_E;input;Diesel_Energie;1458,9;;;MJ/ha;40,34 x 36,166
+AVE_KTBLA14_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA14_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA14_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA14_D;input;Diesel;49,52;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA14_E;input;Diesel_Energie;1790,9;;;MJ/ha;49,52 x 36,166
+AVE_KTBLA15_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA15_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA15_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA15_D;input;Diesel;49,80;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA15_E;input;Diesel_Energie;1801,1;;;MJ/ha;49,80 x 36,166
+AVE_KTBLA16_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA16_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA16_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA16_D;input;Diesel;60,69;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA16_E;input;Diesel_Energie;2194,9;;;MJ/ha;60,69 x 36,166
+AVE_KTBLA17_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA17_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA17_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA17_D;input;Diesel;51,00;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA17_E;input;Diesel_Energie;1844,5;;;MJ/ha;51,00 x 36,166
+AVE_KTBLA18_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA18_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA18_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA18_D;input;Diesel;77,03;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA18_E;input;Diesel_Energie;2785,9;;;MJ/ha;77,03 x 36,166
+AVE_KTBLA19_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA19_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA19_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA19_D;input;Diesel;74,50;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA19_E;input;Diesel_Energie;2694,4;;;MJ/ha;74,50 x 36,166
+AVE_KTBLA20_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA20_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA20_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA20_D;input;Diesel;85,73;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA20_E;input;Diesel_Energie;3100,5;;;MJ/ha;85,73 x 36,166
+AVE_KTBLA21_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA21_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA21_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA21_D;input;Diesel;22,71;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA21_E;input;Diesel_Energie;821,3;;;MJ/ha;22,71 x 36,166
+AVE_KTBLA22_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA22_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA22_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA22_D;input;Diesel;38,62;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA22_E;input;Diesel_Energie;1396,7;;;MJ/ha;38,62 x 36,166
+AVE_KTBLA23_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA23_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA23_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA23_D;input;Diesel;31,27;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA23_E;input;Diesel_Energie;1130,9;;;MJ/ha;31,27 x 36,166
+AVE_KTBLA24_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA24_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA24_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA24_D;input;Diesel;44,61;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA24_E;input;Diesel_Energie;1613,4;;;MJ/ha;44,61 x 36,166
+AVE_KTBLA25_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA25_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA25_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA25_D;input;Diesel;35,48;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA25_E;input;Diesel_Energie;1283,2;;;MJ/ha;35,48 x 36,166
+AVE_KTBLA26_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA26_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA26_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA26_D;input;Diesel;48,73;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA26_E;input;Diesel_Energie;1762,4;;;MJ/ha;48,73 x 36,166
+AVE_KTBLA27_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA27_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA27_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA27_D;input;Diesel;72,41;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA27_E;input;Diesel_Energie;2618,8;;;MJ/ha;72,41 x 36,166
+AVE_KTBLA28_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA28_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA28_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA28_D;input;Diesel;29,79;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA28_E;input;Diesel_Energie;1077,4;;;MJ/ha;29,79 x 36,166
+AVE_KTBLA29_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA29_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA29_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA29_D;input;Diesel;44,09;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA29_E;input;Diesel_Energie;1594,6;;;MJ/ha;44,09 x 36,166
+AVE_KTBLA30_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA30_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA30_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA30_D;input;Diesel;30,95;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA30_E;input;Diesel_Energie;1119,3;;;MJ/ha;30,95 x 36,166
+AVE_KTBLA31_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA31_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA31_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA31_D;input;Diesel;45,25;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA31_E;input;Diesel_Energie;1636,5;;;MJ/ha;45,25 x 36,166
+AVE_KTBLA32_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA32_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA32_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA32_D;input;Diesel;49,04;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA32_E;input;Diesel_Energie;1773,6;;;MJ/ha;49,04 x 36,166
+AVE_KTBLA33_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA33_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA33_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA33_D;input;Diesel;54,39;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA33_E;input;Diesel_Energie;1967,1;;;MJ/ha;54,39 x 36,166
+AVE_KTBLA34_D;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA34_E;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA34_K;input;Flaeche;1;;;ha/ha;Bezug
+AVE_KTBLA34_D;input;Diesel;51,71;;;l/ha;Summe Arbeitsgaenge Phase anbau
+AVE_KTBLA34_E;input;Diesel_Energie;1870,1;;;MJ/ha;51,71 x 36,166

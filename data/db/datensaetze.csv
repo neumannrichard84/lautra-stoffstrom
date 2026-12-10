@@ -1,103 +1,208 @@
-satz_id;prozess_id;quelle_id;satz_typ;bezug;reifegrad;proxy_kultur;land;datenlage;hinweis
-MPA_IVA14_7CM;Mahd_Parallelschwad;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 7 cm | Aufnahmeverlust unter 1 %
-MPA_IVA14_18CM;Mahd_Parallelschwad;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 18 cm
-MPA_DEB19_D;Mahd_Parallelschwad;DEB19;diesel;1 ha;U;;;Volltext;nur Maehen | Schwaden zusaetzlich 3 l/ha
-MPA_MH17_D;Mahd_Parallelschwad;MH17;diesel;1 ha;U;;DE;Volltext;Trommelmaehwerk | Schwaden zusaetzlich 3,27 l/ha nach KTBL 2015
-MWI_IVA14_7CM;Mahd_Wirrlage;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 7 cm | Aufnahmeverlust unter 1 %
-MWI_IVA14_18CM;Mahd_Wirrlage;IVA14;masse;1 t Bestand_oberirdisch;V;;LV;Volltext (Tagungsband);Schnitthoehe 18 cm
-MWI_DEB19_D;Mahd_Wirrlage;DEB19;diesel;1 ha;U;;;Volltext;nur Maehen | Schwaden zusaetzlich 3 l/ha
-MWI_MH17_D;Mahd_Wirrlage;MH17;diesel;1 ha;U;;DE;Volltext;Trommelmaehwerk | Schwaden zusaetzlich 3,27 l/ha nach KTBL 2015
-DMD_TAN16_MED;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;CZ, FR, IT;Volltext (berechnet);Median 14 Sorten x 3 Orte | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
-DMD_TAN16_CZ;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;CZ;Volltext (berechnet);CZ | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
-DMD_TAN16_FR;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;FR;Volltext (berechnet);FR | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
-DMD_TAN16_IT;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;;IT;Volltext (berechnet);IT | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
-DMD_DEL06;Doppelschnitt_Maehdrusch;DEL06;masse;1 t Bestand_oberirdisch;V;;DK;Volltext;1 Monat nach Bluehbeginn | Basis oberirdische Gesamt-TM | nur Samen berichtet
-WEN_ANN;Wenden;ANN;masse;1 t Staengel_Schwad_parallel;A;;;Annahme;Masseverlust in keiner Quelle berichtet
-WEN_DEB19_D;Wenden;DEB19;diesel;1 ha;U;;;Volltext;2 Wendegaenge zusammen
-WEN_MH17_D;Wenden;MH17;diesel;1 ha;U;;DE;Volltext;nach KTBL 2015
-TRP_LFL03;Taueroeste_parallel;LFL03;masse;1 t Staengel_Schwad_parallel;A;;;Annahme;Rechenannahme
-TRP_DIS11;Taueroeste_parallel;DIS11;masse;1 t Staengel_Schwad_parallel;U;;;Sekundaerquelle;Verlust der gruenen Staengel-TM
-TRP_BLE20_BL;Taueroeste_parallel;BLE20;masse;1 t Staengel_Schwad_parallel;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Bluete
-TRP_BLE20_SR;Taueroeste_parallel;BLE20;masse;1 t Staengel_Schwad_parallel;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife
-TRP_WUR23;Taueroeste_parallel;WUR23;masse;1 t Staengel_Schwad_parallel;I;;NL;Volltext;Abb. 24, 1000 auf 900 kg
-TRP_GC21;Taueroeste_parallel;GC21;masse;1 t Staengel_Schwad_parallel;I;Flachs;FR;Volltext;Flachs, Feuchtmasse
-TRW_LFL03;Taueroeste_wirr;LFL03;masse;1 t Staengel_Schwad_wirr;A;;;Annahme;Rechenannahme | Wert gilt fuer Tauroeste allgemein
-TRW_DIS11;Taueroeste_wirr;DIS11;masse;1 t Staengel_Schwad_wirr;U;;;Sekundaerquelle;Verlust der gruenen Staengel-TM | Wert gilt fuer Tauroeste allgemein
-TRW_BLE20_BL;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Bluete | Wert gilt fuer Tauroeste allgemein
-TRW_BLE20_SR;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife | Wert gilt fuer Tauroeste allgemein
-TRW_WUR23;Taueroeste_wirr;WUR23;masse;1 t Staengel_Schwad_wirr;I;;NL;Volltext;Abb. 24, 1000 auf 900 kg | Wert gilt fuer Tauroeste allgemein
-TRW_GC21;Taueroeste_wirr;GC21;masse;1 t Staengel_Schwad_wirr;I;Flachs;FR;Volltext;Flachs, Feuchtmasse | Wert gilt fuer Tauroeste allgemein
-WST_PRA11B;Winterstand;PRA11B;masse;1 t Bestand_Winter;V;;SE;Abstract;"mehrjaehrige Feldversuche Suedschweden: oberirdische Biomasse Herbst 14,4, Februar-April 9,9 t TM/ha; laut Recherche stehender Bestand vor Ernteverlusten, im Volltext nicht selbst geprueft"
-FWS_SWE_FRU;Fruehjahrsernte_Winterstand;SWE_FRU;masse;1 t Bestand_Fruehjahr;V;;SE;Abstract;"Feldversuch bei Lund, Brennstoff-Hanf: Ertrag im Feld geschaetzt 12 t TM/ha, Ballen gewogen; laut Recherche Verlust vom stehenden Fruehjahrsbestand bis Ballen"
-FWS_PRA11;Fruehjahrsernte_Winterstand;PRA11;masse;1 t Bestand_Fruehjahr;A;;SE;Volltext;Kalkulationsannahme in Oekobilanz (Abschn. 2.6.2): Ernteverlust Fruehjahr 25 % (Herbst 10 %), kein Messwert
-FNH_IVA15;Fruehjahrsernte_nach_Herbstdrusch;IVA15;masse;1 t Staengel_stehend_nach_Drusch;V;;LV;Volltext (Tagungsband);"zweistufig: Samen im Herbst gedroschen, Staengel im Fruehjahr; Verlust bezogen auf Staengel"
-WRO_VDW08;Wasserroeste;VDW08;masse;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);8000 auf 6480 kg, inkl. 10 % Lagerverlust im Freien
-WRO_VDW08_W;Wasserroeste;VDW08;hilfsstoff;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);Wasser fuer die Roeste
-WRO_VDW08_E;Wasserroeste;VDW08;energie;1 t Staengel_Schwad_parallel;I;;HU;Volltext (Industriepraxis);Primaerenergie fuer Beheizen mit Erdgas statt Thermalwasser
-WRO_DIS11;Wasserroeste;DIS11;masse;1 t Staengel_Schwad_parallel;U;;;Sekundaerquelle;
-WRO_ATT18_W;Wasserroeste;ATT18;hilfsstoff;1 t Staengel_Schwad_parallel;U;Flachs;EG;Volltext;je t Stroh
-OSM_ROZ23_W;Osmotisches_Degumming;ROZ23;hilfsstoff;1 t Staengel_Schwad_parallel;L;Flachs;PL;Volltext (Labor);Flotte 1:10 aus Flachsversuchen, Kreislauf mit Filter | Masseverlust nicht berichtet
-PBP_IVA14_H;Pressen_Ballen_parallel;IVA14;masse;1 t Roeststroh_parallel;V;;LV;Volltext (Tagungsband);Herbst | Verlust = abgefallene Schaeben, Hoechstwert
-PBP_IVA14_F;Pressen_Ballen_parallel;IVA14;masse;1 t Roeststroh_parallel;V;;LV;Volltext (Tagungsband);Fruehjahr | Verlust = abgefallene Schaeben
-PBP_DEB19_D;Pressen_Ballen_parallel;DEB19;diesel;1 ha;U;;;Volltext;Quaderballen
-PBP_MH17_D;Pressen_Ballen_parallel;MH17;diesel;1 ha;U;;DE;Volltext;Quaderballen, nach KTBL 2015
-PBW_IVA14_H;Pressen_Ballen_wirr;IVA14;masse;1 t Roeststroh_wirr;V;;LV;Volltext (Tagungsband);Herbst | Verlust = abgefallene Schaeben, Hoechstwert
-PBW_IVA14_F;Pressen_Ballen_wirr;IVA14;masse;1 t Roeststroh_wirr;V;;LV;Volltext (Tagungsband);Fruehjahr | Verlust = abgefallene Schaeben
-PBW_DEB19_D;Pressen_Ballen_wirr;DEB19;diesel;1 ha;U;;;Volltext;Quaderballen
-PBW_MH17_D;Pressen_Ballen_wirr;MH17;diesel;1 ha;U;;DE;Volltext;Quaderballen, nach KTBL 2015
-BAB_ANN;Ballen_abrollen_parallel;ANN;masse;1 t Roeststroh_Ballen_parallel;A;;;Annahme;Schritt in keiner Quelle beschrieben
-BAU_LFL03;Ballenaufloesen;LFL03;masse;1 t Roeststroh_Ballen_wirr;V;;DE;Volltext;ein Versuch: 550 kg Ballen ergaben 470 kg Stroh
-BRE_GRE21;Brechen;GRE21;masse;1 t Roeststroh_parallel;L;;FR;Volltext (berechnet);Tauroeste-Stroh | 45 % der Schaeben fallen beim Brechen
-SCH_GRE21_W4;Schwingen;GRE21;masse;1 t Stroh_gebrochen;L;;FR;Volltext (berechnet);Werg ca. 4 % der Faser
-SCH_GRE21_W7;Schwingen;GRE21;masse;1 t Stroh_gebrochen;L;;FR;Volltext (berechnet);Werg ca. 7 % der Faser
-HEC_GRE21_L;Hecheln;GRE21;masse;1 t Schwingfaser;L;;FR;Volltext;Labor
-HEC_GRE21_I;Hecheln;GRE21;masse;1 t Schwingfaser;I;;FR;Volltext;Industrielinie
-HEC_MUS18;Hecheln;MUS18;masse;1 t Schwingfaser;U;;IT;Volltext;Tauroeste
-HEC_WUR23;Hecheln;WUR23;masse;1 t Schwingfaser;I;;NL;Volltext;Abb. 24, 38 + 38 von 100 kg
-HEC_GC21;Hecheln;GC21;masse;1 t Schwingfaser;I;Flachs;FR;Volltext;Kaemmen 1470 kg
-HEC_GC21_E;Hecheln;GC21;energie;1 t Schwingfaser;I;Flachs;FR;Volltext;Strom Kaemmen
-BDG_VDW08;Bio_Degumming;VDW08;masse;1 t Schwingfaser;P;;IT;Volltext (Pilotanlage);Fibranova, gruen geschwungene Langfaser, 35 Grad C Wasser mit Bakterien
-BDG_MUS18;Bio_Degumming;MUS18;masse;1 t Schwingfaser;U;;IT;Volltext;
-BDG_MAT24;Bio_Degumming;MAT24;masse;1 t Schwingfaser;L;;US;Volltext (Labor);40 Grad C, 3 d
-BDG_MAT24_H;Bio_Degumming;MAT24;hilfsstoff;1 t Schwingfaser;L;;US;Volltext (Labor);1 % Pektinase, 1000 mL je 20 g Faser
-HED_MUS18;Hecheln_degummt;MUS18;masse;1 t Schwingfaser_degummt;U;;IT;Volltext (Rest berechnet);Verluste nicht berichtet
-SWL_DIS11_E;Schwinglinie;DIS11;energie;1 t Roeststroh_parallel;U;;;Sekundaerquelle;nur Brechen + Schwingen, bei 1 t/h
-SWL_GC21_E;Schwinglinie;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;ohne Hecheln
-SWL_MEM25;Schwinglinie;MEM25;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Chanvre teille FR, Branchendurchschnitt, ohne Hecheln
-SWL_MEM25_LIN;Schwinglinie;MEM25;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Lin fibre, Schwingerei gesamt
-SWL_WUR23;Schwinglinie;WUR23;masse;1 t Roeststroh_parallel;I;;NL;Volltext;Abb. 24, Schwingen von 900 kg Roeststroh, Abfall als nicht zugeordnet
-SWL_VDW08;Schwinglinie;VDW08;masse;1 t Roeststroh_parallel;I;;HU;Volltext (Industriepraxis);Hanfschwingmaschine, Tab. 2, Basis 6480 kg Roeststroh
-SWL_GC21;Schwinglinie;GC21;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;"Tab. 1, Basis 6230 kg; nicht zugeordnet = Flakes 490 + inerte Reste 630 kg"
-SWL_ALL26;Schwinglinie;ALL26;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Environmental Footprint Guide, Schwingen
-FLG_GRE21_L;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;L;;FR;Volltext;Tab. 1, Labor
-FLG_GRE21_I;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;I;;FR;Volltext;Industrie, nur Langfaser berichtet
-FLG_PIN23;Flachslinie_gesamt;PIN23;masse;1 t Roeststroh_parallel;U;;FR;Volltext;Schaeben nicht berichtet
-FLG_WUR23;Flachslinie_gesamt;WUR23;masse;1 t Roeststroh_parallel;I;;NL;Volltext;Abb. 24, Basis 900 kg Roeststroh | Rest = Abfall 0,078 + Hechelverlust 0,027
-FLG_GC21;Flachslinie_gesamt;GC21;masse;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;Tab. 1, Basis 6230 kg | nicht zugeordnet = Flakes 0,079 + inerte Reste 0,101
-FLG_DEB19_E;Flachslinie_gesamt;DEB19;energie;1 t Roeststroh_parallel;U;Flachs;;Volltext;
-FLG_GC21_E2;Flachslinie_gesamt;GC21;energie;1 t Roeststroh_parallel;I;Flachs;FR;Volltext;mit Hecheln
-GFL_ATB08;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;;DE;Volltext;
-GFL_DEB19;Gesamtfaserlinie_Prallaufschluss;DEB19;masse;1 t Roeststroh_wirr;U;;DE;Volltext;Faser 0,30 = 0,24 technisch + 0,04 kurz + 0,02 superkurz
-GFL_ATB08_NOVA;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;;DE;Volltext;nova-Rechnung
-GFL_ECO312;Gesamtfaserlinie_Prallaufschluss;ECO312;masse;1 t Roeststroh_wirr;I;;FR;LCI-Datenbank;FR 2024, 25 000 t Faser, 39 000 t Schaeben, 12 000 t Reste
-GFL_MEM25;Gesamtfaserlinie_Prallaufschluss;MEM25;masse;1 t Roeststroh_wirr;I;;FR;Volltext;Chanvre industriel FR, Branchendurchschnitt
-GFL_DEB19_E;Gesamtfaserlinie_Prallaufschluss;DEB19;energie;1 t Roeststroh_wirr;U;;DE;Volltext;
-GFL_MH17_E;Gesamtfaserlinie_Prallaufschluss;MH17;energie;1 t Roeststroh_wirr;U;;DE;Volltext;nach Essel 2013 | 4 t/h | 80 % Entholzung, 20 % Feinoeffnen
-DEK_PAT;Dekortikation;PAT;masse;1 t Roeststroh_wirr;U;;US;Patent;Patent nennt Staub 25-40 %, nicht als Output gesetzt
-DEK_MH17_E;Dekortikation;MH17;energie;1 t Roeststroh_wirr;U;;DE;Volltext;Entholzungsanteil der Gesamtfaserlinie
-DEK_HEMPT_E;Dekortikation;HEMPT;energie;1 t Roeststroh_wirr;U;;;Herstellerangabe;Obergrenze: 60 kW bei 1 t/h
-DEK_SEI05_E;Dekortikation;SEI05;energie;1 t Roeststroh_wirr;U;;UK;Volltext (Bericht);nach Cranfield 2003
-KFL_NOV20_1;Kurzfaserlinie_Fruehjahrsstroh;NOV20;masse;1 t Roeststroh_wirr;U;;;Abstract;1 Durchgang | Schaeben nicht berichtet | ausserhalb EU
-KFL_NOV20_2;Kurzfaserlinie_Fruehjahrsstroh;NOV20;masse;1 t Roeststroh_wirr;U;;;Abstract;2 Durchgaenge | Schaeben nicht berichtet | ausserhalb EU
-FRE_MH17_E;Faserreinigung;MH17;energie;1 t Gesamtfaser_roh;U;;DE;Volltext;Feinoeffnen und Reinigung, nach Frank 2015
-COT_WUR23;Cottonisierung;WUR23;masse;1 t Gesamtfaser_roh;I;;NL;Volltext;Abschn. 7,3.1 | Art des Abgangs nicht berichtet
-CHR_SEI05;Chemische_Roeste;SEI05;masse;1 t Gesamtfaser_roh;V;;UK;Volltext (Bericht);UK-Versuche, Abkochen
-CHR_SEI05_H;Chemische_Roeste;SEI05;hilfsstoff;1 t Gesamtfaser_roh;V;;UK;Volltext (Bericht);Konzentration der Lauge nicht genannt
-CHR_SEI05_E;Chemische_Roeste;SEI05;energie;1 t Gesamtfaser_roh;V;;UK;Volltext (Bericht);Waerme fuer Heisswasser
-CHR_FAN17_H;Chemische_Roeste;FAN17;hilfsstoff;1 t Gesamtfaser_roh;L;;CN;Volltext (Labor);vorher Pektinase
-CHR_MAT24;Chemische_Roeste;MAT24;masse;1 t Gesamtfaser_roh;L;;US;Volltext (Labor);5 % NaOH bei 160 Grad C, 1 h
-CHR_MAT24_H;Chemische_Roeste;MAT24;hilfsstoff;1 t Gesamtfaser_roh;L;;US;Volltext (Labor);
-SRE_LUE15;Schaebenreinigung;LUE15;masse;1 t Schaeben_roh;V;;DE;Volltext;Tab. 2 | nicht zugeordnet = Mischfraktion 0,05-0,10 (ungereinigt) zzgl. Absaugung | Quelle gibt keine geschlossene Bilanz
-SRE_LUE12;Schaebenreinigung;LUE12;masse;1 t Schaeben_roh;V;;DE;Volltext;nur Obergrenze Kurzfaser berichtet
-FOE_GRE19_V;Faseroeffner_Allfaser;GRE19;masse;1 t Roeststroh_wirr;P;;FR;Volltext;Vlies, Faser nur 65 % rein | 175 kg/h
-FOE_GRE19_S;Faseroeffner_Allfaser;GRE19;masse;1 t Roeststroh_wirr;P;;FR;Volltext;nach Sieben | 175 kg/h
+satz_id;prozess_id;quelle_id;satz_typ;bezug;reifegrad;kultur;proxy_kultur;land;datenlage;hinweis
+MPA_IVA14_7CM;Mahd_Parallelschwad;IVA14;masse;1 t Bestand_oberirdisch;V;Hanf;;LV;Volltext (Tagungsband);Schnitthoehe 7 cm | Aufnahmeverlust unter 1 %
+MPA_IVA14_18CM;Mahd_Parallelschwad;IVA14;masse;1 t Bestand_oberirdisch;V;Hanf;;LV;Volltext (Tagungsband);Schnitthoehe 18 cm
+MPA_DEB19_D;Mahd_Parallelschwad;DEB19;diesel;1 ha;U;Hanf;;;Volltext;nur Maehen | Schwaden zusaetzlich 3 l/ha
+MPA_MH17_D;Mahd_Parallelschwad;MH17;diesel;1 ha;U;Hanf;;DE;Volltext;Trommelmaehwerk | Schwaden zusaetzlich 3,27 l/ha nach KTBL 2015
+MWI_IVA14_7CM;Mahd_Wirrlage;IVA14;masse;1 t Bestand_oberirdisch;V;Hanf;;LV;Volltext (Tagungsband);Schnitthoehe 7 cm | Aufnahmeverlust unter 1 %
+MWI_IVA14_18CM;Mahd_Wirrlage;IVA14;masse;1 t Bestand_oberirdisch;V;Hanf;;LV;Volltext (Tagungsband);Schnitthoehe 18 cm
+MWI_DEB19_D;Mahd_Wirrlage;DEB19;diesel;1 ha;U;Hanf;;;Volltext;nur Maehen | Schwaden zusaetzlich 3 l/ha
+MWI_MH17_D;Mahd_Wirrlage;MH17;diesel;1 ha;U;Hanf;;DE;Volltext;Trommelmaehwerk | Schwaden zusaetzlich 3,27 l/ha nach KTBL 2015
+DMD_TAN16_MED;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;Hanf;;CZ, FR, IT;Volltext (berechnet);Median 14 Sorten x 3 Orte | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_TAN16_CZ;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;Hanf;;CZ;Volltext (berechnet);CZ | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_TAN16_FR;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;Hanf;;FR;Volltext (berechnet);FR | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_TAN16_IT;Doppelschnitt_Maehdrusch;TAN16;masse;1 t Bestand_oberirdisch;V;Hanf;;IT;Volltext (berechnet);IT | Basis Staengel + Bluetenstand + Samen, Blaetter nicht enthalten | Druschverluste nicht abgezogen
+DMD_DEL06;Doppelschnitt_Maehdrusch;DEL06;masse;1 t Bestand_oberirdisch;V;Hanf;;DK;Volltext;1 Monat nach Bluehbeginn | Basis oberirdische Gesamt-TM | nur Samen berichtet
+WEN_ANN;Wenden;ANN;masse;1 t Staengel_Schwad_parallel;A;Hanf;;;Annahme;Masseverlust in keiner Quelle berichtet
+WEN_DEB19_D;Wenden;DEB19;diesel;1 ha;U;Hanf;;;Volltext;2 Wendegaenge zusammen
+WEN_MH17_D;Wenden;MH17;diesel;1 ha;U;Hanf;;DE;Volltext;nach KTBL 2015
+TRP_LFL03;Taueroeste_parallel;LFL03;masse;1 t Staengel_Schwad_parallel;A;Hanf;;;Annahme;Rechenannahme
+TRP_DIS11;Taueroeste_parallel;DIS11;masse;1 t Staengel_Schwad_parallel;U;Hanf;;;Sekundaerquelle;Verlust der gruenen Staengel-TM
+TRP_BLE20_BL;Taueroeste_parallel;BLE20;masse;1 t Staengel_Schwad_parallel;L;Hanf;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Bluete
+TRP_BLE20_SR;Taueroeste_parallel;BLE20;masse;1 t Staengel_Schwad_parallel;L;Hanf;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife
+TRP_WUR23;Taueroeste_parallel;WUR23;masse;1 t Staengel_Schwad_parallel;I;Hanf;;NL;Volltext;Abb. 24, 1000 auf 900 kg
+TRP_GC21;Taueroeste_parallel;GC21;masse;1 t Staengel_Schwad_parallel;I;Hanf;Flachs;FR;Volltext;Flachs, Feuchtmasse
+TRW_LFL03;Taueroeste_wirr;LFL03;masse;1 t Staengel_Schwad_wirr;A;Hanf;;;Annahme;Rechenannahme | Wert gilt fuer Tauroeste allgemein
+TRW_DIS11;Taueroeste_wirr;DIS11;masse;1 t Staengel_Schwad_wirr;U;Hanf;;;Sekundaerquelle;Verlust der gruenen Staengel-TM | Wert gilt fuer Tauroeste allgemein
+TRW_BLE20_BL;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;Hanf;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Bluete | Wert gilt fuer Tauroeste allgemein
+TRW_BLE20_SR;Taueroeste_wirr;BLE20;masse;1 t Staengel_Schwad_wirr;L;Hanf;;FR;Volltext (Labor);Labor 15 Grad C, 42 d, Ernte zur Samenreife | Wert gilt fuer Tauroeste allgemein
+TRW_WUR23;Taueroeste_wirr;WUR23;masse;1 t Staengel_Schwad_wirr;I;Hanf;;NL;Volltext;Abb. 24, 1000 auf 900 kg | Wert gilt fuer Tauroeste allgemein
+TRW_GC21;Taueroeste_wirr;GC21;masse;1 t Staengel_Schwad_wirr;I;Hanf;Flachs;FR;Volltext;Flachs, Feuchtmasse | Wert gilt fuer Tauroeste allgemein
+WST_PRA11B;Winterstand;PRA11B;masse;1 t Bestand_Winter;V;Hanf;;SE;Abstract;"mehrjaehrige Feldversuche Suedschweden: oberirdische Biomasse Herbst 14,4, Februar-April 9,9 t TM/ha; laut Recherche stehender Bestand vor Ernteverlusten, im Volltext nicht selbst geprueft"
+FWS_SWE_FRU;Fruehjahrsernte_Winterstand;SWE_FRU;masse;1 t Bestand_Fruehjahr;V;Hanf;;SE;Abstract;"Feldversuch bei Lund, Brennstoff-Hanf: Ertrag im Feld geschaetzt 12 t TM/ha, Ballen gewogen; laut Recherche Verlust vom stehenden Fruehjahrsbestand bis Ballen"
+FWS_PRA11;Fruehjahrsernte_Winterstand;PRA11;masse;1 t Bestand_Fruehjahr;A;Hanf;;SE;Volltext;Kalkulationsannahme in Oekobilanz (Abschn. 2.6.2): Ernteverlust Fruehjahr 25 % (Herbst 10 %), kein Messwert
+FNH_IVA15;Fruehjahrsernte_nach_Herbstdrusch;IVA15;masse;1 t Staengel_stehend_nach_Drusch;V;Hanf;;LV;Volltext (Tagungsband);"zweistufig: Samen im Herbst gedroschen, Staengel im Fruehjahr; Verlust bezogen auf Staengel"
+WRO_VDW08;Wasserroeste;VDW08;masse;1 t Staengel_Schwad_parallel;I;Hanf;;HU;Volltext (Industriepraxis);8000 auf 6480 kg, inkl. 10 % Lagerverlust im Freien
+WRO_VDW08_W;Wasserroeste;VDW08;hilfsstoff;1 t Staengel_Schwad_parallel;I;Hanf;;HU;Volltext (Industriepraxis);Wasser fuer die Roeste
+WRO_VDW08_E;Wasserroeste;VDW08;energie;1 t Staengel_Schwad_parallel;I;Hanf;;HU;Volltext (Industriepraxis);Primaerenergie fuer Beheizen mit Erdgas statt Thermalwasser
+WRO_DIS11;Wasserroeste;DIS11;masse;1 t Staengel_Schwad_parallel;U;Hanf;;;Sekundaerquelle;
+WRO_ATT18_W;Wasserroeste;ATT18;hilfsstoff;1 t Staengel_Schwad_parallel;U;Hanf;Flachs;EG;Volltext;je t Stroh
+OSM_ROZ23_W;Osmotisches_Degumming;ROZ23;hilfsstoff;1 t Staengel_Schwad_parallel;L;Hanf;Flachs;PL;Volltext (Labor);Flotte 1:10 aus Flachsversuchen, Kreislauf mit Filter | Masseverlust nicht berichtet
+PBP_IVA14_H;Pressen_Ballen_parallel;IVA14;masse;1 t Roeststroh_parallel;V;Hanf;;LV;Volltext (Tagungsband);Herbst | Verlust = abgefallene Schaeben, Hoechstwert
+PBP_IVA14_F;Pressen_Ballen_parallel;IVA14;masse;1 t Roeststroh_parallel;V;Hanf;;LV;Volltext (Tagungsband);Fruehjahr | Verlust = abgefallene Schaeben
+PBP_DEB19_D;Pressen_Ballen_parallel;DEB19;diesel;1 ha;U;Hanf;;;Volltext;Quaderballen
+PBP_MH17_D;Pressen_Ballen_parallel;MH17;diesel;1 ha;U;Hanf;;DE;Volltext;Quaderballen, nach KTBL 2015
+PBW_IVA14_H;Pressen_Ballen_wirr;IVA14;masse;1 t Roeststroh_wirr;V;Hanf;;LV;Volltext (Tagungsband);Herbst | Verlust = abgefallene Schaeben, Hoechstwert
+PBW_IVA14_F;Pressen_Ballen_wirr;IVA14;masse;1 t Roeststroh_wirr;V;Hanf;;LV;Volltext (Tagungsband);Fruehjahr | Verlust = abgefallene Schaeben
+PBW_DEB19_D;Pressen_Ballen_wirr;DEB19;diesel;1 ha;U;Hanf;;;Volltext;Quaderballen
+PBW_MH17_D;Pressen_Ballen_wirr;MH17;diesel;1 ha;U;Hanf;;DE;Volltext;Quaderballen, nach KTBL 2015
+BAB_ANN;Ballen_abrollen_parallel;ANN;masse;1 t Roeststroh_Ballen_parallel;A;Hanf;;;Annahme;Schritt in keiner Quelle beschrieben
+BAU_LFL03;Ballenaufloesen;LFL03;masse;1 t Roeststroh_Ballen_wirr;V;Hanf;;DE;Volltext;ein Versuch: 550 kg Ballen ergaben 470 kg Stroh
+BRE_GRE21;Brechen;GRE21;masse;1 t Roeststroh_parallel;L;Hanf;;FR;Volltext (berechnet);Tauroeste-Stroh | 45 % der Schaeben fallen beim Brechen
+SCH_GRE21_W4;Schwingen;GRE21;masse;1 t Stroh_gebrochen;L;Hanf;;FR;Volltext (berechnet);Werg ca. 4 % der Faser
+SCH_GRE21_W7;Schwingen;GRE21;masse;1 t Stroh_gebrochen;L;Hanf;;FR;Volltext (berechnet);Werg ca. 7 % der Faser
+HEC_GRE21_L;Hecheln;GRE21;masse;1 t Schwingfaser;L;Hanf;;FR;Volltext;Labor
+HEC_GRE21_I;Hecheln;GRE21;masse;1 t Schwingfaser;I;Hanf;;FR;Volltext;Industrielinie
+HEC_MUS18;Hecheln;MUS18;masse;1 t Schwingfaser;U;Hanf;;IT;Volltext;Tauroeste
+HEC_WUR23;Hecheln;WUR23;masse;1 t Schwingfaser;I;Hanf;;NL;Volltext;Abb. 24, 38 + 38 von 100 kg
+HEC_GC21;Hecheln;GC21;masse;1 t Schwingfaser;I;Hanf;Flachs;FR;Volltext;Kaemmen 1470 kg
+HEC_GC21_E;Hecheln;GC21;energie;1 t Schwingfaser;I;Hanf;Flachs;FR;Volltext;Strom Kaemmen
+BDG_VDW08;Bio_Degumming;VDW08;masse;1 t Schwingfaser;P;Hanf;;IT;Volltext (Pilotanlage);Fibranova, gruen geschwungene Langfaser, 35 Grad C Wasser mit Bakterien
+BDG_MUS18;Bio_Degumming;MUS18;masse;1 t Schwingfaser;U;Hanf;;IT;Volltext;
+BDG_MAT24;Bio_Degumming;MAT24;masse;1 t Schwingfaser;L;Hanf;;US;Volltext (Labor);40 Grad C, 3 d
+BDG_MAT24_H;Bio_Degumming;MAT24;hilfsstoff;1 t Schwingfaser;L;Hanf;;US;Volltext (Labor);1 % Pektinase, 1000 mL je 20 g Faser
+HED_MUS18;Hecheln_degummt;MUS18;masse;1 t Schwingfaser_degummt;U;Hanf;;IT;Volltext (Rest berechnet);Verluste nicht berichtet
+SWL_DIS11_E;Schwinglinie;DIS11;energie;1 t Roeststroh_parallel;U;Hanf;;;Sekundaerquelle;nur Brechen + Schwingen, bei 1 t/h
+SWL_GC21_E;Schwinglinie;GC21;energie;1 t Roeststroh_parallel;I;Hanf;Flachs;FR;Volltext;ohne Hecheln
+SWL_MEM25;Schwinglinie;MEM25;masse;1 t Roeststroh_parallel;I;Hanf;;FR;Volltext;Chanvre teille FR, Branchendurchschnitt, ohne Hecheln
+SWL_MEM25_LIN;Schwinglinie;MEM25;masse;1 t Roeststroh_parallel;I;Hanf;Flachs;FR;Volltext;Lin fibre, Schwingerei gesamt
+SWL_WUR23;Schwinglinie;WUR23;masse;1 t Roeststroh_parallel;I;Hanf;;NL;Volltext;Abb. 24, Schwingen von 900 kg Roeststroh, Abfall als nicht zugeordnet
+SWL_VDW08;Schwinglinie;VDW08;masse;1 t Roeststroh_parallel;I;Hanf;;HU;Volltext (Industriepraxis);Hanfschwingmaschine, Tab. 2, Basis 6480 kg Roeststroh
+SWL_GC21;Schwinglinie;GC21;masse;1 t Roeststroh_parallel;I;Hanf;Flachs;FR;Volltext;"Tab. 1, Basis 6230 kg; nicht zugeordnet = Flakes 490 + inerte Reste 630 kg"
+SWL_ALL26;Schwinglinie;ALL26;masse;1 t Roeststroh_parallel;I;Hanf;Flachs;FR;Volltext;Environmental Footprint Guide, Schwingen
+FLG_GRE21_L;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;L;Hanf;;FR;Volltext;Tab. 1, Labor
+FLG_GRE21_I;Flachslinie_gesamt;GRE21;masse;1 t Roeststroh_parallel;I;Hanf;;FR;Volltext;Industrie, nur Langfaser berichtet
+FLG_PIN23;Flachslinie_gesamt;PIN23;masse;1 t Roeststroh_parallel;U;Hanf;;FR;Volltext;Schaeben nicht berichtet
+FLG_WUR23;Flachslinie_gesamt;WUR23;masse;1 t Roeststroh_parallel;I;Hanf;;NL;Volltext;Abb. 24, Basis 900 kg Roeststroh | Rest = Abfall 0,078 + Hechelverlust 0,027
+FLG_GC21;Flachslinie_gesamt;GC21;masse;1 t Roeststroh_parallel;I;Hanf;Flachs;FR;Volltext;Tab. 1, Basis 6230 kg | nicht zugeordnet = Flakes 0,079 + inerte Reste 0,101
+FLG_DEB19_E;Flachslinie_gesamt;DEB19;energie;1 t Roeststroh_parallel;U;Hanf;Flachs;;Volltext;
+FLG_GC21_E2;Flachslinie_gesamt;GC21;energie;1 t Roeststroh_parallel;I;Hanf;Flachs;FR;Volltext;mit Hecheln
+GFL_ATB08;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;Hanf;;DE;Volltext;
+GFL_DEB19;Gesamtfaserlinie_Prallaufschluss;DEB19;masse;1 t Roeststroh_wirr;U;Hanf;;DE;Volltext;Faser 0,30 = 0,24 technisch + 0,04 kurz + 0,02 superkurz
+GFL_ATB08_NOVA;Gesamtfaserlinie_Prallaufschluss;ATB08;masse;1 t Roeststroh_wirr;U;Hanf;;DE;Volltext;nova-Rechnung
+GFL_ECO312;Gesamtfaserlinie_Prallaufschluss;ECO312;masse;1 t Roeststroh_wirr;I;Hanf;;FR;LCI-Datenbank;FR 2024, 25 000 t Faser, 39 000 t Schaeben, 12 000 t Reste
+GFL_MEM25;Gesamtfaserlinie_Prallaufschluss;MEM25;masse;1 t Roeststroh_wirr;I;Hanf;;FR;Volltext;Chanvre industriel FR, Branchendurchschnitt
+GFL_DEB19_E;Gesamtfaserlinie_Prallaufschluss;DEB19;energie;1 t Roeststroh_wirr;U;Hanf;;DE;Volltext;
+GFL_MH17_E;Gesamtfaserlinie_Prallaufschluss;MH17;energie;1 t Roeststroh_wirr;U;Hanf;;DE;Volltext;nach Essel 2013 | 4 t/h | 80 % Entholzung, 20 % Feinoeffnen
+DEK_PAT;Dekortikation;PAT;masse;1 t Roeststroh_wirr;U;Hanf;;US;Patent;Patent nennt Staub 25-40 %, nicht als Output gesetzt
+DEK_MH17_E;Dekortikation;MH17;energie;1 t Roeststroh_wirr;U;Hanf;;DE;Volltext;Entholzungsanteil der Gesamtfaserlinie
+DEK_HEMPT_E;Dekortikation;HEMPT;energie;1 t Roeststroh_wirr;U;Hanf;;;Herstellerangabe;Obergrenze: 60 kW bei 1 t/h
+DEK_SEI05_E;Dekortikation;SEI05;energie;1 t Roeststroh_wirr;U;Hanf;;UK;Volltext (Bericht);nach Cranfield 2003
+KFL_NOV20_1;Kurzfaserlinie_Fruehjahrsstroh;NOV20;masse;1 t Roeststroh_wirr;U;Hanf;;;Abstract;1 Durchgang | Schaeben nicht berichtet | ausserhalb EU
+KFL_NOV20_2;Kurzfaserlinie_Fruehjahrsstroh;NOV20;masse;1 t Roeststroh_wirr;U;Hanf;;;Abstract;2 Durchgaenge | Schaeben nicht berichtet | ausserhalb EU
+FRE_MH17_E;Faserreinigung;MH17;energie;1 t Gesamtfaser_roh;U;Hanf;;DE;Volltext;Feinoeffnen und Reinigung, nach Frank 2015
+COT_WUR23;Cottonisierung;WUR23;masse;1 t Gesamtfaser_roh;I;Hanf;;NL;Volltext;Abschn. 7,3.1 | Art des Abgangs nicht berichtet
+CHR_SEI05;Chemische_Roeste;SEI05;masse;1 t Gesamtfaser_roh;V;Hanf;;UK;Volltext (Bericht);UK-Versuche, Abkochen
+CHR_SEI05_H;Chemische_Roeste;SEI05;hilfsstoff;1 t Gesamtfaser_roh;V;Hanf;;UK;Volltext (Bericht);Konzentration der Lauge nicht genannt
+CHR_SEI05_E;Chemische_Roeste;SEI05;energie;1 t Gesamtfaser_roh;V;Hanf;;UK;Volltext (Bericht);Waerme fuer Heisswasser
+CHR_FAN17_H;Chemische_Roeste;FAN17;hilfsstoff;1 t Gesamtfaser_roh;L;Hanf;;CN;Volltext (Labor);vorher Pektinase
+CHR_MAT24;Chemische_Roeste;MAT24;masse;1 t Gesamtfaser_roh;L;Hanf;;US;Volltext (Labor);5 % NaOH bei 160 Grad C, 1 h
+CHR_MAT24_H;Chemische_Roeste;MAT24;hilfsstoff;1 t Gesamtfaser_roh;L;Hanf;;US;Volltext (Labor);
+SRE_LUE15;Schaebenreinigung;LUE15;masse;1 t Schaeben_roh;V;Hanf;;DE;Volltext;Tab. 2 | nicht zugeordnet = Mischfraktion 0,05-0,10 (ungereinigt) zzgl. Absaugung | Quelle gibt keine geschlossene Bilanz
+SRE_LUE12;Schaebenreinigung;LUE12;masse;1 t Schaeben_roh;V;Hanf;;DE;Volltext;nur Obergrenze Kurzfaser berichtet
+FOE_GRE19_V;Faseroeffner_Allfaser;GRE19;masse;1 t Roeststroh_wirr;P;Hanf;;FR;Volltext;Vlies, Faser nur 65 % rein | 175 kg/h
+FOE_GRE19_S;Faseroeffner_Allfaser;GRE19;masse;1 t Roeststroh_wirr;P;Hanf;;FR;Volltext;nach Sieben | 175 kg/h
+AVE_HANF01_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Hanf;Sommergerste;DE;Kalkulationswert KTBL;"KTBL HANF01; Thuenen Hanf; nichtwendend, Kreiseleggensaat; Ertragsniveau Annahme 7 t/ha Stroh | Arbeitsgaenge von Sommergerste uebernommen, Direktkosten hanfspezifisch (hanf_ktbl.py)"
+AVE_HANF01_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Hanf;Sommergerste;DE;Kalkulationswert KTBL;"KTBL HANF01; Thuenen Hanf; nichtwendend, Kreiseleggensaat; Ertragsniveau Annahme 7 t/ha Stroh | Arbeitsgaenge von Sommergerste uebernommen, Direktkosten hanfspezifisch (hanf_ktbl.py)"
+AVE_HANF01_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Hanf;Sommergerste;DE;Kalkulationswert KTBL;"KTBL HANF01; Thuenen Hanf; nichtwendend, Kreiseleggensaat; Ertragsniveau Annahme 7 t/ha Stroh | Arbeitsgaenge von Sommergerste uebernommen, Direktkosten hanfspezifisch (hanf_ktbl.py)"
+AVE_KTBLA01_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Winterweizen - Backweizen (TRZAW);;DE;Kalkulationswert KTBL;"KTBL KTBLA01; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA01_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Winterweizen - Backweizen (TRZAW);;DE;Kalkulationswert KTBL;"KTBL KTBLA01; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA01_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Winterweizen - Backweizen (TRZAW);;DE;Kalkulationswert KTBL;"KTBL KTBLA01; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA02_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Winterweizen - Backweizen (TRZAW);;DE;Kalkulationswert KTBL;"KTBL KTBLA02; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA02_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Winterweizen - Backweizen (TRZAW);;DE;Kalkulationswert KTBL;"KTBL KTBLA02; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA02_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Winterweizen - Backweizen (TRZAW);;DE;Kalkulationswert KTBL;"KTBL KTBLA02; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA03_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Wintertriticale - Futtertriticale;;DE;Kalkulationswert KTBL;"KTBL KTBLA03; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA03_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Wintertriticale - Futtertriticale;;DE;Kalkulationswert KTBL;"KTBL KTBLA03; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA03_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Wintertriticale - Futtertriticale;;DE;Kalkulationswert KTBL;"KTBL KTBLA03; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA04_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Wintertriticale - Futtertriticale;;DE;Kalkulationswert KTBL;"KTBL KTBLA04; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA04_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Wintertriticale - Futtertriticale;;DE;Kalkulationswert KTBL;"KTBL KTBLA04; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA04_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Wintertriticale - Futtertriticale;;DE;Kalkulationswert KTBL;"KTBL KTBLA04; Thuenen 1101; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA05_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Wintergerste - Futtergerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA05; Thuenen 1102; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA05_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Wintergerste - Futtergerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA05; Thuenen 1102; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA05_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Wintergerste - Futtergerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA05; Thuenen 1102; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA06_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Wintergerste - Futtergerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA06; Thuenen 1102; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA06_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Wintergerste - Futtergerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA06; Thuenen 1102; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA06_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Wintergerste - Futtergerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA06; Thuenen 1102; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA07_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Winterroggen - Mahl- und Brotroggen;;DE;Kalkulationswert KTBL;"KTBL KTBLA07; Thuenen 1103; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA07_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Winterroggen - Mahl- und Brotroggen;;DE;Kalkulationswert KTBL;"KTBL KTBLA07; Thuenen 1103; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA07_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Winterroggen - Mahl- und Brotroggen;;DE;Kalkulationswert KTBL;"KTBL KTBLA07; Thuenen 1103; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA08_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Winterroggen - Mahl- und Brotroggen;;DE;Kalkulationswert KTBL;"KTBL KTBLA08; Thuenen 1103; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA08_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Winterroggen - Mahl- und Brotroggen;;DE;Kalkulationswert KTBL;"KTBL KTBLA08; Thuenen 1103; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA08_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Winterroggen - Mahl- und Brotroggen;;DE;Kalkulationswert KTBL;"KTBL KTBLA08; Thuenen 1103; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA09_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommergerste - Braugerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA09; Thuenen 1201; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA09_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommergerste - Braugerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA09; Thuenen 1201; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA09_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommergerste - Braugerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA09; Thuenen 1201; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA10_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommergerste - Braugerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA10; Thuenen 1201; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA10_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommergerste - Braugerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA10; Thuenen 1201; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA10_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommergerste - Braugerste;;DE;Kalkulationswert KTBL;"KTBL KTBLA10; Thuenen 1201; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA11_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommerhafer - Futterhafer;;DE;Kalkulationswert KTBL;"KTBL KTBLA11; Thuenen 1202; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA11_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommerhafer - Futterhafer;;DE;Kalkulationswert KTBL;"KTBL KTBLA11; Thuenen 1202; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA11_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommerhafer - Futterhafer;;DE;Kalkulationswert KTBL;"KTBL KTBLA11; Thuenen 1202; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA12_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommerhafer - Futterhafer;;DE;Kalkulationswert KTBL;"KTBL KTBLA12; Thuenen 1202; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA12_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommerhafer - Futterhafer;;DE;Kalkulationswert KTBL;"KTBL KTBLA12; Thuenen 1202; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA12_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommerhafer - Futterhafer;;DE;Kalkulationswert KTBL;"KTBL KTBLA12; Thuenen 1202; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA13_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Mais - Koernermais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA13; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA13_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Mais - Koernermais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA13; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA13_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Mais - Koernermais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA13; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA14_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Mais - Koernermais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA14; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA14_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Mais - Koernermais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA14; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA14_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Mais - Koernermais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA14; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA15_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Mais - Silomais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA15; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA15_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Mais - Silomais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA15; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA15_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Mais - Silomais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA15; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA16_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Mais - Silomais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA16; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA16_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Mais - Silomais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA16; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA16_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Mais - Silomais (ZEAMX);;DE;Kalkulationswert KTBL;"KTBL KTBLA16; Thuenen 1300; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA17_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Kartoffeln - Speisekartoffeln, spaet;;DE;Kalkulationswert KTBL;"KTBL KTBLA17; Thuenen 1401; nichtwendend, Kreiseleggen, Legen, Zwischenfrucht; Ertragsniveau mittel, leichter Boden | KTBL-Summe je Spalte 1,00 kleiner als Summe der Arbeitsgaenge (Eggen mit Kreiselegge ohne Maschinenzeile); hier Summe der Arbeitsgaenge"
+AVE_KTBLA17_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Kartoffeln - Speisekartoffeln, spaet;;DE;Kalkulationswert KTBL;"KTBL KTBLA17; Thuenen 1401; nichtwendend, Kreiseleggen, Legen, Zwischenfrucht; Ertragsniveau mittel, leichter Boden | KTBL-Summe je Spalte 1,00 kleiner als Summe der Arbeitsgaenge (Eggen mit Kreiselegge ohne Maschinenzeile); hier Summe der Arbeitsgaenge"
+AVE_KTBLA17_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Kartoffeln - Speisekartoffeln, spaet;;DE;Kalkulationswert KTBL;"KTBL KTBLA17; Thuenen 1401; nichtwendend, Kreiseleggen, Legen, Zwischenfrucht; Ertragsniveau mittel, leichter Boden | KTBL-Summe je Spalte 1,00 kleiner als Summe der Arbeitsgaenge (Eggen mit Kreiselegge ohne Maschinenzeile); hier Summe der Arbeitsgaenge"
+AVE_KTBLA18_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Kartoffeln - Speisekartoffeln, spaet;;DE;Kalkulationswert KTBL;"KTBL KTBLA18; Thuenen 1401; nichtwendend, Kreiseleggen, Legen, Zwischenfrucht; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA18_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Kartoffeln - Speisekartoffeln, spaet;;DE;Kalkulationswert KTBL;"KTBL KTBLA18; Thuenen 1401; nichtwendend, Kreiseleggen, Legen, Zwischenfrucht; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA18_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Kartoffeln - Speisekartoffeln, spaet;;DE;Kalkulationswert KTBL;"KTBL KTBLA18; Thuenen 1401; nichtwendend, Kreiseleggen, Legen, Zwischenfrucht; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA19_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Kartoffeln - Staerkekartoffeln;;DE;Kalkulationswert KTBL;"KTBL KTBLA19; Thuenen 1401; wendend, gezogene Saatbettbereitung, Legen; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA19_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Kartoffeln - Staerkekartoffeln;;DE;Kalkulationswert KTBL;"KTBL KTBLA19; Thuenen 1401; wendend, gezogene Saatbettbereitung, Legen; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA19_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Kartoffeln - Staerkekartoffeln;;DE;Kalkulationswert KTBL;"KTBL KTBLA19; Thuenen 1401; wendend, gezogene Saatbettbereitung, Legen; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA20_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Kartoffeln - Staerkekartoffeln;;DE;Kalkulationswert KTBL;"KTBL KTBLA20; Thuenen 1401; wendend, gezogene Saatbettbereitung, Legen; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA20_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Kartoffeln - Staerkekartoffeln;;DE;Kalkulationswert KTBL;"KTBL KTBLA20; Thuenen 1401; wendend, gezogene Saatbettbereitung, Legen; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA20_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Kartoffeln - Staerkekartoffeln;;DE;Kalkulationswert KTBL;"KTBL KTBLA20; Thuenen 1401; wendend, gezogene Saatbettbereitung, Legen; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA21_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Zuckerrueben;;DE;Kalkulationswert KTBL;"KTBL KTBLA21; Thuenen 1402; nichtwendend, Kreiseleggen, Saat; Ertragsniveau mittel, leichter Boden | KTBL-Summe je Spalte 1,00 kleiner als Summe der Arbeitsgaenge (Eggen mit Kreiselegge ohne Maschinenzeile); hier Summe der Arbeitsgaenge"
+AVE_KTBLA21_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Zuckerrueben;;DE;Kalkulationswert KTBL;"KTBL KTBLA21; Thuenen 1402; nichtwendend, Kreiseleggen, Saat; Ertragsniveau mittel, leichter Boden | KTBL-Summe je Spalte 1,00 kleiner als Summe der Arbeitsgaenge (Eggen mit Kreiselegge ohne Maschinenzeile); hier Summe der Arbeitsgaenge"
+AVE_KTBLA21_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Zuckerrueben;;DE;Kalkulationswert KTBL;"KTBL KTBLA21; Thuenen 1402; nichtwendend, Kreiseleggen, Saat; Ertragsniveau mittel, leichter Boden | KTBL-Summe je Spalte 1,00 kleiner als Summe der Arbeitsgaenge (Eggen mit Kreiselegge ohne Maschinenzeile); hier Summe der Arbeitsgaenge"
+AVE_KTBLA22_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Zuckerrueben;;DE;Kalkulationswert KTBL;"KTBL KTBLA22; Thuenen 1402; nichtwendend, Kreiseleggen, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA22_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Zuckerrueben;;DE;Kalkulationswert KTBL;"KTBL KTBLA22; Thuenen 1402; nichtwendend, Kreiseleggen, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA22_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Zuckerrueben;;DE;Kalkulationswert KTBL;"KTBL KTBLA22; Thuenen 1402; nichtwendend, Kreiseleggen, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA23_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Winterraps;;DE;Kalkulationswert KTBL;"KTBL KTBLA23; Thuenen 1501; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA23_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Winterraps;;DE;Kalkulationswert KTBL;"KTBL KTBLA23; Thuenen 1501; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA23_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Winterraps;;DE;Kalkulationswert KTBL;"KTBL KTBLA23; Thuenen 1501; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA24_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Winterraps;;DE;Kalkulationswert KTBL;"KTBL KTBLA24; Thuenen 1501; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA24_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Winterraps;;DE;Kalkulationswert KTBL;"KTBL KTBLA24; Thuenen 1501; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA24_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Winterraps;;DE;Kalkulationswert KTBL;"KTBL KTBLA24; Thuenen 1501; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA25_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sonnenblumen - Koernersonnenblumen;;DE;Kalkulationswert KTBL;"KTBL KTBLA25; Thuenen 1502; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA25_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sonnenblumen - Koernersonnenblumen;;DE;Kalkulationswert KTBL;"KTBL KTBLA25; Thuenen 1502; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA25_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sonnenblumen - Koernersonnenblumen;;DE;Kalkulationswert KTBL;"KTBL KTBLA25; Thuenen 1502; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA26_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sonnenblumen - Koernersonnenblumen;;DE;Kalkulationswert KTBL;"KTBL KTBLA26; Thuenen 1502; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA26_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sonnenblumen - Koernersonnenblumen;;DE;Kalkulationswert KTBL;"KTBL KTBLA26; Thuenen 1502; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA26_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sonnenblumen - Koernersonnenblumen;;DE;Kalkulationswert KTBL;"KTBL KTBLA26; Thuenen 1502; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA27_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Ackergras - Anwelksilage;;DE;Kalkulationswert KTBL;"KTBL KTBLA27; Thuenen 1602; Haecksler; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA27_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Ackergras - Anwelksilage;;DE;Kalkulationswert KTBL;"KTBL KTBLA27; Thuenen 1602; Haecksler; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA27_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Ackergras - Anwelksilage;;DE;Kalkulationswert KTBL;"KTBL KTBLA27; Thuenen 1602; Haecksler; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA28_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommererbsen - Futtererbsen;;DE;Kalkulationswert KTBL;"KTBL KTBLA28; Thuenen 1611; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA28_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommererbsen - Futtererbsen;;DE;Kalkulationswert KTBL;"KTBL KTBLA28; Thuenen 1611; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA28_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommererbsen - Futtererbsen;;DE;Kalkulationswert KTBL;"KTBL KTBLA28; Thuenen 1611; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA29_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommererbsen - Futtererbsen;;DE;Kalkulationswert KTBL;"KTBL KTBLA29; Thuenen 1611; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA29_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommererbsen - Futtererbsen;;DE;Kalkulationswert KTBL;"KTBL KTBLA29; Thuenen 1611; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA29_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommererbsen - Futtererbsen;;DE;Kalkulationswert KTBL;"KTBL KTBLA29; Thuenen 1611; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA30_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommerackerbohnen - Koernergewinnung;;DE;Kalkulationswert KTBL;"KTBL KTBLA30; Thuenen 1612; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA30_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommerackerbohnen - Koernergewinnung;;DE;Kalkulationswert KTBL;"KTBL KTBLA30; Thuenen 1612; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA30_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommerackerbohnen - Koernergewinnung;;DE;Kalkulationswert KTBL;"KTBL KTBLA30; Thuenen 1612; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA31_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sommerackerbohnen - Koernergewinnung;;DE;Kalkulationswert KTBL;"KTBL KTBLA31; Thuenen 1612; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA31_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sommerackerbohnen - Koernergewinnung;;DE;Kalkulationswert KTBL;"KTBL KTBLA31; Thuenen 1612; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA31_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sommerackerbohnen - Koernergewinnung;;DE;Kalkulationswert KTBL;"KTBL KTBLA31; Thuenen 1612; nichtwendend, Kreiseleggensaat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA32_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Ackergras - Bodenheu;;DE;Kalkulationswert KTBL;"KTBL KTBLA32; Thuenen proxy_hanf; Ladewagen; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA32_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Ackergras - Bodenheu;;DE;Kalkulationswert KTBL;"KTBL KTBLA32; Thuenen proxy_hanf; Ladewagen; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA32_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Ackergras - Bodenheu;;DE;Kalkulationswert KTBL;"KTBL KTBLA32; Thuenen proxy_hanf; Ladewagen; Ertragsniveau mittel, leichter Boden"
+AVE_KTBLA33_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Ackergras - Bodenheu;;DE;Kalkulationswert KTBL;"KTBL KTBLA33; Thuenen proxy_hanf; Ladewagen; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA33_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Ackergras - Bodenheu;;DE;Kalkulationswert KTBL;"KTBL KTBLA33; Thuenen proxy_hanf; Ladewagen; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA33_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Ackergras - Bodenheu;;DE;Kalkulationswert KTBL;"KTBL KTBLA33; Thuenen proxy_hanf; Ladewagen; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA34_D;Anbau_vor_Ernte;KTBL_LKR26;diesel;1 ha;I;Sojabohnen - Koernergewinnung, Speiseware;;DE;Kalkulationswert KTBL;"KTBL KTBLA34; Thuenen 1614; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA34_E;Anbau_vor_Ernte;KTBL_LKR26;energie;1 ha;I;Sojabohnen - Koernergewinnung, Speiseware;;DE;Kalkulationswert KTBL;"KTBL KTBLA34; Thuenen 1614; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
+AVE_KTBLA34_K;Anbau_vor_Ernte;KTBL_LKR26;kosten;1 ha;I;Sojabohnen - Koernergewinnung, Speiseware;;DE;Kalkulationswert KTBL;"KTBL KTBLA34; Thuenen 1614; wendend, gezogene Saatbettbereitung, Saat; Ertragsniveau mittel, mittlerer Boden"
