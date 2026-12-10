@@ -1,0 +1,36 @@
+verfahren_id;pos;position;bereich;menge;menge_einheit;preis;preis_einheit;betrag_eur_ha;quelle_hinweis
+HANF01;1;Hanf-Roeststroh, Quaderballen;Leistung;7,00;t/ha;150,000;EUR/t;1050,00;"UCK26; Ertrag Uckermark 35 BP 6-8 t, Mitte"
+HANF01;2;Summe Leistung;Summe;;;;;1050,00;
+HANF01;3;Hanf, Saatgut;Direktkosten;;;;;350,00;"UCK25 Praxisangabe; Alternative TLL05 40 kg x 3,30 = 132 EUR (historisch)"
+HANF01;4;Kalkammonsalpeter (27 % N), lose;Direktkosten;296,30;kg/ha;0,346;EUR/kg;102,52;"N 80 kg = Mitte TLL05 60-100 kg N; Preis KTBL"
+HANF01;5;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;116,67;kg/ha;0,293;EUR/kg;34,18;"P2O5 nach Entzug TLL05 Tab. 3; Preis KTBL"
+HANF01;6;Kali-Duenger (60 % K2O), lose;Direktkosten;143,89;kg/ha;0,391;EUR/kg;56,26;"K2O-Rest nach Entzug TLL05 Tab. 3; Preis KTBL"
+HANF01;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,400;EUR/t;45,40;wie KTBL-Getreide (Erhaltungskalkung)
+HANF01;8;Pflanzenschutz;Direktkosten;;;;;0,00;TLL05 Kap. 4.7: keiner noetig, keine Mittel zugelassen
+HANF01;9;Zinskosten (3 Monate);Direktkosten;;;;;4,41;KTBL-Methode 3 %, 3 Monate
+HANF01;10;Summe Direktkosten;Summe;;;;;592,78;
+HANF01;11;Bodenprobe Grundnaehrstoffe (0,2x);Arbeitsgang;0,01;AKh/ha;;;0,06;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 0,01 l/ha"
+HANF01;12;Duenger streuen (PK);Arbeitsgang;0,09;AKh/ha;;;3,04;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 1,20 l/ha"
+HANF01;13;Duenger streuen (Kali);Arbeitsgang;0,09;AKh/ha;;;3,04;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 1,20 l/ha"
+HANF01;14;Tiefgrubbern;Arbeitsgang;0,37;AKh/ha;;;21,04;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 9,25 l/ha"
+HANF01;15;Nmin-Probe;Arbeitsgang;0,10;AKh/ha;;;0,73;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 0,09 l/ha"
+HANF01;16;Transport Saatgut;Arbeitsgang;0,03;AKh/ha;;;0,72;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 0,21 l/ha"
+HANF01;17;Aussaat Kreiselegge und Saemaschine;Arbeitsgang;0,37;AKh/ha;;;19,61;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 6,04 l/ha"
+HANF01;18;Duenger streuen (KAS);Arbeitsgang;0,09;AKh/ha;;;3,04;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 1,20 l/ha"
+HANF01;19;Bestandesbonitur;Arbeitsgang;0,04;AKh/ha;;;0,08;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 0,03 l/ha"
+HANF01;20;Maehen mit Maehaufbereiter (Proxy Gras);Arbeitsgang;0,40;AKh/ha;;;16,71;"Vorlage KTBL Ackergras-Bodenheu Ballen, 1, Schnitt 7,01 t; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 7,32 l/ha"
+HANF01;21;Wenden Kreiselzettwender (1 Durchgang);Arbeitsgang;0,18;AKh/ha;;;8,15;"Vorlage KTBL Ackergras-Bodenheu Ballen, 1, Schnitt 7,01 t; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 2,44 l/ha; halbe KTBL-Werte (dort 2 Durchgaenge), TLL05: 1x wenden"
+HANF01;22;Schwaden;Arbeitsgang;0,15;AKh/ha;;;6,97;"Vorlage KTBL Ackergras-Bodenheu Ballen, 1, Schnitt 7,01 t; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 2,68 l/ha"
+HANF01;23;Pressen Quaderballen 1,2x0,7x2,2 m;Arbeitsgang;0,21;AKh/ha;;;68,71;"Vorlage KTBL Ackergras-Bodenheu Ballen, 1, Schnitt 7,01 t; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 1,59 l/ha"
+HANF01;24;Transport Ballen Feld-Hof 2 km;Arbeitsgang;1,29;AKh/ha;;;22,52;"Vorlage KTBL Ackergras-Bodenheu Ballen, 1, Schnitt 7,01 t; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 7,43 l/ha"
+HANF01;25;Kalk streuen (0,33x);Arbeitsgang;0,05;AKh/ha;;;2,72;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 0,71 l/ha"
+HANF01;26;Stoppelgrubbern flach;Arbeitsgang;0,33;AKh/ha;;;12,52;"Vorlage KTBL Sommergerste-Braugerste, mittel leichter Boden; var, Maschinenkosten = Reparaturen + Betriebsstoffe; Diesel 4,29 l/ha"
+HANF01;27;Variable Maschinenkosten;Summe;;;;;189,67;
+HANF01;28;Dienstleistungen;Summe;;;;;3,20;
+HANF01;29;Zinskosten (3 Monate);Summe;;;;;1,45;
+HANF01;30;Summe variable Kosten;Summe;;;;;787,09;
+HANF01;31;Deckungsbeitrag;Summe;;;;;262,91;
+HANF01;32;Fixe Maschinenkosten;Summe;;;;;159,10;Abschreibung + Zins + Sonstiges
+HANF01;33;Fixe Lohnkosten;Summe;3,81;AKh/ha;26,000;EUR/AKh;98,93;
+HANF01;34;Arbeitserledigungskosten;Summe;;;;;452,35;
+HANF01;35;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;4,88;

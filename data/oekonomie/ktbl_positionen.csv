@@ -1,0 +1,2451 @@
+verfahren_id;pos;position;bereich;menge;menge_einheit;preis;preis_einheit;betrag_eur_ha;kea_mj_ha
+KTBL001;1;Backweizen, 14 % RP;Leistung;9,86;t/ha;198,00;EUR/t;1952,28;
+KTBL001;2;NEL 7,32 MJ/kg;Leistung;72,18;GJ/ha;;;;
+KTBL001;3;ME 11,5 MJ/kg;Leistung;113,39;GJ/ha;;;;
+KTBL001;4;Summe Leistung;Summe;;;;;1952,28;
+KTBL001;5;Winterweizen, Z-Saatgut;Direktkosten;180,00;kg/ha;0,65;EUR/kg;117,00;3888
+KTBL001;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;800,00;kg/ha;0,35;EUR/kg;276,80;19412
+KTBL001;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL001;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;500,00;kg/ha;0,29;EUR/kg;146,50;2786
+KTBL001;9;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;130,00;419
+KTBL001;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;86,00;381
+KTBL001;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;16,90;286
+KTBL001;12;Wachstumsrregler, Intensitaetsstufe 3;Direktkosten;;;;;18,50;190
+KTBL001;13;Hagelversicherung;Direktkosten;1950,00;EUR/ha;7,57;EUR/1000 EUR;14,76;0
+KTBL001;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL001;15;Zinskosten (3 Monate);Direktkosten;213,58;EUR/ha;0,03;EUR/EUR;6,41;0
+KTBL001;16;Summe Direktkosten;Summe;;;;;860,74;27842
+KTBL001;17;Direktkostenfreie Leistung;Summe;;;;;1091,54;
+KTBL001;18;Variable Maschinenkosten;Arbeitserledigung;;;;;264,00;
+KTBL001;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL001;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL001;21;Zinskosten (3 Monate);Arbeitserledigung;66,80;EUR/ha;0,03;EUR/EUR;2,00;
+KTBL001;22;Summe variable Kosten;Summe;;;;;1129,94;
+KTBL001;23;Deckungsbeitrag;Summe;;;;;822,34;
+KTBL001;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;332,50;
+KTBL001;25;Fixe Lohnkosten;Arbeitserledigung;4,96;AKh/ha;26,00;EUR/AKh;128,92;
+KTBL001;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1591,36;
+KTBL001;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;360,92;
+KTBL001;28;Arbeitserledigungskosten;Summe;;;;;730,62;
+KTBL002;1;Backweizen, 14 % RP;Leistung;7,89;t/ha;198,00;EUR/t;1562,22;
+KTBL002;2;NEL 7,32 MJ/kg;Leistung;57,75;GJ/ha;;;;
+KTBL002;3;ME 11,5 MJ/kg;Leistung;90,74;GJ/ha;;;;
+KTBL002;4;Summe Leistung;Summe;;;;;1562,22;
+KTBL002;5;Winterweizen, Nachbau-Saatgut;Direktkosten;60,00;kg/ha;0,20;EUR/kg;11,88;300
+KTBL002;6;Winterweizen, Z-Saatgut;Direktkosten;120,00;kg/ha;0,65;EUR/kg;78,00;2592
+KTBL002;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;640,00;kg/ha;0,35;EUR/kg;221,44;15529
+KTBL002;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL002;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;400,00;kg/ha;0,29;EUR/kg;117,20;2229
+KTBL002;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;84,60;286
+KTBL002;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;58,00;190
+KTBL002;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;5,63;190
+KTBL002;13;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;13,90;190
+KTBL002;14;Hagelversicherung;Direktkosten;1560,00;EUR/ha;7,57;EUR/1000 EUR;11,81;0
+KTBL002;15;Nachbaugebuehr Winterweizen;Direktkosten;0,06;t/ha;112,00;EUR/t;6,72;0
+KTBL002;16;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL002;17;Zinskosten (3 Monate);Direktkosten;164,26;EUR/ha;0,03;EUR/EUR;4,93;0
+KTBL002;18;Summe Direktkosten;Summe;;;;;661,98;21988
+KTBL002;19;Direktkostenfreie Leistung;Summe;;;;;900,24;
+KTBL002;20;Variable Maschinenkosten;Arbeitserledigung;;;;;213,21;
+KTBL002;21;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL002;22;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL002;23;Zinskosten (3 Monate);Arbeitserledigung;54,10;EUR/ha;0,03;EUR/EUR;1,62;
+KTBL002;24;Summe variable Kosten;Summe;;;;;880,01;
+KTBL002;25;Deckungsbeitrag;Summe;;;;;682,21;
+KTBL002;26;Fixe Maschinenkosten;Arbeitserledigung;;;;;270,12;
+KTBL002;27;Fixe Lohnkosten;Arbeitserledigung;3,96;AKh/ha;26,00;EUR/AKh;103,04;
+KTBL002;28;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1253,17;
+KTBL002;29;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;309,05;
+KTBL002;30;Arbeitserledigungskosten;Summe;;;;;591,19;
+KTBL003;1;Backweizen, 14 % RP;Leistung;7,89;t/ha;198,00;EUR/t;1562,22;
+KTBL003;2;NEL 7,32 MJ/kg;Leistung;57,75;GJ/ha;;;;
+KTBL003;3;ME 11,5 MJ/kg;Leistung;90,74;GJ/ha;;;;
+KTBL003;4;Summe Leistung;Summe;;;;;1562,22;
+KTBL003;5;Winterweizen, Nachbau-Saatgut;Direktkosten;60,00;kg/ha;0,20;EUR/kg;11,88;300
+KTBL003;6;Winterweizen, Z-Saatgut;Direktkosten;120,00;kg/ha;0,65;EUR/kg;78,00;2592
+KTBL003;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;640,00;kg/ha;0,35;EUR/kg;221,44;15529
+KTBL003;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL003;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;400,00;kg/ha;0,29;EUR/kg;117,20;2229
+KTBL003;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;84,60;286
+KTBL003;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;58,00;190
+KTBL003;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;5,63;190
+KTBL003;13;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;13,90;190
+KTBL003;14;Hagelversicherung;Direktkosten;1260,00;EUR/ha;7,57;EUR/1000 EUR;9,54;0
+KTBL003;15;Nachbaugebuehr Winterweizen;Direktkosten;0,06;t/ha;112,00;EUR/t;6,72;0
+KTBL003;16;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL003;17;Zinskosten (3 Monate);Direktkosten;163,70;EUR/ha;0,03;EUR/EUR;4,91;0
+KTBL003;18;Summe Direktkosten;Summe;;;;;659,69;21988
+KTBL003;19;Direktkostenfreie Leistung;Summe;;;;;902,53;
+KTBL003;20;Variable Maschinenkosten;Arbeitserledigung;;;;;234,02;
+KTBL003;21;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL003;22;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL003;23;Zinskosten (3 Monate);Arbeitserledigung;59,31;EUR/ha;0,03;EUR/EUR;1,77;
+KTBL003;24;Summe variable Kosten;Summe;;;;;898,68;
+KTBL003;25;Deckungsbeitrag;Summe;;;;;663,54;
+KTBL003;26;Fixe Maschinenkosten;Arbeitserledigung;;;;;284,64;
+KTBL003;27;Fixe Lohnkosten;Arbeitserledigung;4,44;AKh/ha;26,00;EUR/AKh;115,52;
+KTBL003;28;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1298,84;
+KTBL003;29;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;263,38;
+KTBL003;30;Arbeitserledigungskosten;Summe;;;;;639,15;
+KTBL004;1;Backweizen, 14 % RP;Leistung;7,89;t/ha;198,00;EUR/t;1562,22;
+KTBL004;2;NEL 7,32 MJ/kg;Leistung;57,75;GJ/ha;;;;
+KTBL004;3;ME 11,5 MJ/kg;Leistung;90,74;GJ/ha;;;;
+KTBL004;4;Summe Leistung;Summe;;;;;1562,22;
+KTBL004;5;Winterweizen, Nachbau-Saatgut;Direktkosten;60,00;kg/ha;0,20;EUR/kg;11,88;300
+KTBL004;6;Winterweizen, Z-Saatgut;Direktkosten;120,00;kg/ha;0,65;EUR/kg;78,00;2592
+KTBL004;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;640,00;kg/ha;0,35;EUR/kg;221,44;15529
+KTBL004;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL004;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;400,00;kg/ha;0,29;EUR/kg;117,20;2229
+KTBL004;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;84,60;286
+KTBL004;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;58,00;190
+KTBL004;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;5,63;190
+KTBL004;13;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;13,90;190
+KTBL004;14;Hagelversicherung;Direktkosten;1560,00;EUR/ha;7,57;EUR/1000 EUR;11,81;0
+KTBL004;15;Nachbaugebuehr Winterweizen;Direktkosten;0,06;t/ha;112,00;EUR/t;6,72;0
+KTBL004;16;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL004;17;Zinskosten (3 Monate);Direktkosten;164,26;EUR/ha;0,03;EUR/EUR;4,93;0
+KTBL004;18;Summe Direktkosten;Summe;;;;;661,98;21988
+KTBL004;19;Direktkostenfreie Leistung;Summe;;;;;900,24;
+KTBL004;20;Variable Maschinenkosten;Arbeitserledigung;;;;;275,37;
+KTBL004;21;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL004;22;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL004;23;Zinskosten (3 Monate);Arbeitserledigung;69,64;EUR/ha;0,03;EUR/EUR;2,09;
+KTBL004;24;Summe variable Kosten;Summe;;;;;942,64;
+KTBL004;25;Deckungsbeitrag;Summe;;;;;619,58;
+KTBL004;26;Fixe Maschinenkosten;Arbeitserledigung;;;;;294,37;
+KTBL004;27;Fixe Lohnkosten;Arbeitserledigung;4,40;AKh/ha;26,00;EUR/AKh;114,48;
+KTBL004;28;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1351,49;
+KTBL004;29;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;210,73;
+KTBL004;30;Arbeitserledigungskosten;Summe;;;;;689,51;
+KTBL005;1;Backweizen, 14 % RP;Leistung;5,92;t/ha;198,00;EUR/t;1172,16;
+KTBL005;2;NEL 7,32 MJ/kg;Leistung;43,33;GJ/ha;;;;
+KTBL005;3;ME 11,5 MJ/kg;Leistung;68,08;GJ/ha;;;;
+KTBL005;4;Summe Leistung;Summe;;;;;1172,16;
+KTBL005;5;Winterweizen, Nachbau-Saatgut;Direktkosten;60,00;kg/ha;0,20;EUR/kg;11,88;300
+KTBL005;6;Winterweizen, Z-Saatgut;Direktkosten;120,00;kg/ha;0,65;EUR/kg;78,00;2592
+KTBL005;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;480,00;kg/ha;0,35;EUR/kg;166,08;11647
+KTBL005;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL005;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL005;10;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;43,90;209
+KTBL005;11;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;43,00;190
+KTBL005;12;Wachstumsregler, Intensitaetsstufe 1;Direktkosten;;;;;7,39;95
+KTBL005;13;Hagelversicherung;Direktkosten;1170,00;EUR/ha;7,57;EUR/1000 EUR;8,86;0
+KTBL005;14;Nachbaugebuehr Winterweizen;Direktkosten;0,06;t/ha;112,00;EUR/t;6,72;0
+KTBL005;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL005;16;Zinskosten (3 Monate);Direktkosten;125,40;EUR/ha;0,03;EUR/EUR;3,76;0
+KTBL005;17;Summe Direktkosten;Summe;;;;;505,36;17187
+KTBL005;18;Direktkostenfreie Leistung;Summe;;;;;666,80;
+KTBL005;19;Variable Maschinenkosten;Arbeitserledigung;;;;;194,12;
+KTBL005;20;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL005;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL005;22;Zinskosten (3 Monate);Arbeitserledigung;49,33;EUR/ha;0,03;EUR/EUR;1,47;
+KTBL005;23;Summe variable Kosten;Summe;;;;;704,15;
+KTBL005;24;Deckungsbeitrag;Summe;;;;;468,01;
+KTBL005;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;244,30;
+KTBL005;26;Fixe Lohnkosten;Arbeitserledigung;3,77;AKh/ha;26,00;EUR/AKh;97,95;
+KTBL005;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1046,39;
+KTBL005;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;125,77;
+KTBL005;29;Arbeitserledigungskosten;Summe;;;;;541,03;
+KTBL006;1;Backweizen, 14 % RP;Leistung;5,92;t/ha;198,00;EUR/t;1172,16;
+KTBL006;2;NEL 7,32 MJ/kg;Leistung;43,33;GJ/ha;;;;
+KTBL006;3;ME 11,5 MJ/kg;Leistung;68,08;GJ/ha;;;;
+KTBL006;4;Summe Leistung;Summe;;;;;1172,16;
+KTBL006;5;Winterweizen, Nachbau-Saatgut;Direktkosten;60,00;kg/ha;0,20;EUR/kg;11,88;300
+KTBL006;6;Winterweizen, Z-Saatgut;Direktkosten;120,00;kg/ha;0,65;EUR/kg;78,00;2592
+KTBL006;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;480,00;kg/ha;0,35;EUR/kg;166,08;11647
+KTBL006;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL006;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL006;10;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;43,90;209
+KTBL006;11;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;43,00;190
+KTBL006;12;Wachstumsregler, Intensitaetsstufe 1;Direktkosten;;;;;7,39;95
+KTBL006;13;Hagelversicherung;Direktkosten;1170,00;EUR/ha;7,57;EUR/1000 EUR;8,86;0
+KTBL006;14;Nachbaugebuehr Winterweizen;Direktkosten;0,06;t/ha;112,00;EUR/t;6,72;0
+KTBL006;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL006;16;Zinskosten (3 Monate);Direktkosten;125,40;EUR/ha;0,03;EUR/EUR;3,76;0
+KTBL006;17;Summe Direktkosten;Summe;;;;;505,36;17187
+KTBL006;18;Direktkostenfreie Leistung;Summe;;;;;666,80;
+KTBL006;19;Variable Maschinenkosten;Arbeitserledigung;;;;;214,93;
+KTBL006;20;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL006;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL006;22;Zinskosten (3 Monate);Arbeitserledigung;54,53;EUR/ha;0,03;EUR/EUR;1,64;
+KTBL006;23;Summe variable Kosten;Summe;;;;;725,13;
+KTBL006;24;Deckungsbeitrag;Summe;;;;;447,03;
+KTBL006;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;258,82;
+KTBL006;26;Fixe Lohnkosten;Arbeitserledigung;4,25;AKh/ha;26,00;EUR/AKh;110,43;
+KTBL006;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1094,37;
+KTBL006;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;77,79;
+KTBL006;29;Arbeitserledigungskosten;Summe;;;;;589,01;
+KTBL007;1;Wintertriticale;Leistung;7,89;t/ha;172,00;EUR/t;1357,08;
+KTBL007;2;NEL 7,16 MJ/kg;Leistung;56,49;GJ/ha;;;;
+KTBL007;3;ME 11,29 MJ/kg;Leistung;89,08;GJ/ha;;;;
+KTBL007;4;Summe Leistung;Summe;;;;;1357,08;
+KTBL007;5;Wintertriticale, Z-Saatgut;Direktkosten;160,00;kg/ha;0,65;EUR/kg;104,32;3456
+KTBL007;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;440,00;kg/ha;0,35;EUR/kg;152,24;10676
+KTBL007;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL007;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL007;9;Funigzid, Intensitaetsstufe 3;Direktkosten;;;;;75,80;247
+KTBL007;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;83,00;190
+KTBL007;11;Wachstumsregler, Intensitaetsstufe 3;Direktkosten;;;;;24,40;286
+KTBL007;12;Hagelversicherung;Direktkosten;1360,00;EUR/ha;7,57;EUR/1000 EUR;10,30;0
+KTBL007;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL007;14;Zinskosten (3 Monate);Direktkosten;146,30;EUR/ha;0,03;EUR/EUR;4,39;0
+KTBL007;15;Summe Direktkosten;Summe;;;;;589,60;17006
+KTBL007;16;Direktkostenfreie Leistung;Summe;;;;;767,48;
+KTBL007;17;Variable Maschinenkosten;Arbeitserledigung;;;;;236,71;
+KTBL007;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL007;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL007;20;Zinskosten (3 Monate);Arbeitserledigung;59,98;EUR/ha;0,03;EUR/EUR;1,80;
+KTBL007;21;Summe variable Kosten;Summe;;;;;831,31;
+KTBL007;22;Deckungsbeitrag;Summe;;;;;525,77;
+KTBL007;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;289,53;
+KTBL007;24;Fixe Lohnkosten;Arbeitserledigung;4,32;AKh/ha;26,00;EUR/AKh;112,27;
+KTBL007;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1233,11;
+KTBL007;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;123,97;
+KTBL007;27;Arbeitserledigungskosten;Summe;;;;;643,51;
+KTBL008;1;Wintertriticale;Leistung;5,92;t/ha;172,00;EUR/t;1018,24;
+KTBL008;2;NEL 7,16 MJ/kg;Leistung;42,39;GJ/ha;;;;
+KTBL008;3;ME 11,29 MJ/kg;Leistung;66,84;GJ/ha;;;;
+KTBL008;4;Summe Leistung;Summe;;;;;1018,24;
+KTBL008;5;Wintertriticale, Z-Saatgut;Direktkosten;160,00;kg/ha;0,65;EUR/kg;104,32;3456
+KTBL008;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL008;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL008;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL008;9;Funigzid, Intensitaetsstufe 2;Direktkosten;;;;;57,70;171
+KTBL008;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;60,00;190
+KTBL008;11;Wachstumsregler, Intensitaetstufe 2;Direktkosten;;;;;19,10;190
+KTBL008;12;Hagelversicherung;Direktkosten;1020,00;EUR/ha;7,57;EUR/1000 EUR;7,72;0
+KTBL008;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL008;14;Zinskosten (3 Monate);Direktkosten;123,53;EUR/ha;0,03;EUR/EUR;3,71;0
+KTBL008;15;Summe Direktkosten;Summe;;;;;497,81;13921
+KTBL008;16;Direktkostenfreie Leistung;Summe;;;;;520,43;
+KTBL008;17;Variable Maschinenkosten;Arbeitserledigung;;;;;187,37;
+KTBL008;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL008;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL008;20;Zinskosten (3 Monate);Arbeitserledigung;47,64;EUR/ha;0,03;EUR/EUR;1,42;
+KTBL008;21;Summe variable Kosten;Summe;;;;;689,80;
+KTBL008;22;Deckungsbeitrag;Summe;;;;;328,44;
+KTBL008;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;237,41;
+KTBL008;24;Fixe Lohnkosten;Arbeitserledigung;3,49;AKh/ha;26,00;EUR/AKh;90,77;
+KTBL008;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1017,98;
+KTBL008;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;0,26;
+KTBL008;27;Arbeitserledigungskosten;Summe;;;;;520,17;
+KTBL009;1;Wintertriticale;Leistung;5,92;t/ha;172,00;EUR/t;1018,24;
+KTBL009;2;NEL 7,16 MJ/kg;Leistung;42,39;GJ/ha;;;;
+KTBL009;3;ME 11,29 MJ/kg;Leistung;66,84;GJ/ha;;;;
+KTBL009;4;Summe Leistung;Summe;;;;;1018,24;
+KTBL009;5;Wintertriticale, Z-Saatgut;Direktkosten;160,00;kg/ha;0,65;EUR/kg;104,32;3456
+KTBL009;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL009;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL009;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL009;9;Funigzid, Intensitaetsstufe 2;Direktkosten;;;;;57,70;171
+KTBL009;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;60,00;190
+KTBL009;11;Wachstumsregler, Intensitaetstufe 2;Direktkosten;;;;;19,10;190
+KTBL009;12;Hagelversicherung;Direktkosten;1020,00;EUR/ha;7,57;EUR/1000 EUR;7,72;0
+KTBL009;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL009;14;Zinskosten (3 Monate);Direktkosten;123,53;EUR/ha;0,03;EUR/EUR;3,71;0
+KTBL009;15;Summe Direktkosten;Summe;;;;;497,81;13921
+KTBL009;16;Direktkostenfreie Leistung;Summe;;;;;520,43;
+KTBL009;17;Variable Maschinenkosten;Arbeitserledigung;;;;;208,22;
+KTBL009;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL009;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL009;20;Zinskosten (3 Monate);Arbeitserledigung;52,86;EUR/ha;0,03;EUR/EUR;1,58;
+KTBL009;21;Summe variable Kosten;Summe;;;;;710,81;
+KTBL009;22;Deckungsbeitrag;Summe;;;;;307,43;
+KTBL009;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;252,15;
+KTBL009;24;Fixe Lohnkosten;Arbeitserledigung;3,90;AKh/ha;26,00;EUR/AKh;101,43;
+KTBL009;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1064,39;
+KTBL009;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-46,15;
+KTBL009;27;Arbeitserledigungskosten;Summe;;;;;566,58;
+KTBL010;1;Wintertriticale;Leistung;5,92;t/ha;172,00;EUR/t;1018,24;
+KTBL010;2;NEL 7,16 MJ/kg;Leistung;42,39;GJ/ha;;;;
+KTBL010;3;ME 11,29 MJ/kg;Leistung;66,84;GJ/ha;;;;
+KTBL010;4;Summe Leistung;Summe;;;;;1018,24;
+KTBL010;5;Wintertriticale, Z-Saatgut;Direktkosten;160,00;kg/ha;0,65;EUR/kg;104,32;3456
+KTBL010;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL010;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL010;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL010;9;Funigzid, Intensitaetsstufe 2;Direktkosten;;;;;57,70;171
+KTBL010;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;60,00;190
+KTBL010;11;Wachstumsregler, Intensitaetstufe 2;Direktkosten;;;;;19,10;190
+KTBL010;12;Hagelversicherung;Direktkosten;1020,00;EUR/ha;7,57;EUR/1000 EUR;7,72;0
+KTBL010;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL010;14;Zinskosten (3 Monate);Direktkosten;123,53;EUR/ha;0,03;EUR/EUR;3,71;0
+KTBL010;15;Summe Direktkosten;Summe;;;;;497,81;13921
+KTBL010;16;Direktkostenfreie Leistung;Summe;;;;;520,43;
+KTBL010;17;Variable Maschinenkosten;Arbeitserledigung;;;;;249,53;
+KTBL010;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL010;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL010;20;Zinskosten (3 Monate);Arbeitserledigung;63,18;EUR/ha;0,03;EUR/EUR;1,89;
+KTBL010;21;Summe variable Kosten;Summe;;;;;752,43;
+KTBL010;22;Deckungsbeitrag;Summe;;;;;265,81;
+KTBL010;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;261,87;
+KTBL010;24;Fixe Lohnkosten;Arbeitserledigung;3,86;AKh/ha;26,00;EUR/AKh;100,39;
+KTBL010;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1114,69;
+KTBL010;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-96,45;
+KTBL010;27;Arbeitserledigungskosten;Summe;;;;;616,88;
+KTBL011;1;Wintertriticale;Leistung;3,94;t/ha;172,00;EUR/t;677,68;
+KTBL011;2;NEL 7,16 MJ/kg;Leistung;28,21;GJ/ha;;;;
+KTBL011;3;ME 11,29 MJ/kg;Leistung;44,48;GJ/ha;;;;
+KTBL011;4;Summe Leistung;Summe;;;;;677,68;
+KTBL011;5;Wintertriticale, Z-Saatgut;Direktkosten;160,00;kg/ha;0,65;EUR/kg;104,32;3456
+KTBL011;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;220,00;kg/ha;0,35;EUR/kg;76,12;5338
+KTBL011;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL011;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;200,00;kg/ha;0,29;EUR/kg;58,60;1114
+KTBL011;9;Funigzid, Intensitaetsstufe 1;Direktkosten;;;;;40,80;114
+KTBL011;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;47,00;190
+KTBL011;11;Wachstumsregler, Intensitaetsstufe 1;Direktkosten;;;;;13,90;95
+KTBL011;12;Hagelversicherung;Direktkosten;680,00;EUR/ha;7,57;EUR/1000 EUR;5,15;0
+KTBL011;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL011;14;Zinskosten (3 Monate);Direktkosten;98,13;EUR/ha;0,03;EUR/EUR;2,94;0
+KTBL011;15;Summe Direktkosten;Summe;;;;;395,47;10785
+KTBL011;16;Direktkostenfreie Leistung;Summe;;;;;282,21;
+KTBL011;17;Variable Maschinenkosten;Arbeitserledigung;;;;;165,79;
+KTBL011;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL011;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL011;20;Zinskosten (3 Monate);Arbeitserledigung;42,25;EUR/ha;0,03;EUR/EUR;1,26;
+KTBL011;21;Summe variable Kosten;Summe;;;;;565,72;
+KTBL011;22;Deckungsbeitrag;Summe;;;;;111,96;
+KTBL011;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;208,22;
+KTBL011;24;Fixe Lohnkosten;Arbeitserledigung;3,27;AKh/ha;26,00;EUR/AKh;85,12;
+KTBL011;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;859,06;
+KTBL011;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-181,38;
+KTBL011;27;Arbeitserledigungskosten;Summe;;;;;463,59;
+KTBL012;1;Wintergerste;Leistung;7,88;t/ha;173,00;EUR/t;1363,24;
+KTBL012;2;NEL 6,95 MJ/kg;Leistung;54,77;GJ/ha;;;;
+KTBL012;3;ME 11,04 MJ/kg;Leistung;87,00;GJ/ha;;;;
+KTBL012;4;Summe Leistung;Summe;;;;;1363,24;
+KTBL012;5;Wintergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,63;EUR/kg;88,06;3542
+KTBL012;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;500,00;kg/ha;0,35;EUR/kg;173,00;12132
+KTBL012;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL012;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;360,00;kg/ha;0,29;EUR/kg;105,48;2006
+KTBL012;9;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;96,30;267
+KTBL012;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;97,00;381
+KTBL012;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;16,90;95
+KTBL012;12;Wachstumsregler, Intensitaet 3;Direktkosten;;;;;35,70;152
+KTBL012;13;Hagelversicherung;Direktkosten;1360,00;EUR/ha;7,57;EUR/1000 EUR;10,30;0
+KTBL012;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL012;15;Zinskosten (3 Monate);Direktkosten;167,50;EUR/ha;0,03;EUR/EUR;5,03;0
+KTBL012;16;Summe Direktkosten;Summe;;;;;675,01;19054
+KTBL012;17;Direktkostenfreie Leistung;Summe;;;;;688,23;
+KTBL012;18;Variable Maschinenkosten;Arbeitserledigung;;;;;236,90;
+KTBL012;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL012;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL012;21;Zinskosten (3 Monate);Arbeitserledigung;60,03;EUR/ha;0,03;EUR/EUR;1,80;
+KTBL012;22;Summe variable Kosten;Summe;;;;;916,91;
+KTBL012;23;Deckungsbeitrag;Summe;;;;;446,33;
+KTBL012;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;307,15;
+KTBL012;25;Fixe Lohnkosten;Arbeitserledigung;4,18;AKh/ha;26,00;EUR/AKh;108,77;
+KTBL012;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1332,83;
+KTBL012;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;30,41;
+KTBL012;28;Arbeitserledigungskosten;Summe;;;;;657,82;
+KTBL013;1;Wintergerste;Leistung;6,89;t/ha;173,00;EUR/t;1191,97;
+KTBL013;2;NEL 6,95 MJ/kg;Leistung;47,89;GJ/ha;;;;
+KTBL013;3;ME 11,04 MJ/kg;Leistung;76,07;GJ/ha;;;;
+KTBL013;4;Summe Leistung;Summe;;;;;1191,97;
+KTBL013;5;Wintergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,63;EUR/kg;88,06;3542
+KTBL013;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;420,00;kg/ha;0,35;EUR/kg;145,32;10191
+KTBL013;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL013;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;340,00;kg/ha;0,29;EUR/kg;99,62;1895
+KTBL013;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;73,60;190
+KTBL013;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;83,00;381
+KTBL013;11;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;23,80;95
+KTBL013;12;Hagelversicherung;Direktkosten;1190,00;EUR/ha;7,57;EUR/1000 EUR;9,01;0
+KTBL013;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL013;14;Zinskosten (3 Monate);Direktkosten;142,42;EUR/ha;0,03;EUR/EUR;4,27;0
+KTBL013;15;Summe Direktkosten;Summe;;;;;573,93;16773
+KTBL013;16;Direktkostenfreie Leistung;Summe;;;;;618,04;
+KTBL013;17;Variable Maschinenkosten;Arbeitserledigung;;;;;203,11;
+KTBL013;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL013;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL013;20;Zinskosten (3 Monate);Arbeitserledigung;51,58;EUR/ha;0,03;EUR/EUR;1,54;
+KTBL013;21;Summe variable Kosten;Summe;;;;;781,78;
+KTBL013;22;Deckungsbeitrag;Summe;;;;;410,19;
+KTBL013;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;273,70;
+KTBL013;24;Fixe Lohnkosten;Arbeitserledigung;3,61;AKh/ha;26,00;EUR/AKh;93,96;
+KTBL013;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1149,44;
+KTBL013;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;42,53;
+KTBL013;27;Arbeitserledigungskosten;Summe;;;;;575,51;
+KTBL014;1;Wintergerste;Leistung;6,89;t/ha;173,00;EUR/t;1191,97;
+KTBL014;2;NEL 6,95 MJ/kg;Leistung;47,89;GJ/ha;;;;
+KTBL014;3;ME 11,04 MJ/kg;Leistung;76,07;GJ/ha;;;;
+KTBL014;4;Summe Leistung;Summe;;;;;1191,97;
+KTBL014;5;Wintergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,63;EUR/kg;88,06;3542
+KTBL014;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;420,00;kg/ha;0,35;EUR/kg;145,32;10191
+KTBL014;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL014;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;340,00;kg/ha;0,29;EUR/kg;99,62;1895
+KTBL014;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;73,60;190
+KTBL014;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;83,00;381
+KTBL014;11;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;23,80;95
+KTBL014;12;Hagelversicherung;Direktkosten;1190,00;EUR/ha;7,57;EUR/1000 EUR;9,01;0
+KTBL014;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL014;14;Zinskosten (3 Monate);Direktkosten;142,42;EUR/ha;0,03;EUR/EUR;4,27;0
+KTBL014;15;Summe Direktkosten;Summe;;;;;573,93;16773
+KTBL014;16;Direktkostenfreie Leistung;Summe;;;;;618,04;
+KTBL014;17;Variable Maschinenkosten;Arbeitserledigung;;;;;223,55;
+KTBL014;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL014;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL014;20;Zinskosten (3 Monate);Arbeitserledigung;56,69;EUR/ha;0,03;EUR/EUR;1,69;
+KTBL014;21;Summe variable Kosten;Summe;;;;;802,37;
+KTBL014;22;Deckungsbeitrag;Summe;;;;;389,60;
+KTBL014;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;288,90;
+KTBL014;24;Fixe Lohnkosten;Arbeitserledigung;3,96;AKh/ha;26,00;EUR/AKh;103,06;
+KTBL014;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1194,33;
+KTBL014;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-2,36;
+KTBL014;27;Arbeitserledigungskosten;Summe;;;;;620,40;
+KTBL015;1;Wintergerste;Leistung;6,89;t/ha;173,00;EUR/t;1191,97;
+KTBL015;2;NEL 6,95 MJ/kg;Leistung;47,89;GJ/ha;;;;
+KTBL015;3;ME 11,04 MJ/kg;Leistung;76,07;GJ/ha;;;;
+KTBL015;4;Summe Leistung;Summe;;;;;1191,97;
+KTBL015;5;Wintergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,63;EUR/kg;88,06;3542
+KTBL015;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;420,00;kg/ha;0,35;EUR/kg;145,32;10191
+KTBL015;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL015;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;340,00;kg/ha;0,29;EUR/kg;99,62;1895
+KTBL015;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;73,60;190
+KTBL015;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;83,00;381
+KTBL015;11;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;23,80;95
+KTBL015;12;Hagelversicherung;Direktkosten;1190,00;EUR/ha;7,57;EUR/1000 EUR;9,01;0
+KTBL015;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL015;14;Zinskosten (3 Monate);Direktkosten;142,42;EUR/ha;0,03;EUR/EUR;4,27;0
+KTBL015;15;Summe Direktkosten;Summe;;;;;573,93;16773
+KTBL015;16;Direktkostenfreie Leistung;Summe;;;;;618,04;
+KTBL015;17;Variable Maschinenkosten;Arbeitserledigung;;;;;271,36;
+KTBL015;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL015;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL015;20;Zinskosten (3 Monate);Arbeitserledigung;68,64;EUR/ha;0,03;EUR/EUR;2,06;
+KTBL015;21;Summe variable Kosten;Summe;;;;;850,55;
+KTBL015;22;Deckungsbeitrag;Summe;;;;;341,42;
+KTBL015;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;301,86;
+KTBL015;24;Fixe Lohnkosten;Arbeitserledigung;4,32;AKh/ha;26,00;EUR/AKh;112,42;
+KTBL015;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1264,83;
+KTBL015;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-72,86;
+KTBL015;27;Arbeitserledigungskosten;Summe;;;;;690,90;
+KTBL016;1;Wintergerste;Leistung;5,42;t/ha;173,00;EUR/t;937,66;
+KTBL016;2;NEL 6,95 MJ/kg;Leistung;37,67;GJ/ha;;;;
+KTBL016;3;ME 11,04 MJ/kg;Leistung;59,84;GJ/ha;;;;
+KTBL016;4;Summe Leistung;Summe;;;;;937,66;
+KTBL016;5;Wintergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,63;EUR/kg;88,06;3542
+KTBL016;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;360,00;kg/ha;0,35;EUR/kg;124,56;8735
+KTBL016;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL016;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;280,00;kg/ha;0,29;EUR/kg;82,04;1560
+KTBL016;9;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;62,90;152
+KTBL016;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;80,00;381
+KTBL016;11;Wachstumsregler, Intensitaet 1;Direktkosten;;;;;11,90;95
+KTBL016;12;Hagelversicherung;Direktkosten;940,00;EUR/ha;7,57;EUR/1000 EUR;7,12;0
+KTBL016;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL016;14;Zinskosten (3 Monate);Direktkosten;125,96;EUR/ha;0,03;EUR/EUR;3,78;0
+KTBL016;15;Summe Direktkosten;Summe;;;;;507,61;14945
+KTBL016;16;Direktkostenfreie Leistung;Summe;;;;;430,05;
+KTBL016;17;Variable Maschinenkosten;Arbeitserledigung;;;;;185,89;
+KTBL016;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL016;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL016;20;Zinskosten (3 Monate);Arbeitserledigung;47,27;EUR/ha;0,03;EUR/EUR;1,41;
+KTBL016;21;Summe variable Kosten;Summe;;;;;698,11;
+KTBL016;22;Deckungsbeitrag;Summe;;;;;239,55;
+KTBL016;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;248,23;
+KTBL016;24;Fixe Lohnkosten;Arbeitserledigung;3,44;AKh/ha;26,00;EUR/AKh;89,33;
+KTBL016;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1035,67;
+KTBL016;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-98,01;
+KTBL016;27;Arbeitserledigungskosten;Summe;;;;;528,06;
+KTBL017;1;Wintergerste;Leistung;5,42;t/ha;173,00;EUR/t;937,66;
+KTBL017;2;NEL 6,95 MJ/kg;Leistung;37,67;GJ/ha;;;;
+KTBL017;3;ME 11,04 MJ/kg;Leistung;59,84;GJ/ha;;;;
+KTBL017;4;Summe Leistung;Summe;;;;;937,66;
+KTBL017;5;Wintergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,63;EUR/kg;88,06;3542
+KTBL017;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;360,00;kg/ha;0,35;EUR/kg;124,56;8735
+KTBL017;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL017;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;280,00;kg/ha;0,29;EUR/kg;82,04;1560
+KTBL017;9;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;62,90;152
+KTBL017;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;80,00;381
+KTBL017;11;Wachstumsregler, Intensitaet 1;Direktkosten;;;;;11,90;95
+KTBL017;12;Hagelversicherung;Direktkosten;940,00;EUR/ha;7,57;EUR/1000 EUR;7,12;0
+KTBL017;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL017;14;Zinskosten (3 Monate);Direktkosten;125,96;EUR/ha;0,03;EUR/EUR;3,78;0
+KTBL017;15;Summe Direktkosten;Summe;;;;;507,61;14945
+KTBL017;16;Direktkostenfreie Leistung;Summe;;;;;430,05;
+KTBL017;17;Variable Maschinenkosten;Arbeitserledigung;;;;;206,33;
+KTBL017;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL017;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL017;20;Zinskosten (3 Monate);Arbeitserledigung;52,38;EUR/ha;0,03;EUR/EUR;1,57;
+KTBL017;21;Summe variable Kosten;Summe;;;;;718,71;
+KTBL017;22;Deckungsbeitrag;Summe;;;;;218,95;
+KTBL017;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;263,43;
+KTBL017;24;Fixe Lohnkosten;Arbeitserledigung;3,79;AKh/ha;26,00;EUR/AKh;98,43;
+KTBL017;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1080,57;
+KTBL017;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-142,91;
+KTBL017;27;Arbeitserledigungskosten;Summe;;;;;572,96;
+KTBL018;1;Mahl- und Brotroggen;Leistung;7,88;t/ha;163,00;EUR/t;1284,44;
+KTBL018;2;NEL 7,3 MJ/kg;Leistung;57,52;GJ/ha;;;;
+KTBL018;3;ME 11,45 MJ/kg;Leistung;90,23;GJ/ha;;;;
+KTBL018;4;Summe Leistung;Summe;;;;;1284,44;
+KTBL018;5;Winterroggen, Z-Saatgut,;Direktkosten;120,00;kg/ha;0,65;EUR/kg;77,88;3643
+KTBL018;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;440,00;kg/ha;0,35;EUR/kg;152,24;10676
+KTBL018;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL018;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;400,00;kg/ha;0,29;EUR/kg;117,20;2229
+KTBL018;9;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;72,00;267
+KTBL018;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;60,00;190
+KTBL018;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;1,13;95
+KTBL018;12;Wachstumsregler, Intensitaetsstufe 3;Direktkosten;;;;;20,00;381
+KTBL018;13;Hagelversicherung;Direktkosten;1280,00;EUR/ha;7,57;EUR/1000 EUR;9,69;0
+KTBL018;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL018;15;Zinskosten (3 Monate);Direktkosten;139,35;EUR/ha;0,03;EUR/EUR;4,18;0
+KTBL018;16;Summe Direktkosten;Summe;;;;;561,57;17960
+KTBL018;17;Direktkostenfreie Leistung;Summe;;;;;722,87;
+KTBL018;18;Variable Maschinenkosten;Arbeitserledigung;;;;;238,62;
+KTBL018;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL018;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL018;21;Zinskosten (3 Monate);Arbeitserledigung;60,45;EUR/ha;0,03;EUR/EUR;1,81;
+KTBL018;22;Summe variable Kosten;Summe;;;;;805,20;
+KTBL018;23;Deckungsbeitrag;Summe;;;;;479,24;
+KTBL018;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;292,53;
+KTBL018;25;Fixe Lohnkosten;Arbeitserledigung;4,36;AKh/ha;26,00;EUR/AKh;113,44;
+KTBL018;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1211,16;
+KTBL018;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;73,28;
+KTBL018;28;Arbeitserledigungskosten;Summe;;;;;649,59;
+KTBL019;1;Mahl- und Brotroggen;Leistung;5,91;t/ha;163,00;EUR/t;963,33;
+KTBL019;2;NEL 7,3 MJ/kg;Leistung;43,14;GJ/ha;;;;
+KTBL019;3;ME 11,45 MJ/kg;Leistung;67,67;GJ/ha;;;;
+KTBL019;4;Summe Leistung;Summe;;;;;963,33;
+KTBL019;5;Winterroggen, Z-Saatgut,;Direktkosten;120,00;kg/ha;0,65;EUR/kg;77,88;3643
+KTBL019;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL019;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL019;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL019;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;52,80;190
+KTBL019;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;48,00;190
+KTBL019;11;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;9,99;190
+KTBL019;12;Hagelversicherung;Direktkosten;960,00;EUR/ha;7,57;EUR/1000 EUR;7,27;0
+KTBL019;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL019;14;Zinskosten (3 Monate);Direktkosten;110,30;EUR/ha;0,03;EUR/EUR;3,31;0
+KTBL019;15;Summe Direktkosten;Summe;;;;;444,51;14127
+KTBL019;16;Direktkostenfreie Leistung;Summe;;;;;518,82;
+KTBL019;17;Variable Maschinenkosten;Arbeitserledigung;;;;;188,68;
+KTBL019;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL019;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL019;20;Zinskosten (3 Monate);Arbeitserledigung;47,97;EUR/ha;0,03;EUR/EUR;1,43;
+KTBL019;21;Summe variable Kosten;Summe;;;;;637,82;
+KTBL019;22;Deckungsbeitrag;Summe;;;;;325,51;
+KTBL019;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;239,32;
+KTBL019;24;Fixe Lohnkosten;Arbeitserledigung;3,46;AKh/ha;26,00;EUR/AKh;90,02;
+KTBL019;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;967,16;
+KTBL019;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-3,83;
+KTBL019;27;Arbeitserledigungskosten;Summe;;;;;522,65;
+KTBL020;1;Mahl- und Brotroggen;Leistung;5,91;t/ha;163,00;EUR/t;963,33;
+KTBL020;2;NEL 7,3 MJ/kg;Leistung;43,14;GJ/ha;;;;
+KTBL020;3;ME 11,45 MJ/kg;Leistung;67,67;GJ/ha;;;;
+KTBL020;4;Summe Leistung;Summe;;;;;963,33;
+KTBL020;5;Winterroggen, Z-Saatgut,;Direktkosten;120,00;kg/ha;0,65;EUR/kg;77,88;3643
+KTBL020;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL020;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL020;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL020;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;52,80;190
+KTBL020;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;48,00;190
+KTBL020;11;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;9,99;190
+KTBL020;12;Hagelversicherung;Direktkosten;960,00;EUR/ha;7,57;EUR/1000 EUR;7,27;0
+KTBL020;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL020;14;Zinskosten (3 Monate);Direktkosten;110,30;EUR/ha;0,03;EUR/EUR;3,31;0
+KTBL020;15;Summe Direktkosten;Summe;;;;;444,51;14127
+KTBL020;16;Direktkostenfreie Leistung;Summe;;;;;518,82;
+KTBL020;17;Variable Maschinenkosten;Arbeitserledigung;;;;;209,49;
+KTBL020;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL020;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL020;20;Zinskosten (3 Monate);Arbeitserledigung;53,17;EUR/ha;0,03;EUR/EUR;1,59;
+KTBL020;21;Summe variable Kosten;Summe;;;;;658,79;
+KTBL020;22;Deckungsbeitrag;Summe;;;;;304,54;
+KTBL020;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;254,04;
+KTBL020;24;Fixe Lohnkosten;Arbeitserledigung;3,87;AKh/ha;26,00;EUR/AKh;100,68;
+KTBL020;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1013,51;
+KTBL020;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-50,18;
+KTBL020;27;Arbeitserledigungskosten;Summe;;;;;569,00;
+KTBL021;1;Mahl- und Brotroggen;Leistung;5,91;t/ha;163,00;EUR/t;963,33;
+KTBL021;2;NEL 7,3 MJ/kg;Leistung;43,14;GJ/ha;;;;
+KTBL021;3;ME 11,45 MJ/kg;Leistung;67,67;GJ/ha;;;;
+KTBL021;4;Summe Leistung;Summe;;;;;963,33;
+KTBL021;5;Winterroggen, Z-Saatgut,;Direktkosten;120,00;kg/ha;0,65;EUR/kg;77,88;3643
+KTBL021;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL021;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL021;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL021;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;52,80;190
+KTBL021;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;48,00;190
+KTBL021;11;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;9,99;190
+KTBL021;12;Hagelversicherung;Direktkosten;960,00;EUR/ha;7,57;EUR/1000 EUR;7,27;0
+KTBL021;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL021;14;Zinskosten (3 Monate);Direktkosten;110,30;EUR/ha;0,03;EUR/EUR;3,31;0
+KTBL021;15;Summe Direktkosten;Summe;;;;;444,51;14127
+KTBL021;16;Direktkostenfreie Leistung;Summe;;;;;518,82;
+KTBL021;17;Variable Maschinenkosten;Arbeitserledigung;;;;;250,59;
+KTBL021;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL021;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL021;20;Zinskosten (3 Monate);Arbeitserledigung;63,45;EUR/ha;0,03;EUR/EUR;1,90;
+KTBL021;21;Summe variable Kosten;Summe;;;;;700,20;
+KTBL021;22;Deckungsbeitrag;Summe;;;;;263,13;
+KTBL021;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;263,62;
+KTBL021;24;Fixe Lohnkosten;Arbeitserledigung;3,83;AKh/ha;26,00;EUR/AKh;99,64;
+KTBL021;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1063,46;
+KTBL021;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-100,13;
+KTBL021;27;Arbeitserledigungskosten;Summe;;;;;618,95;
+KTBL022;1;Mahl- und Brotroggen;Leistung;3,94;t/ha;163,00;EUR/t;642,22;
+KTBL022;2;NEL 7,3 MJ/kg;Leistung;28,76;GJ/ha;;;;
+KTBL022;3;ME 11,45 MJ/kg;Leistung;45,11;GJ/ha;;;;
+KTBL022;4;Summe Leistung;Summe;;;;;642,22;
+KTBL022;5;Winterroggen, Z-Saatgut,;Direktkosten;120,00;kg/ha;0,65;EUR/kg;77,88;3643
+KTBL022;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;220,00;kg/ha;0,35;EUR/kg;76,12;5338
+KTBL022;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL022;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;220,00;kg/ha;0,29;EUR/kg;64,46;1226
+KTBL022;9;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;32,00;133
+KTBL022;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;39,00;190
+KTBL022;11;Wachstumsregler, Intensitaetstufe 1;Direktkosten;;;;;6,66;190
+KTBL022;12;Hagelversicherung;Direktkosten;640,00;EUR/ha;7,57;EUR/1000 EUR;4,84;0
+KTBL022;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL022;14;Zinskosten (3 Monate);Direktkosten;86,90;EUR/ha;0,03;EUR/EUR;2,61;0
+KTBL022;15;Summe Direktkosten;Summe;;;;;350,21;11198
+KTBL022;16;Direktkostenfreie Leistung;Summe;;;;;292,01;
+KTBL022;17;Variable Maschinenkosten;Arbeitserledigung;;;;;166,74;
+KTBL022;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL022;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL022;20;Zinskosten (3 Monate);Arbeitserledigung;42,48;EUR/ha;0,03;EUR/EUR;1,27;
+KTBL022;21;Summe variable Kosten;Summe;;;;;521,42;
+KTBL022;22;Deckungsbeitrag;Summe;;;;;120,80;
+KTBL022;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;209,59;
+KTBL022;24;Fixe Lohnkosten;Arbeitserledigung;3,24;AKh/ha;26,00;EUR/AKh;84,28;
+KTBL022;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;815,29;
+KTBL022;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-173,07;
+KTBL022;27;Arbeitserledigungskosten;Summe;;;;;465,08;
+KTBL023;1;Mahl- und Brotroggen;Leistung;3,94;t/ha;163,00;EUR/t;642,22;
+KTBL023;2;NEL 7,3 MJ/kg;Leistung;28,76;GJ/ha;;;;
+KTBL023;3;ME 11,45 MJ/kg;Leistung;45,11;GJ/ha;;;;
+KTBL023;4;Summe Leistung;Summe;;;;;642,22;
+KTBL023;5;Winterroggen, Z-Saatgut,;Direktkosten;120,00;kg/ha;0,65;EUR/kg;77,88;3643
+KTBL023;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;220,00;kg/ha;0,35;EUR/kg;76,12;5338
+KTBL023;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL023;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;220,00;kg/ha;0,29;EUR/kg;64,46;1226
+KTBL023;9;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;32,00;133
+KTBL023;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;39,00;190
+KTBL023;11;Wachstumsregler, Intensitaetstufe 1;Direktkosten;;;;;6,66;190
+KTBL023;12;Hagelversicherung;Direktkosten;640,00;EUR/ha;7,57;EUR/1000 EUR;4,84;0
+KTBL023;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL023;14;Zinskosten (3 Monate);Direktkosten;86,90;EUR/ha;0,03;EUR/EUR;2,61;0
+KTBL023;15;Summe Direktkosten;Summe;;;;;350,21;11198
+KTBL023;16;Direktkostenfreie Leistung;Summe;;;;;292,01;
+KTBL023;17;Variable Maschinenkosten;Arbeitserledigung;;;;;187,55;
+KTBL023;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL023;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL023;20;Zinskosten (3 Monate);Arbeitserledigung;47,69;EUR/ha;0,03;EUR/EUR;1,43;
+KTBL023;21;Summe variable Kosten;Summe;;;;;542,39;
+KTBL023;22;Deckungsbeitrag;Summe;;;;;99,83;
+KTBL023;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;224,31;
+KTBL023;24;Fixe Lohnkosten;Arbeitserledigung;3,65;AKh/ha;26,00;EUR/AKh;94,94;
+KTBL023;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;861,64;
+KTBL023;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-219,42;
+KTBL023;27;Arbeitserledigungskosten;Summe;;;;;511,43;
+KTBL024;1;Braugerste, 10 % RP;Leistung;6,90;t/ha;222,00;EUR/t;1531,80;
+KTBL024;2;NEL 7,02 MJ/kg;Leistung;48,44;GJ/ha;;;;
+KTBL024;3;ME 11,12 MJ/kg;Leistung;76,73;GJ/ha;;;;
+KTBL024;4;Summe Leistung;Summe;;;;;1531,80;
+KTBL024;5;Sommergerste, Z-Saatgut;Direktkosten;140,00;kg/ha;0,73;EUR/kg;102,06;3542
+KTBL024;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;350,00;kg/ha;0,35;EUR/kg;121,10;8493
+KTBL024;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL024;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;320,00;kg/ha;0,29;EUR/kg;93,76;1783
+KTBL024;9;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;88,50;267
+KTBL024;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;44,00;381
+KTBL024;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;2,25;95
+KTBL024;12;Wachstumsregler, Intensitaetsstufe 3;Direktkosten;;;;;5,44;95
+KTBL024;13;Hagelversicherung;Direktkosten;1530,00;EUR/ha;7,57;EUR/1000 EUR;11,58;0
+KTBL024;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL024;15;Zinskosten (3 Monate);Direktkosten;128,99;EUR/ha;0,03;EUR/EUR;3,87;0
+KTBL024;16;Summe Direktkosten;Summe;;;;;519,81;15135
+KTBL024;17;Direktkostenfreie Leistung;Summe;;;;;1011,99;
+KTBL024;18;Variable Maschinenkosten;Arbeitserledigung;;;;;214,69;
+KTBL024;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL024;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL024;21;Zinskosten (3 Monate);Arbeitserledigung;54,47;EUR/ha;0,03;EUR/EUR;1,63;
+KTBL024;22;Summe variable Kosten;Summe;;;;;739,33;
+KTBL024;23;Deckungsbeitrag;Summe;;;;;792,47;
+KTBL024;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;276,75;
+KTBL024;25;Fixe Lohnkosten;Arbeitserledigung;3,82;AKh/ha;26,00;EUR/AKh;99,42;
+KTBL024;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1115,51;
+KTBL024;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;416,29;
+KTBL024;28;Arbeitserledigungskosten;Summe;;;;;595,70;
+KTBL025;1;Braugerste, 10 % RP;Leistung;5,92;t/ha;222,00;EUR/t;1314,24;
+KTBL025;2;NEL 7,02 MJ/kg;Leistung;41,56;GJ/ha;;;;
+KTBL025;3;ME 11,12 MJ/kg;Leistung;65,83;GJ/ha;;;;
+KTBL025;4;Summe Leistung;Summe;;;;;1314,24;
+KTBL025;5;Sommergerste, Nachbau-Saatgut;Direktkosten;40,00;kg/ha;0,23;EUR/kg;9,24;200
+KTBL025;6;Sommergerste, Z-Saatgut;Direktkosten;100,00;kg/ha;0,73;EUR/kg;72,90;2530
+KTBL025;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;310,00;kg/ha;0,35;EUR/kg;107,26;7522
+KTBL025;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL025;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;320,00;kg/ha;0,29;EUR/kg;93,76;1783
+KTBL025;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;68,30;190
+KTBL025;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;14,50;95
+KTBL025;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;1,13;95
+KTBL025;13;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;1,09;95
+KTBL025;14;Hagelversicherung;Direktkosten;1310,00;EUR/ha;7,57;EUR/1000 EUR;9,92;0
+KTBL025;15;Nachbaugebuehr Sommergerste;Direktkosten;0,04;t/ha;65,60;EUR/t;2,62;0
+KTBL025;16;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL025;17;Zinskosten (3 Monate);Direktkosten;106,84;EUR/ha;0,03;EUR/EUR;3,21;0
+KTBL025;18;Summe Direktkosten;Summe;;;;;430,57;12988
+KTBL025;19;Direktkostenfreie Leistung;Summe;;;;;883,67;
+KTBL025;20;Variable Maschinenkosten;Arbeitserledigung;;;;;178,27;
+KTBL025;21;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL025;22;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL025;23;Zinskosten (3 Monate);Arbeitserledigung;45,37;EUR/ha;0,03;EUR/EUR;1,36;
+KTBL025;24;Summe variable Kosten;Summe;;;;;613,40;
+KTBL025;25;Deckungsbeitrag;Summe;;;;;700,84;
+KTBL025;26;Fixe Maschinenkosten;Arbeitserledigung;;;;;238,65;
+KTBL025;27;Fixe Lohnkosten;Arbeitserledigung;3,22;AKh/ha;26,00;EUR/AKh;83,66;
+KTBL025;28;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;935,71;
+KTBL025;29;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;378,53;
+KTBL025;30;Arbeitserledigungskosten;Summe;;;;;505,14;
+KTBL026;1;Braugerste, 10 % RP;Leistung;5,92;t/ha;222,00;EUR/t;1314,24;
+KTBL026;2;NEL 7,02 MJ/kg;Leistung;41,56;GJ/ha;;;;
+KTBL026;3;ME 11,12 MJ/kg;Leistung;65,83;GJ/ha;;;;
+KTBL026;4;Summe Leistung;Summe;;;;;1314,24;
+KTBL026;5;Sommergerste, Nachbau-Saatgut;Direktkosten;40,00;kg/ha;0,23;EUR/kg;9,24;200
+KTBL026;6;Sommergerste, Z-Saatgut;Direktkosten;100,00;kg/ha;0,73;EUR/kg;72,90;2530
+KTBL026;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;310,00;kg/ha;0,35;EUR/kg;107,26;7522
+KTBL026;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL026;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;320,00;kg/ha;0,29;EUR/kg;93,76;1783
+KTBL026;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;68,30;190
+KTBL026;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;29,00;190
+KTBL026;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;1,13;95
+KTBL026;13;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;1,09;95
+KTBL026;14;Hagelversicherung;Direktkosten;1310,00;EUR/ha;7,57;EUR/1000 EUR;9,92;0
+KTBL026;15;Nachbaugebuehr Sommergerste;Direktkosten;0,04;t/ha;65,60;EUR/t;2,62;0
+KTBL026;16;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL026;17;Zinskosten (3 Monate);Direktkosten;110,62;EUR/ha;0,03;EUR/EUR;3,32;0
+KTBL026;18;Summe Direktkosten;Summe;;;;;445,79;13085
+KTBL026;19;Direktkostenfreie Leistung;Summe;;;;;868,45;
+KTBL026;20;Variable Maschinenkosten;Arbeitserledigung;;;;;204,36;
+KTBL026;21;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL026;22;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL026;23;Zinskosten (3 Monate);Arbeitserledigung;51,89;EUR/ha;0,03;EUR/EUR;1,55;
+KTBL026;24;Summe variable Kosten;Summe;;;;;654,90;
+KTBL026;25;Deckungsbeitrag;Summe;;;;;659,34;
+KTBL026;26;Fixe Maschinenkosten;Arbeitserledigung;;;;;261,50;
+KTBL026;27;Fixe Lohnkosten;Arbeitserledigung;3,72;AKh/ha;26,00;EUR/AKh;96,66;
+KTBL026;28;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1013,06;
+KTBL026;29;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;301,18;
+KTBL026;30;Arbeitserledigungskosten;Summe;;;;;567,27;
+KTBL027;1;Braugerste, 10 % RP;Leistung;5,92;t/ha;222,00;EUR/t;1314,24;
+KTBL027;2;NEL 7,02 MJ/kg;Leistung;41,56;GJ/ha;;;;
+KTBL027;3;ME 11,12 MJ/kg;Leistung;65,83;GJ/ha;;;;
+KTBL027;4;Summe Leistung;Summe;;;;;1314,24;
+KTBL027;5;Sommergerste, Nachbau-Saatgut;Direktkosten;40,00;kg/ha;0,23;EUR/kg;9,24;200
+KTBL027;6;Sommergerste, Z-Saatgut;Direktkosten;100,00;kg/ha;0,73;EUR/kg;72,90;2530
+KTBL027;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;310,00;kg/ha;0,35;EUR/kg;107,26;7522
+KTBL027;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL027;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;320,00;kg/ha;0,29;EUR/kg;93,76;1783
+KTBL027;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;68,30;190
+KTBL027;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;29,00;190
+KTBL027;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;1,13;95
+KTBL027;13;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;1,09;95
+KTBL027;14;Hagelversicherung;Direktkosten;1310,00;EUR/ha;7,57;EUR/1000 EUR;9,92;0
+KTBL027;15;Nachbaugebuehr Sommergerste;Direktkosten;0,04;t/ha;65,60;EUR/t;2,62;0
+KTBL027;16;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL027;17;Zinskosten (3 Monate);Direktkosten;110,62;EUR/ha;0,03;EUR/EUR;3,32;0
+KTBL027;18;Summe Direktkosten;Summe;;;;;445,79;13085
+KTBL027;19;Direktkostenfreie Leistung;Summe;;;;;868,45;
+KTBL027;20;Variable Maschinenkosten;Arbeitserledigung;;;;;252,17;
+KTBL027;21;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL027;22;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL027;23;Zinskosten (3 Monate);Arbeitserledigung;63,84;EUR/ha;0,03;EUR/EUR;1,91;
+KTBL027;24;Summe variable Kosten;Summe;;;;;703,07;
+KTBL027;25;Deckungsbeitrag;Summe;;;;;611,17;
+KTBL027;26;Fixe Maschinenkosten;Arbeitserledigung;;;;;274,46;
+KTBL027;27;Fixe Lohnkosten;Arbeitserledigung;4,08;AKh/ha;26,00;EUR/AKh;106,02;
+KTBL027;28;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1083,55;
+KTBL027;29;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;230,69;
+KTBL027;30;Arbeitserledigungskosten;Summe;;;;;637,76;
+KTBL028;1;Braugerste, 10 % RP;Leistung;3,94;t/ha;222,00;EUR/t;874,68;
+KTBL028;2;NEL 7,02 MJ/kg;Leistung;27,66;GJ/ha;;;;
+KTBL028;3;ME 11,12 MJ/kg;Leistung;43,81;GJ/ha;;;;
+KTBL028;4;Summe Leistung;Summe;;;;;874,68;
+KTBL028;5;Sommergerste, Nachbau-Saatgut;Direktkosten;40,00;kg/ha;0,23;EUR/kg;9,24;200
+KTBL028;6;Sommergerste, Z-Saatgut;Direktkosten;100,00;kg/ha;0,73;EUR/kg;72,90;2530
+KTBL028;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;200,00;kg/ha;0,35;EUR/kg;69,20;4853
+KTBL028;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL028;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;200,00;kg/ha;0,29;EUR/kg;58,60;1114
+KTBL028;10;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;50,60;133
+KTBL028;11;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;25,00;190
+KTBL028;12;Hagelversicherung;Direktkosten;870,00;EUR/ha;7,57;EUR/1000 EUR;6,59;0
+KTBL028;13;Nachbaugebuehr Sommergerste;Direktkosten;0,04;t/ha;65,60;EUR/t;2,62;0
+KTBL028;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL028;15;Zinskosten (3 Monate);Direktkosten;85,35;EUR/ha;0,03;EUR/EUR;2,56;0
+KTBL028;16;Summe Direktkosten;Summe;;;;;343,95;9498
+KTBL028;17;Direktkostenfreie Leistung;Summe;;;;;530,73;
+KTBL028;18;Variable Maschinenkosten;Arbeitserledigung;;;;;156,16;
+KTBL028;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL028;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL028;21;Zinskosten (3 Monate);Arbeitserledigung;39,84;EUR/ha;0,03;EUR/EUR;1,19;
+KTBL028;22;Summe variable Kosten;Summe;;;;;504,50;
+KTBL028;23;Deckungsbeitrag;Summe;;;;;370,18;
+KTBL028;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;206,72;
+KTBL028;25;Fixe Lohnkosten;Arbeitserledigung;2,98;AKh/ha;26,00;EUR/AKh;77,60;
+KTBL028;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;788,82;
+KTBL028;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;85,86;
+KTBL028;28;Arbeitserledigungskosten;Summe;;;;;444,87;
+KTBL029;1;Braugerste, 10 % RP;Leistung;3,94;t/ha;222,00;EUR/t;874,68;
+KTBL029;2;NEL 7,02 MJ/kg;Leistung;27,66;GJ/ha;;;;
+KTBL029;3;ME 11,12 MJ/kg;Leistung;43,81;GJ/ha;;;;
+KTBL029;4;Summe Leistung;Summe;;;;;874,68;
+KTBL029;5;Sommergerste, Nachbau-Saatgut;Direktkosten;40,00;kg/ha;0,23;EUR/kg;9,24;200
+KTBL029;6;Sommergerste, Z-Saatgut;Direktkosten;100,00;kg/ha;0,73;EUR/kg;72,90;2530
+KTBL029;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;200,00;kg/ha;0,35;EUR/kg;69,20;4853
+KTBL029;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL029;9;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;200,00;kg/ha;0,29;EUR/kg;58,60;1114
+KTBL029;10;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;50,60;133
+KTBL029;11;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;25,00;190
+KTBL029;12;Hagelversicherung;Direktkosten;870,00;EUR/ha;7,57;EUR/1000 EUR;6,59;0
+KTBL029;13;Nachbaugebuehr Sommergerste;Direktkosten;0,04;t/ha;65,60;EUR/t;2,62;0
+KTBL029;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL029;15;Zinskosten (3 Monate);Direktkosten;85,35;EUR/ha;0,03;EUR/EUR;2,56;0
+KTBL029;16;Summe Direktkosten;Summe;;;;;343,95;9498
+KTBL029;17;Direktkostenfreie Leistung;Summe;;;;;530,73;
+KTBL029;18;Variable Maschinenkosten;Arbeitserledigung;;;;;176,60;
+KTBL029;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL029;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL029;21;Zinskosten (3 Monate);Arbeitserledigung;44,95;EUR/ha;0,03;EUR/EUR;1,34;
+KTBL029;22;Summe variable Kosten;Summe;;;;;525,09;
+KTBL029;23;Deckungsbeitrag;Summe;;;;;349,59;
+KTBL029;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;221,92;
+KTBL029;25;Fixe Lohnkosten;Arbeitserledigung;3,33;AKh/ha;26,00;EUR/AKh;86,70;
+KTBL029;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;833,71;
+KTBL029;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;40,97;
+KTBL029;28;Arbeitserledigungskosten;Summe;;;;;489,76;
+KTBL030;1;Futterhafer;Leistung;5,92;t/ha;191,00;EUR/t;1130,72;
+KTBL030;2;NEL 6,02 MJ/kg;Leistung;35,64;GJ/ha;;;;
+KTBL030;3;ME 9,92 MJ/kg;Leistung;58,73;GJ/ha;;;;
+KTBL030;4;Summe Leistung;Summe;;;;;1130,72;
+KTBL030;5;Hafer, Z-Saatgut;Direktkosten;130,00;kg/ha;0,68;EUR/kg;88,79;2808
+KTBL030;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;360,00;kg/ha;0,35;EUR/kg;124,56;8735
+KTBL030;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL030;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;280,00;kg/ha;0,29;EUR/kg;82,04;1560
+KTBL030;9;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;24,60;95
+KTBL030;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;20,00;381
+KTBL030;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;2,25;95
+KTBL030;12;Wachstumsregler, Intensitaetsstufe 3;Direktkosten;;;;;4,95;95
+KTBL030;13;Hagelversicherung;Direktkosten;1130,00;EUR/ha;7,57;EUR/1000 EUR;8,55;0
+KTBL030;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL030;15;Zinskosten (3 Monate);Direktkosten;100,60;EUR/ha;0,03;EUR/EUR;3,02;0
+KTBL030;16;Summe Direktkosten;Summe;;;;;405,40;14247
+KTBL030;17;Direktkostenfreie Leistung;Summe;;;;;725,32;
+KTBL030;18;Variable Maschinenkosten;Arbeitserledigung;;;;;209,04;
+KTBL030;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL030;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL030;21;Zinskosten (3 Monate);Arbeitserledigung;53,06;EUR/ha;0,03;EUR/EUR;1,59;
+KTBL030;22;Summe variable Kosten;Summe;;;;;619,23;
+KTBL030;23;Deckungsbeitrag;Summe;;;;;511,49;
+KTBL030;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;288,35;
+KTBL030;25;Fixe Lohnkosten;Arbeitserledigung;3,75;AKh/ha;26,00;EUR/AKh;97,46;
+KTBL030;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1005,04;
+KTBL030;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;125,68;
+KTBL030;28;Arbeitserledigungskosten;Summe;;;;;599,64;
+KTBL031;1;Futterhafer;Leistung;4,44;t/ha;191,00;EUR/t;848,04;
+KTBL031;2;NEL 6,02 MJ/kg;Leistung;26,73;GJ/ha;;;;
+KTBL031;3;ME 9,92 MJ/kg;Leistung;44,04;GJ/ha;;;;
+KTBL031;4;Summe Leistung;Summe;;;;;848,04;
+KTBL031;5;Hafer, Z-Saatgut;Direktkosten;130,00;kg/ha;0,68;EUR/kg;88,79;2808
+KTBL031;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;260,00;kg/ha;0,35;EUR/kg;89,96;6309
+KTBL031;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL031;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;240,00;kg/ha;0,29;EUR/kg;70,32;1337
+KTBL031;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;18,00;190
+KTBL031;10;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;3,30;95
+KTBL031;11;Hagelversicherung;Direktkosten;850,00;EUR/ha;7,57;EUR/1000 EUR;6,43;0
+KTBL031;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL031;13;Zinskosten (3 Monate);Direktkosten;80,86;EUR/ha;0,03;EUR/EUR;2,43;0
+KTBL031;14;Summe Direktkosten;Summe;;;;;325,87;11216
+KTBL031;15;Direktkostenfreie Leistung;Summe;;;;;522,17;
+KTBL031;16;Variable Maschinenkosten;Arbeitserledigung;;;;;168,45;
+KTBL031;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL031;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL031;19;Zinskosten (3 Monate);Arbeitserledigung;42,91;EUR/ha;0,03;EUR/EUR;1,29;
+KTBL031;20;Summe variable Kosten;Summe;;;;;498,81;
+KTBL031;21;Deckungsbeitrag;Summe;;;;;349,23;
+KTBL031;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;240,54;
+KTBL031;23;Fixe Lohnkosten;Arbeitserledigung;3,14;AKh/ha;26,00;EUR/AKh;81,68;
+KTBL031;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;821,04;
+KTBL031;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;27,00;
+KTBL031;26;Arbeitserledigungskosten;Summe;;;;;495,17;
+KTBL032;1;Futterhafer;Leistung;4,44;t/ha;191,00;EUR/t;848,04;
+KTBL032;2;NEL 6,02 MJ/kg;Leistung;26,73;GJ/ha;;;;
+KTBL032;3;ME 9,92 MJ/kg;Leistung;44,04;GJ/ha;;;;
+KTBL032;4;Summe Leistung;Summe;;;;;848,04;
+KTBL032;5;Hafer, Z-Saatgut;Direktkosten;130,00;kg/ha;0,68;EUR/kg;88,79;2808
+KTBL032;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;260,00;kg/ha;0,35;EUR/kg;89,96;6309
+KTBL032;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL032;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;240,00;kg/ha;0,29;EUR/kg;70,32;1337
+KTBL032;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;18,00;190
+KTBL032;10;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;3,30;95
+KTBL032;11;Hagelversicherung;Direktkosten;850,00;EUR/ha;7,57;EUR/1000 EUR;6,43;0
+KTBL032;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL032;13;Zinskosten (3 Monate);Direktkosten;80,86;EUR/ha;0,03;EUR/EUR;2,43;0
+KTBL032;14;Summe Direktkosten;Summe;;;;;325,87;11216
+KTBL032;15;Direktkostenfreie Leistung;Summe;;;;;522,17;
+KTBL032;16;Variable Maschinenkosten;Arbeitserledigung;;;;;188,94;
+KTBL032;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL032;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL032;19;Zinskosten (3 Monate);Arbeitserledigung;48,04;EUR/ha;0,03;EUR/EUR;1,43;
+KTBL032;20;Summe variable Kosten;Summe;;;;;519,44;
+KTBL032;21;Deckungsbeitrag;Summe;;;;;328,60;
+KTBL032;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;255,78;
+KTBL032;23;Fixe Lohnkosten;Arbeitserledigung;3,49;AKh/ha;26,00;EUR/AKh;90,78;
+KTBL032;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;866,01;
+KTBL032;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-17,97;
+KTBL032;26;Arbeitserledigungskosten;Summe;;;;;540,14;
+KTBL033;1;Futterhafer;Leistung;4,44;t/ha;191,00;EUR/t;848,04;
+KTBL033;2;NEL 6,02 MJ/kg;Leistung;26,73;GJ/ha;;;;
+KTBL033;3;ME 9,92 MJ/kg;Leistung;44,04;GJ/ha;;;;
+KTBL033;4;Summe Leistung;Summe;;;;;848,04;
+KTBL033;5;Hafer, Z-Saatgut;Direktkosten;130,00;kg/ha;0,68;EUR/kg;88,79;2808
+KTBL033;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;260,00;kg/ha;0,35;EUR/kg;89,96;6309
+KTBL033;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL033;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;240,00;kg/ha;0,29;EUR/kg;70,32;1337
+KTBL033;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;18,00;190
+KTBL033;10;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;3,30;95
+KTBL033;11;Hagelversicherung;Direktkosten;850,00;EUR/ha;7,57;EUR/1000 EUR;6,43;0
+KTBL033;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL033;13;Zinskosten (3 Monate);Direktkosten;80,86;EUR/ha;0,03;EUR/EUR;2,43;0
+KTBL033;14;Summe Direktkosten;Summe;;;;;325,87;11216
+KTBL033;15;Direktkostenfreie Leistung;Summe;;;;;522,17;
+KTBL033;16;Variable Maschinenkosten;Arbeitserledigung;;;;;230,80;
+KTBL033;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL033;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL033;19;Zinskosten (3 Monate);Arbeitserledigung;58,50;EUR/ha;0,03;EUR/EUR;1,75;
+KTBL033;20;Summe variable Kosten;Summe;;;;;561,62;
+KTBL033;21;Deckungsbeitrag;Summe;;;;;286,42;
+KTBL033;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;266,72;
+KTBL033;23;Fixe Lohnkosten;Arbeitserledigung;3,58;AKh/ha;26,00;EUR/AKh;93,12;
+KTBL033;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;921,47;
+KTBL033;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-73,43;
+KTBL033;26;Arbeitserledigungskosten;Summe;;;;;595,60;
+KTBL034;1;Futterhafer;Leistung;2,96;t/ha;191,00;EUR/t;565,36;
+KTBL034;2;NEL 6,02 MJ/kg;Leistung;17,82;GJ/ha;;;;
+KTBL034;3;ME 9,92 MJ/kg;Leistung;29,36;GJ/ha;;;;
+KTBL034;4;Summe Leistung;Summe;;;;;565,36;
+KTBL034;5;Hafer, Z-Saatgut;Direktkosten;130,00;kg/ha;0,68;EUR/kg;88,79;2808
+KTBL034;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;160,00;kg/ha;0,35;EUR/kg;55,36;3882
+KTBL034;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL034;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;160,00;kg/ha;0,29;EUR/kg;46,88;892
+KTBL034;9;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;15,00;190
+KTBL034;10;Hagelversicherung;Direktkosten;570,00;EUR/ha;7,57;EUR/1000 EUR;4,31;0
+KTBL034;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL034;12;Zinskosten (3 Monate);Direktkosten;64,09;EUR/ha;0,03;EUR/EUR;1,92;0
+KTBL034;13;Summe Direktkosten;Summe;;;;;258,28;8247
+KTBL034;14;Direktkostenfreie Leistung;Summe;;;;;307,08;
+KTBL034;15;Variable Maschinenkosten;Arbeitserledigung;;;;;157,08;
+KTBL034;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL034;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL034;18;Zinskosten (3 Monate);Arbeitserledigung;40,07;EUR/ha;0,03;EUR/EUR;1,20;
+KTBL034;19;Summe variable Kosten;Summe;;;;;419,76;
+KTBL034;20;Deckungsbeitrag;Summe;;;;;145,60;
+KTBL034;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;213,82;
+KTBL034;22;Fixe Lohnkosten;Arbeitserledigung;2,94;AKh/ha;26,00;EUR/AKh;76,55;
+KTBL034;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;710,13;
+KTBL034;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-144,77;
+KTBL034;25;Arbeitserledigungskosten;Summe;;;;;451,85;
+KTBL035;1;Koernermais, 86 % TM;Leistung;11,40;t/ha;196,00;EUR/t;2234,40;
+KTBL035;2;NEL 7,21 MJ/kg;Leistung;82,19;GJ/ha;;;;
+KTBL035;3;ME 11,42 MJ/kg;Leistung;130,19;GJ/ha;;;;
+KTBL035;4;Summe Leistung;Summe;;;;;2234,40;
+KTBL035;5;Mais, Hybrid-Saatgut;Direktkosten;2,00;U/ha;109,00;EUR/U;218,00;74
+KTBL035;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;120,00;kg/ha;0,68;EUR/kg;81,84;2731
+KTBL035;7;Guelle, Rind;Direktkosten;20,00;m3/ha;0,00;EUR/m3;0,00;4893
+KTBL035;8;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL035;9;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL035;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;146,00;952
+KTBL035;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;28,80;57
+KTBL035;12;Hagelversicherung;Direktkosten;2230,00;EUR/ha;7,36;EUR/1000 EUR;16,41;0
+KTBL035;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL035;14;Zinskosten (3 Monate);Direktkosten;162,10;EUR/ha;0,03;EUR/EUR;4,86;0
+KTBL035;15;Summe Direktkosten;Summe;;;;;653,27;16948
+KTBL035;16;Direktkostenfreie Leistung;Summe;;;;;1581,13;
+KTBL035;17;Variable Maschinenkosten;Arbeitserledigung;;;;;805,23;
+KTBL035;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL035;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL035;20;Zinskosten (3 Monate);Arbeitserledigung;202,11;EUR/ha;0,03;EUR/EUR;6,06;
+KTBL035;21;Summe variable Kosten;Summe;;;;;1467,76;
+KTBL035;22;Deckungsbeitrag;Summe;;;;;766,64;
+KTBL035;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;718,85;
+KTBL035;24;Fixe Lohnkosten;Arbeitserledigung;6,12;AKh/ha;26,00;EUR/AKh;159,19;
+KTBL035;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;2345,79;
+KTBL035;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-111,39;
+KTBL035;27;Arbeitserledigungskosten;Summe;;;;;1692,52;
+KTBL036;1;Koernermais, 86 % TM;Leistung;9,77;t/ha;196,00;EUR/t;1914,92;
+KTBL036;2;NEL 7,21 MJ/kg;Leistung;70,44;GJ/ha;;;;
+KTBL036;3;ME 11,42 MJ/kg;Leistung;111,57;GJ/ha;;;;
+KTBL036;4;Summe Leistung;Summe;;;;;1914,92;
+KTBL036;5;Mais, Hybrid-Saatgut;Direktkosten;2,00;U/ha;109,00;EUR/U;218,00;74
+KTBL036;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;100,00;kg/ha;0,68;EUR/kg;68,20;2276
+KTBL036;7;Guelle, Rind;Direktkosten;15,00;m3/ha;0,00;EUR/m3;0,00;3669
+KTBL036;8;Kalkammonsalpeter (27 % N), lose;Direktkosten;240,00;kg/ha;0,35;EUR/kg;83,04;5824
+KTBL036;9;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL036;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;107,00;761
+KTBL036;11;Hagelversicherung;Direktkosten;1910,00;EUR/ha;7,36;EUR/1000 EUR;14,06;0
+KTBL036;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL036;13;Zinskosten (3 Monate);Direktkosten;134,24;EUR/ha;0,03;EUR/EUR;4,03;0
+KTBL036;14;Summe Direktkosten;Summe;;;;;540,97;13081
+KTBL036;15;Direktkostenfreie Leistung;Summe;;;;;1373,95;
+KTBL036;16;Variable Maschinenkosten;Arbeitserledigung;;;;;695,39;
+KTBL036;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL036;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL036;19;Zinskosten (3 Monate);Arbeitserledigung;174,65;EUR/ha;0,03;EUR/EUR;5,24;
+KTBL036;20;Summe variable Kosten;Summe;;;;;1244,80;
+KTBL036;21;Deckungsbeitrag;Summe;;;;;670,12;
+KTBL036;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;635,55;
+KTBL036;23;Fixe Lohnkosten;Arbeitserledigung;5,40;AKh/ha;26,00;EUR/AKh;140,42;
+KTBL036;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;2020,77;
+KTBL036;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-105,85;
+KTBL036;26;Arbeitserledigungskosten;Summe;;;;;1479,80;
+KTBL037;1;Koernermais, 86 % TM;Leistung;9,77;t/ha;196,00;EUR/t;1914,92;
+KTBL037;2;NEL 7,21 MJ/kg;Leistung;70,44;GJ/ha;;;;
+KTBL037;3;ME 11,42 MJ/kg;Leistung;111,57;GJ/ha;;;;
+KTBL037;4;Summe Leistung;Summe;;;;;1914,92;
+KTBL037;5;Mais, Hybrid-Saatgut;Direktkosten;2,00;U/ha;109,00;EUR/U;218,00;74
+KTBL037;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;100,00;kg/ha;0,68;EUR/kg;68,20;2276
+KTBL037;7;Guelle, Rind;Direktkosten;15,00;m3/ha;0,00;EUR/m3;0,00;3669
+KTBL037;8;Kalkammonsalpeter (27 % N), lose;Direktkosten;240,00;kg/ha;0,35;EUR/kg;83,04;5824
+KTBL037;9;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL037;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;107,00;761
+KTBL037;11;Hagelversicherung;Direktkosten;1910,00;EUR/ha;7,36;EUR/1000 EUR;14,06;0
+KTBL037;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL037;13;Zinskosten (3 Monate);Direktkosten;134,24;EUR/ha;0,03;EUR/EUR;4,03;0
+KTBL037;14;Summe Direktkosten;Summe;;;;;540,97;13081
+KTBL037;15;Direktkostenfreie Leistung;Summe;;;;;1373,95;
+KTBL037;16;Variable Maschinenkosten;Arbeitserledigung;;;;;707,62;
+KTBL037;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL037;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL037;19;Zinskosten (3 Monate);Arbeitserledigung;177,70;EUR/ha;0,03;EUR/EUR;5,33;
+KTBL037;20;Summe variable Kosten;Summe;;;;;1257,12;
+KTBL037;21;Deckungsbeitrag;Summe;;;;;657,80;
+KTBL037;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;641,09;
+KTBL037;23;Fixe Lohnkosten;Arbeitserledigung;5,54;AKh/ha;26,00;EUR/AKh;144,06;
+KTBL037;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;2042,27;
+KTBL037;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-127,35;
+KTBL037;26;Arbeitserledigungskosten;Summe;;;;;1501,30;
+KTBL038;1;Koernermais, 86 % TM;Leistung;9,77;t/ha;196,00;EUR/t;1914,92;
+KTBL038;2;NEL 7,21 MJ/kg;Leistung;70,44;GJ/ha;;;;
+KTBL038;3;ME 11,42 MJ/kg;Leistung;111,57;GJ/ha;;;;
+KTBL038;4;Summe Leistung;Summe;;;;;1914,92;
+KTBL038;5;Mais, Hybrid-Saatgut;Direktkosten;2,00;U/ha;109,00;EUR/U;218,00;74
+KTBL038;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;100,00;kg/ha;0,68;EUR/kg;68,20;2276
+KTBL038;7;Guelle, Rind;Direktkosten;15,00;m3/ha;0,00;EUR/m3;0,00;3669
+KTBL038;8;Kalkammonsalpeter (27 % N), lose;Direktkosten;240,00;kg/ha;0,35;EUR/kg;83,04;5824
+KTBL038;9;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL038;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;107,00;761
+KTBL038;11;Hagelversicherung;Direktkosten;1910,00;EUR/ha;7,36;EUR/1000 EUR;14,06;0
+KTBL038;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL038;13;Zinskosten (3 Monate);Direktkosten;134,24;EUR/ha;0,03;EUR/EUR;4,03;0
+KTBL038;14;Summe Direktkosten;Summe;;;;;540,97;13081
+KTBL038;15;Direktkostenfreie Leistung;Summe;;;;;1373,95;
+KTBL038;16;Variable Maschinenkosten;Arbeitserledigung;;;;;738,33;
+KTBL038;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL038;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL038;19;Zinskosten (3 Monate);Arbeitserledigung;185,38;EUR/ha;0,03;EUR/EUR;5,55;
+KTBL038;20;Summe variable Kosten;Summe;;;;;1288,05;
+KTBL038;21;Deckungsbeitrag;Summe;;;;;626,87;
+KTBL038;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;649,19;
+KTBL038;23;Fixe Lohnkosten;Arbeitserledigung;5,80;AKh/ha;26,00;EUR/AKh;150,82;
+KTBL038;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;2088,06;
+KTBL038;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-173,14;
+KTBL038;26;Arbeitserledigungskosten;Summe;;;;;1547,09;
+KTBL039;1;Koernermais, 86 % TM;Leistung;7,33;t/ha;196,00;EUR/t;1436,68;
+KTBL039;2;NEL 7,21 MJ/kg;Leistung;52,85;GJ/ha;;;;
+KTBL039;3;ME 11,42 MJ/kg;Leistung;83,71;GJ/ha;;;;
+KTBL039;4;Summe Leistung;Summe;;;;;1436,68;
+KTBL039;5;Mais, Hybrid-Saatgut;Direktkosten;2,00;U/ha;109,00;EUR/U;218,00;74
+KTBL039;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;80,00;kg/ha;0,68;EUR/kg;54,56;1821
+KTBL039;7;Guelle, Rind;Direktkosten;15,00;m3/ha;0,00;EUR/m3;0,00;3669
+KTBL039;8;Kalkammonsalpeter (27 % N), lose;Direktkosten;140,00;kg/ha;0,35;EUR/kg;48,44;3397
+KTBL039;9;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL039;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;91,00;571
+KTBL039;11;Hagelversicherung;Direktkosten;1440,00;EUR/ha;7,36;EUR/1000 EUR;10,60;0
+KTBL039;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL039;13;Zinskosten (3 Monate);Direktkosten;117,31;EUR/ha;0,03;EUR/EUR;3,52;0
+KTBL039;14;Summe Direktkosten;Summe;;;;;472,76;10009
+KTBL039;15;Direktkostenfreie Leistung;Summe;;;;;963,92;
+KTBL039;16;Variable Maschinenkosten;Arbeitserledigung;;;;;564,09;
+KTBL039;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL039;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL039;19;Zinskosten (3 Monate);Arbeitserledigung;141,82;EUR/ha;0,03;EUR/EUR;4,25;
+KTBL039;20;Summe variable Kosten;Summe;;;;;1044,30;
+KTBL039;21;Deckungsbeitrag;Summe;;;;;392,38;
+KTBL039;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;531,42;
+KTBL039;23;Fixe Lohnkosten;Arbeitserledigung;4,89;AKh/ha;26,00;EUR/AKh;127,21;
+KTBL039;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1702,93;
+KTBL039;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-266,25;
+KTBL039;26;Arbeitserledigungskosten;Summe;;;;;1230,17;
+KTBL040;1;Koernermais, 86 % TM;Leistung;7,33;t/ha;196,00;EUR/t;1436,68;
+KTBL040;2;NEL 7,21 MJ/kg;Leistung;52,85;GJ/ha;;;;
+KTBL040;3;ME 11,42 MJ/kg;Leistung;83,71;GJ/ha;;;;
+KTBL040;4;Summe Leistung;Summe;;;;;1436,68;
+KTBL040;5;Mais, Hybrid-Saatgut;Direktkosten;2,00;U/ha;109,00;EUR/U;218,00;74
+KTBL040;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;80,00;kg/ha;0,68;EUR/kg;54,56;1821
+KTBL040;7;Guelle, Rind;Direktkosten;15,00;m3/ha;0,00;EUR/m3;0,00;3669
+KTBL040;8;Kalkammonsalpeter (27 % N), lose;Direktkosten;140,00;kg/ha;0,35;EUR/kg;48,44;3397
+KTBL040;9;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL040;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;91,00;571
+KTBL040;11;Hagelversicherung;Direktkosten;1440,00;EUR/ha;7,36;EUR/1000 EUR;10,60;0
+KTBL040;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL040;13;Zinskosten (3 Monate);Direktkosten;117,31;EUR/ha;0,03;EUR/EUR;3,52;0
+KTBL040;14;Summe Direktkosten;Summe;;;;;472,76;10009
+KTBL040;15;Direktkostenfreie Leistung;Summe;;;;;963,92;
+KTBL040;16;Variable Maschinenkosten;Arbeitserledigung;;;;;576,32;
+KTBL040;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL040;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL040;19;Zinskosten (3 Monate);Arbeitserledigung;144,88;EUR/ha;0,03;EUR/EUR;4,35;
+KTBL040;20;Summe variable Kosten;Summe;;;;;1056,63;
+KTBL040;21;Deckungsbeitrag;Summe;;;;;380,05;
+KTBL040;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;536,96;
+KTBL040;23;Fixe Lohnkosten;Arbeitserledigung;5,03;AKh/ha;26,00;EUR/AKh;130,85;
+KTBL040;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1724,44;
+KTBL040;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-287,76;
+KTBL040;26;Arbeitserledigungskosten;Summe;;;;;1251,68;
+KTBL041;1;Maissilage, Ende Teigreife;Leistung;52,80;t/ha;43,50;EUR/t;2296,80;
+KTBL041;2;NEL 2,34 MJ/kg;Leistung;123,55;GJ/ha;;;;
+KTBL041;3;ME 3,86 MJ/kg;Leistung;203,81;GJ/ha;;;;
+KTBL041;4;Summe Leistung;Summe;;;;;2296,80;
+KTBL041;5;Mais, Hybrid-Saatgut;Direktkosten;2,20;U/ha;109,00;EUR/U;239,80;81
+KTBL041;6;Diammonphosphat (18 % N, 46 % P2O5), lose;Direktkosten;100,00;kg/ha;0,68;EUR/kg;68,20;2276
+KTBL041;7;Guelle, Rind;Direktkosten;30,00;m3/ha;0,00;EUR/m3;0,00;7339
+KTBL041;8;Kali-Duenger (60 % K2O), lose;Direktkosten;240,00;kg/ha;0,39;EUR/kg;93,84;1144
+KTBL041;9;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL041;10;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL041;11;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;160,00;kg/ha;0,32;EUR/kg;50,56;1264
+KTBL041;12;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;146,00;952
+KTBL041;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL041;14;Zinskosten (3 Monate);Direktkosten;195,86;EUR/ha;0,03;EUR/EUR;5,88;0
+KTBL041;15;Summe Direktkosten;Summe;;;;;789,32;23238
+KTBL041;16;Direktkostenfreie Leistung;Summe;;;;;1507,48;
+KTBL041;17;Variable Maschinenkosten;Arbeitserledigung;;;;;382,18;
+KTBL041;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL041;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL041;20;Zinskosten (3 Monate);Arbeitserledigung;96,34;EUR/ha;0,03;EUR/EUR;2,88;
+KTBL041;21;Summe variable Kosten;Summe;;;;;1177,58;
+KTBL041;22;Deckungsbeitrag;Summe;;;;;1119,22;
+KTBL041;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;599,25;
+KTBL041;24;Fixe Lohnkosten;Arbeitserledigung;10,36;AKh/ha;26,00;EUR/AKh;269,26;
+KTBL041;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;2046,09;
+KTBL041;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;250,71;
+KTBL041;27;Arbeitserledigungskosten;Summe;;;;;1256,77;
+KTBL042;1;Maissilage, Ende Teigreife;Leistung;44,00;t/ha;43,50;EUR/t;1914,00;
+KTBL042;2;NEL 2,34 MJ/kg;Leistung;102,96;GJ/ha;;;;
+KTBL042;3;ME 3,86 MJ/kg;Leistung;169,84;GJ/ha;;;;
+KTBL042;4;Summe Leistung;Summe;;;;;1914,00;
+KTBL042;5;Mais, Hybrid-Saatgut;Direktkosten;2,20;U/ha;109,00;EUR/U;239,80;81
+KTBL042;6;Guelle, Rind;Direktkosten;25,00;m3/ha;0,00;EUR/m3;0,00;6116
+KTBL042;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL042;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL042;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;500,00;kg/ha;0,33;EUR/kg;165,50;5447
+KTBL042;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;107,00;761
+KTBL042;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL042;12;Zinskosten (3 Monate);Direktkosten;174,34;EUR/ha;0,03;EUR/EUR;5,23;0
+KTBL042;13;Summe Direktkosten;Summe;;;;;702,57;22588
+KTBL042;14;Direktkostenfreie Leistung;Summe;;;;;1211,43;
+KTBL042;15;Variable Maschinenkosten;Arbeitserledigung;;;;;334,81;
+KTBL042;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL042;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL042;18;Zinskosten (3 Monate);Arbeitserledigung;84,50;EUR/ha;0,03;EUR/EUR;2,53;
+KTBL042;19;Summe variable Kosten;Summe;;;;;1043,11;
+KTBL042;20;Deckungsbeitrag;Summe;;;;;870,89;
+KTBL042;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;527,68;
+KTBL042;22;Fixe Lohnkosten;Arbeitserledigung;9,72;AKh/ha;26,00;EUR/AKh;252,73;
+KTBL042;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1823,52;
+KTBL042;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;90,48;
+KTBL042;25;Arbeitserledigungskosten;Summe;;;;;1120,95;
+KTBL043;1;Maissilage, Ende Teigreife;Leistung;44,00;t/ha;43,50;EUR/t;1914,00;
+KTBL043;2;NEL 2,34 MJ/kg;Leistung;102,96;GJ/ha;;;;
+KTBL043;3;ME 3,86 MJ/kg;Leistung;169,84;GJ/ha;;;;
+KTBL043;4;Summe Leistung;Summe;;;;;1914,00;
+KTBL043;5;Mais, Hybrid-Saatgut;Direktkosten;2,20;U/ha;109,00;EUR/U;239,80;81
+KTBL043;6;Guelle, Rind;Direktkosten;25,00;m3/ha;0,00;EUR/m3;0,00;6116
+KTBL043;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL043;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL043;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;500,00;kg/ha;0,33;EUR/kg;165,50;5447
+KTBL043;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;107,00;761
+KTBL043;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL043;12;Zinskosten (3 Monate);Direktkosten;174,34;EUR/ha;0,03;EUR/EUR;5,23;0
+KTBL043;13;Summe Direktkosten;Summe;;;;;702,57;22588
+KTBL043;14;Direktkostenfreie Leistung;Summe;;;;;1211,43;
+KTBL043;15;Variable Maschinenkosten;Arbeitserledigung;;;;;346,34;
+KTBL043;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL043;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL043;18;Zinskosten (3 Monate);Arbeitserledigung;87,39;EUR/ha;0,03;EUR/EUR;2,61;
+KTBL043;19;Summe variable Kosten;Summe;;;;;1054,72;
+KTBL043;20;Deckungsbeitrag;Summe;;;;;859,28;
+KTBL043;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;532,22;
+KTBL043;22;Fixe Lohnkosten;Arbeitserledigung;9,13;AKh/ha;26,00;EUR/AKh;237,26;
+KTBL043;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1824,20;
+KTBL043;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;89,80;
+KTBL043;25;Arbeitserledigungskosten;Summe;;;;;1121,63;
+KTBL044;1;Maissilage, Ende Teigreife;Leistung;44,00;t/ha;43,50;EUR/t;1914,00;
+KTBL044;2;NEL 2,34 MJ/kg;Leistung;102,96;GJ/ha;;;;
+KTBL044;3;ME 3,86 MJ/kg;Leistung;169,84;GJ/ha;;;;
+KTBL044;4;Summe Leistung;Summe;;;;;1914,00;
+KTBL044;5;Mais, Hybrid-Saatgut;Direktkosten;2,20;U/ha;109,00;EUR/U;239,80;81
+KTBL044;6;Guelle, Rind;Direktkosten;25,00;m3/ha;0,00;EUR/m3;0,00;6116
+KTBL044;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL044;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL044;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;500,00;kg/ha;0,33;EUR/kg;165,50;5447
+KTBL044;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;107,00;761
+KTBL044;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL044;12;Zinskosten (3 Monate);Direktkosten;174,34;EUR/ha;0,03;EUR/EUR;5,23;0
+KTBL044;13;Summe Direktkosten;Summe;;;;;702,57;22588
+KTBL044;14;Direktkostenfreie Leistung;Summe;;;;;1211,43;
+KTBL044;15;Variable Maschinenkosten;Arbeitserledigung;;;;;387,98;
+KTBL044;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL044;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL044;18;Zinskosten (3 Monate);Arbeitserledigung;97,80;EUR/ha;0,03;EUR/EUR;2,93;
+KTBL044;19;Summe variable Kosten;Summe;;;;;1096,68;
+KTBL044;20;Deckungsbeitrag;Summe;;;;;817,32;
+KTBL044;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;550,74;
+KTBL044;22;Fixe Lohnkosten;Arbeitserledigung;10,19;AKh/ha;26,00;EUR/AKh;264,95;
+KTBL044;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1912,37;
+KTBL044;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;1,63;
+KTBL044;25;Arbeitserledigungskosten;Summe;;;;;1209,80;
+KTBL045;1;Maissilage, Ende Teigreife;Leistung;35,20;t/ha;43,50;EUR/t;1531,20;
+KTBL045;2;NEL 2,34 MJ/kg;Leistung;82,37;GJ/ha;;;;
+KTBL045;3;ME 3,86 MJ/kg;Leistung;135,87;GJ/ha;;;;
+KTBL045;4;Summe Leistung;Summe;;;;;1531,20;
+KTBL045;5;Mais, Hybrid-Saatgut;Direktkosten;2,20;U/ha;109,00;EUR/U;239,80;81
+KTBL045;6;Guelle, Rind;Direktkosten;25,00;m3/ha;0,00;EUR/m3;0,00;6116
+KTBL045;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;300,00;kg/ha;0,35;EUR/kg;103,80;7279
+KTBL045;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL045;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;280,00;kg/ha;0,33;EUR/kg;92,68;3050
+KTBL045;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;91,00;571
+KTBL045;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL045;12;Zinskosten (3 Monate);Direktkosten;143,48;EUR/ha;0,03;EUR/EUR;4,30;0
+KTBL045;13;Summe Direktkosten;Summe;;;;;578,22;17575
+KTBL045;14;Direktkostenfreie Leistung;Summe;;;;;952,98;
+KTBL045;15;Variable Maschinenkosten;Arbeitserledigung;;;;;306,79;
+KTBL045;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL045;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL045;18;Zinskosten (3 Monate);Arbeitserledigung;77,50;EUR/ha;0,03;EUR/EUR;2,32;
+KTBL045;19;Summe variable Kosten;Summe;;;;;890,53;
+KTBL045;20;Deckungsbeitrag;Summe;;;;;640,67;
+KTBL045;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;465,26;
+KTBL045;22;Fixe Lohnkosten;Arbeitserledigung;8,40;AKh/ha;26,00;EUR/AKh;218,46;
+KTBL045;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1574,25;
+KTBL045;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-43,05;
+KTBL045;25;Arbeitserledigungskosten;Summe;;;;;996,03;
+KTBL046;1;Maissilage, Ende Teigreife;Leistung;35,20;t/ha;43,50;EUR/t;1531,20;
+KTBL046;2;NEL 2,34 MJ/kg;Leistung;82,37;GJ/ha;;;;
+KTBL046;3;ME 3,86 MJ/kg;Leistung;135,87;GJ/ha;;;;
+KTBL046;4;Summe Leistung;Summe;;;;;1531,20;
+KTBL046;5;Mais, Hybrid-Saatgut;Direktkosten;2,20;U/ha;109,00;EUR/U;239,80;81
+KTBL046;6;Guelle, Rind;Direktkosten;25,00;m3/ha;0,00;EUR/m3;0,00;6116
+KTBL046;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;300,00;kg/ha;0,35;EUR/kg;103,80;7279
+KTBL046;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL046;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;280,00;kg/ha;0,33;EUR/kg;92,68;3050
+KTBL046;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;91,00;571
+KTBL046;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL046;12;Zinskosten (3 Monate);Direktkosten;143,48;EUR/ha;0,03;EUR/EUR;4,30;0
+KTBL046;13;Summe Direktkosten;Summe;;;;;578,22;17575
+KTBL046;14;Direktkostenfreie Leistung;Summe;;;;;952,98;
+KTBL046;15;Variable Maschinenkosten;Arbeitserledigung;;;;;323,69;
+KTBL046;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL046;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL046;18;Zinskosten (3 Monate);Arbeitserledigung;81,72;EUR/ha;0,03;EUR/EUR;2,45;
+KTBL046;19;Summe variable Kosten;Summe;;;;;907,56;
+KTBL046;20;Deckungsbeitrag;Summe;;;;;623,64;
+KTBL046;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;476,88;
+KTBL046;22;Fixe Lohnkosten;Arbeitserledigung;8,05;AKh/ha;26,00;EUR/AKh;209,41;
+KTBL046;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1593,86;
+KTBL046;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-62,66;
+KTBL046;25;Arbeitserledigungskosten;Summe;;;;;1015,64;
+KTBL047;1;Speisekartoffeln;Leistung;45,00;t/ha;257,00;EUR/t;11565,00;
+KTBL047;2;ME 3,3 MJ/kg;Leistung;148,50;GJ/ha;;;;
+KTBL047;3;Summe Leistung;Summe;;;;;11565,00;
+KTBL047;4;Kartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;579,00;EUR/t;1447,50;31478
+KTBL047;5;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL047;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;660,00;kg/ha;0,33;EUR/kg;217,14;4598
+KTBL047;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;580,00;kg/ha;0,35;EUR/kg;200,68;14074
+KTBL047;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL047;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;400,00;kg/ha;0,32;EUR/kg;126,40;3159
+KTBL047;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;311,00;1142
+KTBL047;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;163,00;761
+KTBL047;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;38,90;114
+KTBL047;13;Krautabtoetung, Intensitaetsstufe 2;Direktkosten;;;;;97,00;381
+KTBL047;14;Hagelversicherung;Direktkosten;11570,00;EUR/ha;8,18;EUR/1000 EUR;94,64;0
+KTBL047;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,40;m3/ha;2,06;EUR/m3;4,94;17
+KTBL047;16;Zinskosten (3 Monate);Direktkosten;702,05;EUR/ha;0,03;EUR/EUR;21,06;0
+KTBL047;17;Summe Direktkosten;Summe;;;;;2829,26;56508
+KTBL047;18;Direktkostenfreie Leistung;Summe;;;;;8735,74;
+KTBL047;19;Variable Maschinenkosten;Arbeitserledigung;;;;;522,44;
+KTBL047;20;Variable Lohnkosten;Arbeitserledigung;7,80;AKh/ha;16,50;EUR/AKh;128,72;
+KTBL047;21;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL047;22;Zinskosten (3 Monate);Arbeitserledigung;163,34;EUR/ha;0,03;EUR/EUR;4,91;
+KTBL047;23;Summe variable Kosten;Summe;;;;;3487,52;
+KTBL047;24;Deckungsbeitrag;Summe;;;;;8077,48;
+KTBL047;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;2059,97;
+KTBL047;26;Fixe Lohnkosten;Arbeitserledigung;10,30;AKh/ha;26,00;EUR/AKh;267,69;
+KTBL047;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;5815,18;
+KTBL047;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;5749,82;
+KTBL047;29;Arbeitserledigungskosten;Summe;;;;;2985,92;
+KTBL048;1;Speisekartoffeln;Leistung;45,00;t/ha;257,00;EUR/t;11565,00;
+KTBL048;2;ME 3,3 MJ/kg;Leistung;148,50;GJ/ha;;;;
+KTBL048;3;Summe Leistung;Summe;;;;;11565,00;
+KTBL048;4;Kartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;579,00;EUR/t;1447,50;31478
+KTBL048;5;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL048;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;660,00;kg/ha;0,33;EUR/kg;217,14;4598
+KTBL048;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;580,00;kg/ha;0,35;EUR/kg;200,68;14074
+KTBL048;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL048;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;400,00;kg/ha;0,32;EUR/kg;126,40;3159
+KTBL048;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;311,00;1142
+KTBL048;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;163,00;761
+KTBL048;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;38,90;114
+KTBL048;13;Krautabtoetung, Intensitaetsstufe 2;Direktkosten;;;;;97,00;381
+KTBL048;14;Hagelversicherung;Direktkosten;11570,00;EUR/ha;8,18;EUR/1000 EUR;94,64;0
+KTBL048;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,40;m3/ha;2,06;EUR/m3;4,94;17
+KTBL048;16;Zinskosten (3 Monate);Direktkosten;702,05;EUR/ha;0,03;EUR/EUR;21,06;0
+KTBL048;17;Summe Direktkosten;Summe;;;;;2829,26;56508
+KTBL048;18;Direktkostenfreie Leistung;Summe;;;;;8735,74;
+KTBL048;19;Variable Maschinenkosten;Arbeitserledigung;;;;;576,40;
+KTBL048;20;Variable Lohnkosten;Arbeitserledigung;7,80;AKh/ha;16,50;EUR/AKh;128,72;
+KTBL048;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL048;22;Zinskosten (3 Monate);Arbeitserledigung;177,08;EUR/ha;0,03;EUR/EUR;5,31;
+KTBL048;23;Summe variable Kosten;Summe;;;;;3542,88;
+KTBL048;24;Deckungsbeitrag;Summe;;;;;8022,12;
+KTBL048;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;2098,56;
+KTBL048;26;Fixe Lohnkosten;Arbeitserledigung;12,54;AKh/ha;26,00;EUR/AKh;325,93;
+KTBL048;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;5967,37;
+KTBL048;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;5597,63;
+KTBL048;29;Arbeitserledigungskosten;Summe;;;;;3138,11;
+KTBL049;1;Speisekartoffeln;Leistung;45,00;t/ha;257,00;EUR/t;11565,00;
+KTBL049;2;ME 3,3 MJ/kg;Leistung;148,50;GJ/ha;;;;
+KTBL049;3;Summe Leistung;Summe;;;;;11565,00;
+KTBL049;4;Kartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;579,00;EUR/t;1447,50;31478
+KTBL049;5;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL049;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;660,00;kg/ha;0,33;EUR/kg;217,14;4598
+KTBL049;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;580,00;kg/ha;0,35;EUR/kg;200,68;14074
+KTBL049;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL049;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;400,00;kg/ha;0,32;EUR/kg;126,40;3159
+KTBL049;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;307,89;1131
+KTBL049;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;163,00;761
+KTBL049;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;38,90;114
+KTBL049;13;Krautabtoetung, Intensitaetsstufe 2;Direktkosten;;;;;97,00;381
+KTBL049;14;Hagelversicherung;Direktkosten;11570,00;EUR/ha;8,18;EUR/1000 EUR;94,64;0
+KTBL049;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,40;m3/ha;2,06;EUR/m3;4,94;17
+KTBL049;16;Zinskosten (3 Monate);Direktkosten;701,27;EUR/ha;0,03;EUR/EUR;21,04;0
+KTBL049;17;Summe Direktkosten;Summe;;;;;2826,13;56496
+KTBL049;18;Direktkostenfreie Leistung;Summe;;;;;8738,87;
+KTBL049;19;Variable Maschinenkosten;Arbeitserledigung;;;;;621,82;
+KTBL049;20;Variable Lohnkosten;Arbeitserledigung;10,75;AKh/ha;16,50;EUR/AKh;177,32;
+KTBL049;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL049;22;Zinskosten (3 Monate);Arbeitserledigung;200,58;EUR/ha;0,03;EUR/EUR;6,01;
+KTBL049;23;Summe variable Kosten;Summe;;;;;3634,47;
+KTBL049;24;Deckungsbeitrag;Summe;;;;;7930,53;
+KTBL049;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;2113,07;
+KTBL049;26;Fixe Lohnkosten;Arbeitserledigung;16,40;AKh/ha;26,00;EUR/AKh;426,43;
+KTBL049;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;6173,96;
+KTBL049;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;5391,04;
+KTBL049;29;Arbeitserledigungskosten;Summe;;;;;3347,83;
+KTBL050;1;Staerkekartoffeln;Leistung;65,00;t/ha;137,00;EUR/t;8905,00;
+KTBL050;2;ME 3,3 MJ/kg;Leistung;214,50;GJ/ha;;;;
+KTBL050;3;Summe Leistung;Summe;;;;;8905,00;
+KTBL050;4;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL050;5;Staerkekartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;392,00;EUR/t;980,00;31478
+KTBL050;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;1000,00;kg/ha;0,33;EUR/kg;329,00;6967
+KTBL050;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;840,00;kg/ha;0,35;EUR/kg;290,64;20382
+KTBL050;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL050;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;560,00;kg/ha;0,32;EUR/kg;176,96;4423
+KTBL050;10;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;374,00;1142
+KTBL050;11;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;176,00;952
+KTBL050;12;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;77,80;133
+KTBL050;13;Krautabtoetung, Intensitaetsstufe 3;Direktkosten;;;;;162,00;571
+KTBL050;14;Hagelversicherung;Direktkosten;8910,00;EUR/ha;8,18;EUR/1000 EUR;72,88;0
+KTBL050;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;3,30;m3/ha;2,06;EUR/m3;6,80;23
+KTBL050;16;Zinskosten (3 Monate);Direktkosten;688,27;EUR/ha;0,03;EUR/EUR;20,65;0
+KTBL050;17;Summe Direktkosten;Summe;;;;;2773,73;66855
+KTBL050;18;Direktkostenfreie Leistung;Summe;;;;;6131,27;
+KTBL050;19;Variable Maschinenkosten;Arbeitserledigung;;;;;496,19;
+KTBL050;20;Variable Lohnkosten;Arbeitserledigung;9,48;AKh/ha;16,50;EUR/AKh;156,42;
+KTBL050;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL050;22;Zinskosten (3 Monate);Arbeitserledigung;163,95;EUR/ha;0,03;EUR/EUR;4,92;
+KTBL050;23;Summe variable Kosten;Summe;;;;;3434,46;
+KTBL050;24;Deckungsbeitrag;Summe;;;;;5470,54;
+KTBL050;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;609,19;
+KTBL050;26;Fixe Lohnkosten;Arbeitserledigung;13,10;AKh/ha;26,00;EUR/AKh;340,50;
+KTBL050;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;4384,15;
+KTBL050;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;4520,85;
+KTBL050;29;Arbeitserledigungskosten;Summe;;;;;1610,42;
+KTBL051;1;Staerkekartoffeln;Leistung;55,00;t/ha;137,00;EUR/t;7535,00;
+KTBL051;2;ME 3,3 MJ/kg;Leistung;181,50;GJ/ha;;;;
+KTBL051;3;Summe Leistung;Summe;;;;;7535,00;
+KTBL051;4;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL051;5;Staerkekartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;392,00;EUR/t;980,00;31478
+KTBL051;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;800,00;kg/ha;0,33;EUR/kg;263,20;5573
+KTBL051;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;600,00;kg/ha;0,35;EUR/kg;207,60;14559
+KTBL051;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL051;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;480,00;kg/ha;0,32;EUR/kg;151,68;3791
+KTBL051;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;311,00;1142
+KTBL051;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;163,00;761
+KTBL051;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;38,90;114
+KTBL051;13;Krautabtoetung, Intensitaetsstufe 2;Direktkosten;;;;;97,00;381
+KTBL051;14;Hagelversicherung;Direktkosten;7540,00;EUR/ha;8,18;EUR/1000 EUR;61,68;0
+KTBL051;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,70;m3/ha;2,06;EUR/m3;5,56;19
+KTBL051;16;Zinskosten (3 Monate);Direktkosten;596,66;EUR/ha;0,03;EUR/EUR;17,90;0
+KTBL051;17;Summe Direktkosten;Summe;;;;;2404,52;58602
+KTBL051;18;Direktkostenfreie Leistung;Summe;;;;;5130,48;
+KTBL051;19;Variable Maschinenkosten;Arbeitserledigung;;;;;455,06;
+KTBL051;20;Variable Lohnkosten;Arbeitserledigung;9,09;AKh/ha;16,50;EUR/AKh;149,99;
+KTBL051;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL051;22;Zinskosten (3 Monate);Arbeitserledigung;152,06;EUR/ha;0,03;EUR/EUR;4,56;
+KTBL051;23;Summe variable Kosten;Summe;;;;;3017,33;
+KTBL051;24;Deckungsbeitrag;Summe;;;;;4517,67;
+KTBL051;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;582,10;
+KTBL051;26;Fixe Lohnkosten;Arbeitserledigung;12,17;AKh/ha;26,00;EUR/AKh;316,47;
+KTBL051;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;3915,90;
+KTBL051;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;3619,10;
+KTBL051;29;Arbeitserledigungskosten;Summe;;;;;1511,38;
+KTBL052;1;Staerkekartoffeln;Leistung;55,00;t/ha;137,00;EUR/t;7535,00;
+KTBL052;2;ME 3,3 MJ/kg;Leistung;181,50;GJ/ha;;;;
+KTBL052;3;Summe Leistung;Summe;;;;;7535,00;
+KTBL052;4;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL052;5;Staerkekartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;392,00;EUR/t;980,00;31478
+KTBL052;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;800,00;kg/ha;0,33;EUR/kg;263,20;5573
+KTBL052;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;600,00;kg/ha;0,35;EUR/kg;207,60;14559
+KTBL052;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL052;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;480,00;kg/ha;0,32;EUR/kg;151,68;3791
+KTBL052;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;311,00;1142
+KTBL052;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;163,00;761
+KTBL052;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;38,90;114
+KTBL052;13;Krautabtoetung, Intensitaetsstufe 2;Direktkosten;;;;;97,00;381
+KTBL052;14;Hagelversicherung;Direktkosten;7540,00;EUR/ha;8,18;EUR/1000 EUR;61,68;0
+KTBL052;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,70;m3/ha;2,06;EUR/m3;5,56;19
+KTBL052;16;Zinskosten (3 Monate);Direktkosten;596,66;EUR/ha;0,03;EUR/EUR;17,90;0
+KTBL052;17;Summe Direktkosten;Summe;;;;;2404,52;58602
+KTBL052;18;Direktkostenfreie Leistung;Summe;;;;;5130,48;
+KTBL052;19;Variable Maschinenkosten;Arbeitserledigung;;;;;471,75;
+KTBL052;20;Variable Lohnkosten;Arbeitserledigung;9,09;AKh/ha;16,50;EUR/AKh;149,99;
+KTBL052;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL052;22;Zinskosten (3 Monate);Arbeitserledigung;156,23;EUR/ha;0,03;EUR/EUR;4,68;
+KTBL052;23;Summe variable Kosten;Summe;;;;;3034,14;
+KTBL052;24;Deckungsbeitrag;Summe;;;;;4500,86;
+KTBL052;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;584,80;
+KTBL052;26;Fixe Lohnkosten;Arbeitserledigung;12,33;AKh/ha;26,00;EUR/AKh;320,63;
+KTBL052;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;3939,57;
+KTBL052;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;3595,43;
+KTBL052;29;Arbeitserledigungskosten;Summe;;;;;1535,05;
+KTBL053;1;Staerkekartoffeln;Leistung;55,00;t/ha;137,00;EUR/t;7535,00;
+KTBL053;2;ME 3,3 MJ/kg;Leistung;181,50;GJ/ha;;;;
+KTBL053;3;Summe Leistung;Summe;;;;;7535,00;
+KTBL053;4;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL053;5;Staerkekartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;392,00;EUR/t;980,00;31478
+KTBL053;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;800,00;kg/ha;0,33;EUR/kg;263,20;5573
+KTBL053;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;600,00;kg/ha;0,35;EUR/kg;207,60;14559
+KTBL053;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL053;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;480,00;kg/ha;0,32;EUR/kg;151,68;3791
+KTBL053;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;311,00;1142
+KTBL053;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;163,00;761
+KTBL053;12;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;38,90;114
+KTBL053;13;Krautabtoetung, Intensitaetsstufe 2;Direktkosten;;;;;97,00;381
+KTBL053;14;Hagelversicherung;Direktkosten;7540,00;EUR/ha;8,18;EUR/1000 EUR;61,68;0
+KTBL053;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,70;m3/ha;2,06;EUR/m3;5,56;19
+KTBL053;16;Zinskosten (3 Monate);Direktkosten;596,66;EUR/ha;0,03;EUR/EUR;17,90;0
+KTBL053;17;Summe Direktkosten;Summe;;;;;2404,52;58602
+KTBL053;18;Direktkostenfreie Leistung;Summe;;;;;5130,48;
+KTBL053;19;Variable Maschinenkosten;Arbeitserledigung;;;;;515,56;
+KTBL053;20;Variable Lohnkosten;Arbeitserledigung;9,09;AKh/ha;16,50;EUR/AKh;149,99;
+KTBL053;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL053;22;Zinskosten (3 Monate);Arbeitserledigung;167,19;EUR/ha;0,03;EUR/EUR;5,01;
+KTBL053;23;Summe variable Kosten;Summe;;;;;3078,28;
+KTBL053;24;Deckungsbeitrag;Summe;;;;;4456,72;
+KTBL053;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;598,46;
+KTBL053;26;Fixe Lohnkosten;Arbeitserledigung;13,22;AKh/ha;26,00;EUR/AKh;343,77;
+KTBL053;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;4020,51;
+KTBL053;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;3514,49;
+KTBL053;29;Arbeitserledigungskosten;Summe;;;;;1615,99;
+KTBL054;1;Staerkekartoffeln;Leistung;45,00;t/ha;137,00;EUR/t;6165,00;
+KTBL054;2;ME 3,3 MJ/kg;Leistung;148,50;GJ/ha;;;;
+KTBL054;3;Summe Leistung;Summe;;;;;6165,00;
+KTBL054;4;Oelrettich, Z-Saatgut;Direktkosten;20,00;kg/ha;3,08;EUR/kg;61,60;311
+KTBL054;5;Staerkekartoffeln, Z-Pflanzgut;Direktkosten;2,50;t/ha;392,00;EUR/t;980,00;31478
+KTBL054;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;650,00;kg/ha;0,33;EUR/kg;213,85;4528
+KTBL054;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;580,00;kg/ha;0,35;EUR/kg;200,68;14074
+KTBL054;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL054;9;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;400,00;kg/ha;0,32;EUR/kg;126,40;3159
+KTBL054;10;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;208,00;952
+KTBL054;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;134,00;761
+KTBL054;12;Insektizid, Intensitaetsstufe 1;Direktkosten;;;;;3,26;95
+KTBL054;13;Krautabtoetung, Intensitaetsstufe 1;Direktkosten;;;;;65,00;190
+KTBL054;14;Hagelversicherung;Direktkosten;6170,00;EUR/ha;8,18;EUR/1000 EUR;50,47;0
+KTBL054;15;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;2,70;m3/ha;2,06;EUR/m3;5,56;19
+KTBL054;16;Zinskosten (3 Monate);Direktkosten;523,56;EUR/ha;0,03;EUR/EUR;15,71;0
+KTBL054;17;Summe Direktkosten;Summe;;;;;2109,93;56040
+KTBL054;18;Direktkostenfreie Leistung;Summe;;;;;4055,07;
+KTBL054;19;Variable Maschinenkosten;Arbeitserledigung;;;;;403,52;
+KTBL054;20;Variable Lohnkosten;Arbeitserledigung;7,47;AKh/ha;16,50;EUR/AKh;123,26;
+KTBL054;21;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL054;22;Zinskosten (3 Monate);Arbeitserledigung;132,49;EUR/ha;0,03;EUR/EUR;3,97;
+KTBL054;23;Summe variable Kosten;Summe;;;;;2643,88;
+KTBL054;24;Deckungsbeitrag;Summe;;;;;3521,12;
+KTBL054;25;Fixe Maschinenkosten;Arbeitserledigung;;;;;533,37;
+KTBL054;26;Fixe Lohnkosten;Arbeitserledigung;10,42;AKh/ha;26,00;EUR/AKh;270,87;
+KTBL054;27;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;3448,12;
+KTBL054;28;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;2716,88;
+KTBL054;29;Arbeitserledigungskosten;Summe;;;;;1338,19;
+KTBL055;1;Zuckerrueben;Leistung;70,00;t/ha;34,00;EUR/t;2380,00;
+KTBL055;2;NEL 1,84 MJ/kg;Leistung;128,80;GJ/ha;;;;
+KTBL055;3;ME 2,89 MJ/kg;Leistung;202,30;GJ/ha;;;;
+KTBL055;4;Summe Leistung;Summe;;;;;2380,00;
+KTBL055;5;Hybrid-Saatgut;Direktkosten;1,23;U/ha;185,00;EUR/U;227,55;5040
+KTBL055;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;160,00;kg/ha;0,33;EUR/kg;52,64;1115
+KTBL055;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;470,00;kg/ha;0,35;EUR/kg;162,62;11404
+KTBL055;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL055;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;530,00;kg/ha;0,33;EUR/kg;175,43;5774
+KTBL055;10;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;163,00;761
+KTBL055;11;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;288,00;2284
+KTBL055;12;Hagelversicherung;Direktkosten;2380,00;EUR/ha;7,57;EUR/1000 EUR;18,02;0
+KTBL055;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL055;14;Zinskosten (3 Monate);Direktkosten;283,63;EUR/ha;0,03;EUR/EUR;8,51;0
+KTBL055;15;Summe Direktkosten;Summe;;;;;1143,02;26858
+KTBL055;16;Direktkostenfreie Leistung;Summe;;;;;1236,98;
+KTBL055;17;Variable Maschinenkosten;Arbeitserledigung;;;;;291,67;
+KTBL055;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL055;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL055;20;Zinskosten (3 Monate);Arbeitserledigung;73,72;EUR/ha;0,03;EUR/EUR;2,21;
+KTBL055;21;Summe variable Kosten;Summe;;;;;1440,10;
+KTBL055;22;Deckungsbeitrag;Summe;;;;;939,90;
+KTBL055;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;330,80;
+KTBL055;24;Fixe Lohnkosten;Arbeitserledigung;4,10;AKh/ha;26,00;EUR/AKh;106,60;
+KTBL055;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1877,50;
+KTBL055;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;502,50;
+KTBL055;27;Arbeitserledigungskosten;Summe;;;;;734,48;
+KTBL056;1;Zuckerrueben;Leistung;60,00;t/ha;34,00;EUR/t;2040,00;
+KTBL056;2;NEL 1,84 MJ/kg;Leistung;110,40;GJ/ha;;;;
+KTBL056;3;ME 2,89 MJ/kg;Leistung;173,40;GJ/ha;;;;
+KTBL056;4;Summe Leistung;Summe;;;;;2040,00;
+KTBL056;5;Z-Saatgut;Direktkosten;1,23;U/ha;185,00;EUR/U;227,55;5040
+KTBL056;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;140,00;kg/ha;0,33;EUR/kg;46,06;975
+KTBL056;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL056;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL056;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;450,00;kg/ha;0,33;EUR/kg;148,95;4902
+KTBL056;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;81,60;571
+KTBL056;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;248,00;2094
+KTBL056;12;Hagelversicherung;Direktkosten;2040,00;EUR/ha;7,57;EUR/1000 EUR;15,44;0
+KTBL056;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL056;14;Zinskosten (3 Monate);Direktkosten;238,31;EUR/ha;0,03;EUR/EUR;7,15;0
+KTBL056;15;Summe Direktkosten;Summe;;;;;960,40;23768
+KTBL056;16;Direktkostenfreie Leistung;Summe;;;;;1079,60;
+KTBL056;17;Variable Maschinenkosten;Arbeitserledigung;;;;;230,96;
+KTBL056;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL056;19;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL056;20;Zinskosten (3 Monate);Arbeitserledigung;58,29;EUR/ha;0,03;EUR/EUR;1,75;
+KTBL056;21;Summe variable Kosten;Summe;;;;;1195,31;
+KTBL056;22;Deckungsbeitrag;Summe;;;;;844,69;
+KTBL056;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;273,21;
+KTBL056;24;Fixe Lohnkosten;Arbeitserledigung;2,02;AKh/ha;26,00;EUR/AKh;52,52;
+KTBL056;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1521,04;
+KTBL056;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;518,96;
+KTBL056;27;Arbeitserledigungskosten;Summe;;;;;560,64;
+KTBL057;1;Zuckerrueben;Leistung;60,00;t/ha;34,00;EUR/t;2040,00;
+KTBL057;2;NEL 1,84 MJ/kg;Leistung;110,40;GJ/ha;;;;
+KTBL057;3;ME 2,89 MJ/kg;Leistung;173,40;GJ/ha;;;;
+KTBL057;4;Summe Leistung;Summe;;;;;2040,00;
+KTBL057;5;Z-Saatgut;Direktkosten;1,23;U/ha;185,00;EUR/U;227,55;5040
+KTBL057;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;140,00;kg/ha;0,33;EUR/kg;46,06;975
+KTBL057;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL057;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL057;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;450,00;kg/ha;0,33;EUR/kg;148,95;4902
+KTBL057;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;81,60;571
+KTBL057;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;248,00;2094
+KTBL057;12;Hagelversicherung;Direktkosten;2040,00;EUR/ha;7,57;EUR/1000 EUR;15,44;0
+KTBL057;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL057;14;Zinskosten (3 Monate);Direktkosten;238,31;EUR/ha;0,03;EUR/EUR;7,15;0
+KTBL057;15;Summe Direktkosten;Summe;;;;;960,40;23768
+KTBL057;16;Direktkostenfreie Leistung;Summe;;;;;1079,60;
+KTBL057;17;Variable Maschinenkosten;Arbeitserledigung;;;;;264,74;
+KTBL057;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL057;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL057;20;Zinskosten (3 Monate);Arbeitserledigung;66,98;EUR/ha;0,03;EUR/EUR;2,00;
+KTBL057;21;Summe variable Kosten;Summe;;;;;1230,34;
+KTBL057;22;Deckungsbeitrag;Summe;;;;;809,66;
+KTBL057;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;296,91;
+KTBL057;24;Fixe Lohnkosten;Arbeitserledigung;3,77;AKh/ha;26,00;EUR/AKh;98,02;
+KTBL057;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1625,27;
+KTBL057;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;414,73;
+KTBL057;27;Arbeitserledigungskosten;Summe;;;;;664,87;
+KTBL058;1;Zuckerrueben;Leistung;60,00;t/ha;34,00;EUR/t;2040,00;
+KTBL058;2;NEL 1,84 MJ/kg;Leistung;110,40;GJ/ha;;;;
+KTBL058;3;ME 2,89 MJ/kg;Leistung;173,40;GJ/ha;;;;
+KTBL058;4;Summe Leistung;Summe;;;;;2040,00;
+KTBL058;5;Z-Saatgut;Direktkosten;1,23;U/ha;185,00;EUR/U;227,55;5040
+KTBL058;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;140,00;kg/ha;0,33;EUR/kg;46,06;975
+KTBL058;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL058;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL058;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;450,00;kg/ha;0,33;EUR/kg;148,95;4902
+KTBL058;10;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;81,60;571
+KTBL058;11;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;248,00;2094
+KTBL058;12;Hagelversicherung;Direktkosten;2040,00;EUR/ha;7,57;EUR/1000 EUR;15,44;0
+KTBL058;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL058;14;Zinskosten (3 Monate);Direktkosten;238,31;EUR/ha;0,03;EUR/EUR;7,15;0
+KTBL058;15;Summe Direktkosten;Summe;;;;;960,40;23768
+KTBL058;16;Direktkostenfreie Leistung;Summe;;;;;1079,60;
+KTBL058;17;Variable Maschinenkosten;Arbeitserledigung;;;;;299,74;
+KTBL058;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL058;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL058;20;Zinskosten (3 Monate);Arbeitserledigung;75,73;EUR/ha;0,03;EUR/EUR;2,27;
+KTBL058;21;Summe variable Kosten;Summe;;;;;1265,61;
+KTBL058;22;Deckungsbeitrag;Summe;;;;;774,39;
+KTBL058;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;305,86;
+KTBL058;24;Fixe Lohnkosten;Arbeitserledigung;4,06;AKh/ha;26,00;EUR/AKh;105,56;
+KTBL058;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1677,03;
+KTBL058;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;362,97;
+KTBL058;27;Arbeitserledigungskosten;Summe;;;;;716,63;
+KTBL059;1;Zuckerrueben;Leistung;50,00;t/ha;34,00;EUR/t;1700,00;
+KTBL059;2;NEL 1,84 MJ/kg;Leistung;92,00;GJ/ha;;;;
+KTBL059;3;ME 2,89 MJ/kg;Leistung;144,50;GJ/ha;;;;
+KTBL059;4;Summe Leistung;Summe;;;;;1700,00;
+KTBL059;5;Z-Saatgut;Direktkosten;1,23;U/ha;185,00;EUR/U;227,55;5040
+KTBL059;6;Kali-Magnesia (30 % K2O, 10 % MgO), lose;Direktkosten;120,00;kg/ha;0,33;EUR/kg;39,48;836
+KTBL059;7;Kalkammonsalpeter (27 % N), lose;Direktkosten;330,00;kg/ha;0,35;EUR/kg;114,18;8007
+KTBL059;8;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL059;9;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;380,00;kg/ha;0,33;EUR/kg;125,78;4140
+KTBL059;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;212,00;1904
+KTBL059;11;Hagelversicherung;Direktkosten;1700,00;EUR/ha;7,57;EUR/1000 EUR;12,87;0
+KTBL059;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL059;13;Zinskosten (3 Monate);Direktkosten;194,63;EUR/ha;0,03;EUR/EUR;5,84;0
+KTBL059;14;Summe Direktkosten;Summe;;;;;784,34;20404
+KTBL059;15;Direktkostenfreie Leistung;Summe;;;;;915,66;
+KTBL059;16;Variable Maschinenkosten;Arbeitserledigung;;;;;204,21;
+KTBL059;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL059;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL059;19;Zinskosten (3 Monate);Arbeitserledigung;51,60;EUR/ha;0,03;EUR/EUR;1,56;
+KTBL059;20;Summe variable Kosten;Summe;;;;;992,31;
+KTBL059;21;Deckungsbeitrag;Summe;;;;;707,69;
+KTBL059;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;239,39;
+KTBL059;23;Fixe Lohnkosten;Arbeitserledigung;1,67;AKh/ha;26,00;EUR/AKh;43,42;
+KTBL059;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1275,12;
+KTBL059;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;424,88;
+KTBL059;26;Arbeitserledigungskosten;Summe;;;;;490,78;
+KTBL060;1;Winterraps;Leistung;4,41;t/ha;484,00;EUR/t;2134,44;
+KTBL060;2;NEL 9,76 MJ/kg;Leistung;43,04;GJ/ha;;;;
+KTBL060;3;ME 15,95 MJ/kg;Leistung;70,34;GJ/ha;;;;
+KTBL060;4;Summe Leistung;Summe;;;;;2134,44;
+KTBL060;5;Raps, Hybrid-Saatgut;Direktkosten;0,33;U/ha;277,00;EUR/U;91,41;51
+KTBL060;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;520,00;kg/ha;0,35;EUR/kg;179,92;12618
+KTBL060;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL060;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;400,00;kg/ha;0,29;EUR/kg;117,20;2229
+KTBL060;9;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;105,93;377
+KTBL060;10;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;147,00;761
+KTBL060;11;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;48,20;381
+KTBL060;12;Wachstumsregler, Intensitaetsstufe 3;Direktkosten;;;;;29,20;381
+KTBL060;13;Hagelversicherung;Direktkosten;2130,00;EUR/ha;24,54;EUR/1000 EUR;52,27;0
+KTBL060;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;1,20;m3/ha;2,06;EUR/m3;2,47;8
+KTBL060;15;Zinskosten (3 Monate);Direktkosten;204,75;EUR/ha;0,03;EUR/EUR;6,14;0
+KTBL060;16;Summe Direktkosten;Summe;;;;;825,14;17279
+KTBL060;17;Direktkostenfreie Leistung;Summe;;;;;1309,30;
+KTBL060;18;Variable Maschinenkosten;Arbeitserledigung;;;;;196,32;
+KTBL060;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL060;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL060;21;Zinskosten (3 Monate);Arbeitserledigung;49,88;EUR/ha;0,03;EUR/EUR;1,50;
+KTBL060;22;Summe variable Kosten;Summe;;;;;1026,16;
+KTBL060;23;Deckungsbeitrag;Summe;;;;;1108,28;
+KTBL060;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;240,58;
+KTBL060;25;Fixe Lohnkosten;Arbeitserledigung;3,72;AKh/ha;26,00;EUR/AKh;96,80;
+KTBL060;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1363,54;
+KTBL060;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;770,90;
+KTBL060;28;Arbeitserledigungskosten;Summe;;;;;538,40;
+KTBL061;1;Winterraps;Leistung;3,43;t/ha;484,00;EUR/t;1660,12;
+KTBL061;2;NEL 9,76 MJ/kg;Leistung;33,48;GJ/ha;;;;
+KTBL061;3;ME 15,95 MJ/kg;Leistung;54,71;GJ/ha;;;;
+KTBL061;4;Summe Leistung;Summe;;;;;1660,12;
+KTBL061;5;Raps, Hybrid-Saatgut;Direktkosten;0,33;U/ha;277,00;EUR/U;91,41;51
+KTBL061;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;440,00;kg/ha;0,35;EUR/kg;152,24;10676
+KTBL061;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL061;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;360,00;kg/ha;0,29;EUR/kg;105,48;2006
+KTBL061;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;53,50;381
+KTBL061;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;120,00;571
+KTBL061;11;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,10;381
+KTBL061;12;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;12,70;381
+KTBL061;13;Hagelversicherung;Direktkosten;1660,00;EUR/ha;24,54;EUR/1000 EUR;40,74;0
+KTBL061;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL061;15;Zinskosten (3 Monate);Direktkosten;163,86;EUR/ha;0,03;EUR/EUR;4,92;0
+KTBL061;16;Summe Direktkosten;Summe;;;;;660,34;14926
+KTBL061;17;Direktkostenfreie Leistung;Summe;;;;;999,78;
+KTBL061;18;Variable Maschinenkosten;Arbeitserledigung;;;;;160,61;
+KTBL061;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL061;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL061;21;Zinskosten (3 Monate);Arbeitserledigung;40,95;EUR/ha;0,03;EUR/EUR;1,22;
+KTBL061;22;Summe variable Kosten;Summe;;;;;825,37;
+KTBL061;23;Deckungsbeitrag;Summe;;;;;834,75;
+KTBL061;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;205,08;
+KTBL061;25;Fixe Lohnkosten;Arbeitserledigung;3,18;AKh/ha;26,00;EUR/AKh;82,62;
+KTBL061;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1113,07;
+KTBL061;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;547,05;
+KTBL061;28;Arbeitserledigungskosten;Summe;;;;;452,73;
+KTBL062;1;Winterraps;Leistung;3,43;t/ha;484,00;EUR/t;1660,12;
+KTBL062;2;NEL 9,76 MJ/kg;Leistung;33,48;GJ/ha;;;;
+KTBL062;3;ME 15,95 MJ/kg;Leistung;54,71;GJ/ha;;;;
+KTBL062;4;Summe Leistung;Summe;;;;;1660,12;
+KTBL062;5;Raps, Hybrid-Saatgut;Direktkosten;0,33;U/ha;277,00;EUR/U;91,41;51
+KTBL062;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;440,00;kg/ha;0,35;EUR/kg;152,24;10676
+KTBL062;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL062;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;360,00;kg/ha;0,29;EUR/kg;105,48;2006
+KTBL062;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;53,50;381
+KTBL062;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;120,00;571
+KTBL062;11;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,10;381
+KTBL062;12;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;12,70;381
+KTBL062;13;Hagelversicherung;Direktkosten;1660,00;EUR/ha;24,54;EUR/1000 EUR;40,74;0
+KTBL062;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL062;15;Zinskosten (3 Monate);Direktkosten;163,86;EUR/ha;0,03;EUR/EUR;4,92;0
+KTBL062;16;Summe Direktkosten;Summe;;;;;660,34;14926
+KTBL062;17;Direktkostenfreie Leistung;Summe;;;;;999,78;
+KTBL062;18;Variable Maschinenkosten;Arbeitserledigung;;;;;180,82;
+KTBL062;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL062;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL062;21;Zinskosten (3 Monate);Arbeitserledigung;46,01;EUR/ha;0,03;EUR/EUR;1,38;
+KTBL062;22;Summe variable Kosten;Summe;;;;;845,74;
+KTBL062;23;Deckungsbeitrag;Summe;;;;;814,38;
+KTBL062;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;220,12;
+KTBL062;25;Fixe Lohnkosten;Arbeitserledigung;3,53;AKh/ha;26,00;EUR/AKh;91,72;
+KTBL062;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1157,58;
+KTBL062;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;502,54;
+KTBL062;28;Arbeitserledigungskosten;Summe;;;;;497,24;
+KTBL063;1;Winterraps;Leistung;3,43;t/ha;484,00;EUR/t;1660,12;
+KTBL063;2;NEL 9,76 MJ/kg;Leistung;33,48;GJ/ha;;;;
+KTBL063;3;ME 15,95 MJ/kg;Leistung;54,71;GJ/ha;;;;
+KTBL063;4;Summe Leistung;Summe;;;;;1660,12;
+KTBL063;5;Raps, Hybrid-Saatgut;Direktkosten;0,33;U/ha;277,00;EUR/U;91,41;51
+KTBL063;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;440,00;kg/ha;0,35;EUR/kg;152,24;10676
+KTBL063;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL063;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;360,00;kg/ha;0,29;EUR/kg;105,48;2006
+KTBL063;9;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;53,50;381
+KTBL063;10;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;120,00;571
+KTBL063;11;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,10;381
+KTBL063;12;Wachstumsregler, Intensitaetsstufe 2;Direktkosten;;;;;12,70;381
+KTBL063;13;Hagelversicherung;Direktkosten;1660,00;EUR/ha;24,54;EUR/1000 EUR;40,74;0
+KTBL063;14;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,90;m3/ha;2,06;EUR/m3;1,85;6
+KTBL063;15;Zinskosten (3 Monate);Direktkosten;163,86;EUR/ha;0,03;EUR/EUR;4,92;0
+KTBL063;16;Summe Direktkosten;Summe;;;;;660,34;14926
+KTBL063;17;Direktkostenfreie Leistung;Summe;;;;;999,78;
+KTBL063;18;Variable Maschinenkosten;Arbeitserledigung;;;;;222,06;
+KTBL063;19;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL063;20;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL063;21;Zinskosten (3 Monate);Arbeitserledigung;56,32;EUR/ha;0,03;EUR/EUR;1,69;
+KTBL063;22;Summe variable Kosten;Summe;;;;;887,29;
+KTBL063;23;Deckungsbeitrag;Summe;;;;;772,83;
+KTBL063;24;Fixe Maschinenkosten;Arbeitserledigung;;;;;230,69;
+KTBL063;25;Fixe Lohnkosten;Arbeitserledigung;3,62;AKh/ha;26,00;EUR/AKh;94,06;
+KTBL063;26;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1212,04;
+KTBL063;27;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;448,08;
+KTBL063;28;Arbeitserledigungskosten;Summe;;;;;551,70;
+KTBL064;1;Winterraps;Leistung;2,94;t/ha;484,00;EUR/t;1422,96;
+KTBL064;2;NEL 9,76 MJ/kg;Leistung;28,69;GJ/ha;;;;
+KTBL064;3;ME 15,95 MJ/kg;Leistung;46,89;GJ/ha;;;;
+KTBL064;4;Summe Leistung;Summe;;;;;1422,96;
+KTBL064;5;Raps, Liniensorten, Z-Saatgut;Direktkosten;0,33;U/ha;169,00;EUR/U;55,77;51
+KTBL064;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;360,00;kg/ha;0,35;EUR/kg;124,56;8735
+KTBL064;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL064;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL064;9;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;17,80;190
+KTBL064;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;95,00;571
+KTBL064;11;Insektizid, Intensitaetsstufe 1;Direktkosten;;;;;16,10;190
+KTBL064;12;Hagelversicherung;Direktkosten;1420,00;EUR/ha;24,54;EUR/1000 EUR;34,85;0
+KTBL064;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL064;14;Zinskosten (3 Monate);Direktkosten;119,66;EUR/ha;0,03;EUR/EUR;3,59;0
+KTBL064;15;Summe Direktkosten;Summe;;;;;482,21;11887
+KTBL064;16;Direktkostenfreie Leistung;Summe;;;;;940,75;
+KTBL064;17;Variable Maschinenkosten;Arbeitserledigung;;;;;149,43;
+KTBL064;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL064;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL064;20;Zinskosten (3 Monate);Arbeitserledigung;38,16;EUR/ha;0,03;EUR/EUR;1,14;
+KTBL064;21;Summe variable Kosten;Summe;;;;;635,98;
+KTBL064;22;Deckungsbeitrag;Summe;;;;;786,98;
+KTBL064;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;190,46;
+KTBL064;24;Fixe Lohnkosten;Arbeitserledigung;2,95;AKh/ha;26,00;EUR/AKh;76,58;
+KTBL064;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;903,02;
+KTBL064;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;519,94;
+KTBL064;27;Arbeitserledigungskosten;Summe;;;;;420,81;
+KTBL065;1;Winterraps;Leistung;2,94;t/ha;484,00;EUR/t;1422,96;
+KTBL065;2;NEL 9,76 MJ/kg;Leistung;28,69;GJ/ha;;;;
+KTBL065;3;ME 15,95 MJ/kg;Leistung;46,89;GJ/ha;;;;
+KTBL065;4;Summe Leistung;Summe;;;;;1422,96;
+KTBL065;5;Raps, Liniensorten, Z-Saatgut;Direktkosten;0,33;U/ha;169,00;EUR/U;55,77;51
+KTBL065;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;360,00;kg/ha;0,35;EUR/kg;124,56;8735
+KTBL065;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL065;8;PK-Duenger (18 % P2O5, 10 % K2O), lose;Direktkosten;300,00;kg/ha;0,29;EUR/kg;87,90;1672
+KTBL065;9;Fungizid, Intensitaetsstufe 1;Direktkosten;;;;;17,80;190
+KTBL065;10;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;95,00;571
+KTBL065;11;Insektizid, Intensitaetsstufe 1;Direktkosten;;;;;16,10;190
+KTBL065;12;Hagelversicherung;Direktkosten;1420,00;EUR/ha;24,54;EUR/1000 EUR;34,85;0
+KTBL065;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL065;14;Zinskosten (3 Monate);Direktkosten;119,66;EUR/ha;0,03;EUR/EUR;3,59;0
+KTBL065;15;Summe Direktkosten;Summe;;;;;482,21;11887
+KTBL065;16;Direktkostenfreie Leistung;Summe;;;;;940,75;
+KTBL065;17;Variable Maschinenkosten;Arbeitserledigung;;;;;169,64;
+KTBL065;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL065;19;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL065;20;Zinskosten (3 Monate);Arbeitserledigung;43,21;EUR/ha;0,03;EUR/EUR;1,29;
+KTBL065;21;Summe variable Kosten;Summe;;;;;656,34;
+KTBL065;22;Deckungsbeitrag;Summe;;;;;766,62;
+KTBL065;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;205,50;
+KTBL065;24;Fixe Lohnkosten;Arbeitserledigung;3,30;AKh/ha;26,00;EUR/AKh;85,68;
+KTBL065;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;947,52;
+KTBL065;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;475,44;
+KTBL065;27;Arbeitserledigungskosten;Summe;;;;;465,31;
+KTBL066;1;Sonnenblumen;Leistung;3,26;t/ha;409,00;EUR/t;1333,34;
+KTBL066;2;NEL 9,87 MJ/kg;Leistung;32,18;GJ/ha;;;;
+KTBL066;3;ME 16,25 MJ/kg;Leistung;52,98;GJ/ha;;;;
+KTBL066;4;Summe Leistung;Summe;;;;;1333,34;
+KTBL066;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL066;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL066;7;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;440,00;kg/ha;0,33;EUR/kg;145,64;4793
+KTBL066;8;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;103,00;952
+KTBL066;9;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;48,20;95
+KTBL066;10;Hagelversicherung;Direktkosten;1330,00;EUR/ha;24,54;EUR/1000 EUR;32,64;0
+KTBL066;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL066;12;Zinskosten (3 Monate);Direktkosten;176,38;EUR/ha;0,03;EUR/EUR;5,29;0
+KTBL066;13;Summe Direktkosten;Summe;;;;;710,79;15817
+KTBL066;14;Direktkostenfreie Leistung;Summe;;;;;622,55;
+KTBL066;15;Variable Maschinenkosten;Arbeitserledigung;;;;;321,21;
+KTBL066;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL066;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL066;18;Zinskosten (3 Monate);Arbeitserledigung;81,10;EUR/ha;0,03;EUR/EUR;2,43;
+KTBL066;19;Summe variable Kosten;Summe;;;;;1037,63;
+KTBL066;20;Deckungsbeitrag;Summe;;;;;295,71;
+KTBL066;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;321,07;
+KTBL066;22;Fixe Lohnkosten;Arbeitserledigung;3,62;AKh/ha;26,00;EUR/AKh;94,18;
+KTBL066;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1452,88;
+KTBL066;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-119,54;
+KTBL066;25;Arbeitserledigungskosten;Summe;;;;;742,09;
+KTBL067;1;Sonnenblumen;Leistung;3,26;t/ha;409,00;EUR/t;1333,34;
+KTBL067;2;NEL 9,87 MJ/kg;Leistung;32,18;GJ/ha;;;;
+KTBL067;3;ME 16,25 MJ/kg;Leistung;52,98;GJ/ha;;;;
+KTBL067;4;Summe Leistung;Summe;;;;;1333,34;
+KTBL067;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL067;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL067;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL067;8;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;440,00;kg/ha;0,33;EUR/kg;145,64;4793
+KTBL067;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;91,00;761
+KTBL067;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,20;95
+KTBL067;11;Hagelversicherung;Direktkosten;1330,00;EUR/ha;24,54;EUR/1000 EUR;32,64;0
+KTBL067;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL067;13;Zinskosten (3 Monate);Direktkosten;180,73;EUR/ha;0,03;EUR/EUR;5,42;0
+KTBL067;14;Summe Direktkosten;Summe;;;;;728,32;16099
+KTBL067;15;Direktkostenfreie Leistung;Summe;;;;;605,02;
+KTBL067;16;Variable Maschinenkosten;Arbeitserledigung;;;;;339,98;
+KTBL067;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL067;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL067;19;Zinskosten (3 Monate);Arbeitserledigung;85,79;EUR/ha;0,03;EUR/EUR;2,57;
+KTBL067;20;Summe variable Kosten;Summe;;;;;1074,07;
+KTBL067;21;Deckungsbeitrag;Summe;;;;;259,27;
+KTBL067;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;331,77;
+KTBL067;23;Fixe Lohnkosten;Arbeitserledigung;3,87;AKh/ha;26,00;EUR/AKh;100,68;
+KTBL067;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1506,52;
+KTBL067;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-173,18;
+KTBL067;26;Arbeitserledigungskosten;Summe;;;;;778,20;
+KTBL068;1;Sonnenblumen;Leistung;3,26;t/ha;409,00;EUR/t;1333,34;
+KTBL068;2;NEL 9,87 MJ/kg;Leistung;32,18;GJ/ha;;;;
+KTBL068;3;ME 16,25 MJ/kg;Leistung;52,98;GJ/ha;;;;
+KTBL068;4;Summe Leistung;Summe;;;;;1333,34;
+KTBL068;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL068;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;400,00;kg/ha;0,35;EUR/kg;138,40;9706
+KTBL068;7;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;440,00;kg/ha;0,33;EUR/kg;145,64;4793
+KTBL068;8;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;103,00;952
+KTBL068;9;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;48,20;95
+KTBL068;10;Hagelversicherung;Direktkosten;1330,00;EUR/ha;24,54;EUR/1000 EUR;32,64;0
+KTBL068;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL068;12;Zinskosten (3 Monate);Direktkosten;176,38;EUR/ha;0,03;EUR/EUR;5,29;0
+KTBL068;13;Summe Direktkosten;Summe;;;;;710,79;15817
+KTBL068;14;Direktkostenfreie Leistung;Summe;;;;;622,55;
+KTBL068;15;Variable Maschinenkosten;Arbeitserledigung;;;;;379,02;
+KTBL068;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL068;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL068;18;Zinskosten (3 Monate);Arbeitserledigung;95,55;EUR/ha;0,03;EUR/EUR;2,86;
+KTBL068;19;Summe variable Kosten;Summe;;;;;1095,87;
+KTBL068;20;Deckungsbeitrag;Summe;;;;;237,47;
+KTBL068;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;340,90;
+KTBL068;22;Fixe Lohnkosten;Arbeitserledigung;4,00;AKh/ha;26,00;EUR/AKh;104,06;
+KTBL068;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1540,83;
+KTBL068;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-207,49;
+KTBL068;25;Arbeitserledigungskosten;Summe;;;;;830,04;
+KTBL069;1;Sonnenblumen;Leistung;2,44;t/ha;409,00;EUR/t;997,96;
+KTBL069;2;NEL 9,87 MJ/kg;Leistung;24,08;GJ/ha;;;;
+KTBL069;3;ME 16,25 MJ/kg;Leistung;39,65;GJ/ha;;;;
+KTBL069;4;Summe Leistung;Summe;;;;;997,96;
+KTBL069;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL069;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL069;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL069;8;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;320,00;kg/ha;0,33;EUR/kg;105,92;3486
+KTBL069;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;91,00;761
+KTBL069;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,20;95
+KTBL069;11;Hagelversicherung;Direktkosten;1000,00;EUR/ha;24,54;EUR/1000 EUR;24,54;0
+KTBL069;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL069;13;Zinskosten (3 Monate);Direktkosten;161,85;EUR/ha;0,03;EUR/EUR;4,86;0
+KTBL069;14;Summe Direktkosten;Summe;;;;;652,26;12851
+KTBL069;15;Direktkostenfreie Leistung;Summe;;;;;345,70;
+KTBL069;16;Variable Maschinenkosten;Arbeitserledigung;;;;;276,13;
+KTBL069;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL069;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL069;19;Zinskosten (3 Monate);Arbeitserledigung;69,83;EUR/ha;0,03;EUR/EUR;2,09;
+KTBL069;20;Summe variable Kosten;Summe;;;;;933,68;
+KTBL069;21;Deckungsbeitrag;Summe;;;;;64,28;
+KTBL069;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;286,26;
+KTBL069;23;Fixe Lohnkosten;Arbeitserledigung;3,46;AKh/ha;26,00;EUR/AKh;89,94;
+KTBL069;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1309,88;
+KTBL069;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-311,92;
+KTBL069;26;Arbeitserledigungskosten;Summe;;;;;657,62;
+KTBL070;1;Sonnenblumen;Leistung;2,44;t/ha;409,00;EUR/t;997,96;
+KTBL070;2;NEL 9,87 MJ/kg;Leistung;24,08;GJ/ha;;;;
+KTBL070;3;ME 16,25 MJ/kg;Leistung;39,65;GJ/ha;;;;
+KTBL070;4;Summe Leistung;Summe;;;;;997,96;
+KTBL070;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL070;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL070;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL070;8;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;320,00;kg/ha;0,33;EUR/kg;105,92;3486
+KTBL070;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;91,00;761
+KTBL070;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,20;95
+KTBL070;11;Hagelversicherung;Direktkosten;1000,00;EUR/ha;24,54;EUR/1000 EUR;24,54;0
+KTBL070;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL070;13;Zinskosten (3 Monate);Direktkosten;161,85;EUR/ha;0,03;EUR/EUR;4,86;0
+KTBL070;14;Summe Direktkosten;Summe;;;;;652,26;12851
+KTBL070;15;Direktkostenfreie Leistung;Summe;;;;;345,70;
+KTBL070;16;Variable Maschinenkosten;Arbeitserledigung;;;;;294,90;
+KTBL070;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL070;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL070;19;Zinskosten (3 Monate);Arbeitserledigung;74,52;EUR/ha;0,03;EUR/EUR;2,23;
+KTBL070;20;Summe variable Kosten;Summe;;;;;952,59;
+KTBL070;21;Deckungsbeitrag;Summe;;;;;45,37;
+KTBL070;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;296,96;
+KTBL070;23;Fixe Lohnkosten;Arbeitserledigung;3,71;AKh/ha;26,00;EUR/AKh;96,44;
+KTBL070;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1345,99;
+KTBL070;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-348,03;
+KTBL070;26;Arbeitserledigungskosten;Summe;;;;;693,73;
+KTBL071;1;Sonnenblumen;Leistung;2,44;t/ha;409,00;EUR/t;997,96;
+KTBL071;2;NEL 9,87 MJ/kg;Leistung;24,08;GJ/ha;;;;
+KTBL071;3;ME 16,25 MJ/kg;Leistung;39,65;GJ/ha;;;;
+KTBL071;4;Summe Leistung;Summe;;;;;997,96;
+KTBL071;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL071;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;320,00;kg/ha;0,35;EUR/kg;110,72;7765
+KTBL071;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL071;8;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;320,00;kg/ha;0,33;EUR/kg;105,92;3486
+KTBL071;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;91,00;761
+KTBL071;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;32,20;95
+KTBL071;11;Hagelversicherung;Direktkosten;1000,00;EUR/ha;24,54;EUR/1000 EUR;24,54;0
+KTBL071;12;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL071;13;Zinskosten (3 Monate);Direktkosten;161,85;EUR/ha;0,03;EUR/EUR;4,86;0
+KTBL071;14;Summe Direktkosten;Summe;;;;;652,26;12851
+KTBL071;15;Direktkostenfreie Leistung;Summe;;;;;345,70;
+KTBL071;16;Variable Maschinenkosten;Arbeitserledigung;;;;;333,94;
+KTBL071;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL071;18;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL071;19;Zinskosten (3 Monate);Arbeitserledigung;84,28;EUR/ha;0,03;EUR/EUR;2,53;
+KTBL071;20;Summe variable Kosten;Summe;;;;;991,93;
+KTBL071;21;Deckungsbeitrag;Summe;;;;;6,03;
+KTBL071;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;306,09;
+KTBL071;23;Fixe Lohnkosten;Arbeitserledigung;3,84;AKh/ha;26,00;EUR/AKh;99,82;
+KTBL071;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1397,84;
+KTBL071;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-399,88;
+KTBL071;26;Arbeitserledigungskosten;Summe;;;;;745,58;
+KTBL072;1;Sonnenblumen;Leistung;1,82;t/ha;409,00;EUR/t;744,38;
+KTBL072;2;NEL 9,87 MJ/kg;Leistung;17,96;GJ/ha;;;;
+KTBL072;3;ME 16,25 MJ/kg;Leistung;29,58;GJ/ha;;;;
+KTBL072;4;Summe Leistung;Summe;;;;;744,38;
+KTBL072;5;Sonnenblumen, Hybrid-Saatgut;Direktkosten;1,00;U/ha;237,00;EUR/U;237,00;269
+KTBL072;6;Kalkammonsalpeter (27 % N), lose;Direktkosten;220,00;kg/ha;0,35;EUR/kg;76,12;5338
+KTBL072;7;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL072;8;PK-Duenger (12 % P2O5, 24 % K2O), lose;Direktkosten;240,00;kg/ha;0,33;EUR/kg;79,44;2615
+KTBL072;9;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;80,00;571
+KTBL072;10;Hagelversicherung;Direktkosten;740,00;EUR/ha;24,54;EUR/1000 EUR;18,16;0
+KTBL072;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL072;12;Zinskosten (3 Monate);Direktkosten;134,19;EUR/ha;0,03;EUR/EUR;4,03;0
+KTBL072;13;Summe Direktkosten;Summe;;;;;540,77;9267
+KTBL072;14;Direktkostenfreie Leistung;Summe;;;;;203,61;
+KTBL072;15;Variable Maschinenkosten;Arbeitserledigung;;;;;249,94;
+KTBL072;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL072;17;Dienstleistungen;Arbeitserledigung;;;;;3,20;
+KTBL072;18;Zinskosten (3 Monate);Arbeitserledigung;63,29;EUR/ha;0,03;EUR/EUR;1,89;
+KTBL072;19;Summe variable Kosten;Summe;;;;;795,80;
+KTBL072;20;Deckungsbeitrag;Summe;;;;;-51,42;
+KTBL072;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;262,43;
+KTBL072;22;Fixe Lohnkosten;Arbeitserledigung;3,57;AKh/ha;26,00;EUR/AKh;92,72;
+KTBL072;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1150,96;
+KTBL072;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-406,58;
+KTBL072;25;Arbeitserledigungskosten;Summe;;;;;610,19;
+KTBL073;1;Futtererbsen;Leistung;3,94;t/ha;253,00;EUR/t;996,82;
+KTBL073;2;ME 13,32 MJ/kg;Leistung;52,48;GJ/ha;;;;
+KTBL073;3;Summe Leistung;Summe;;;;;996,82;
+KTBL073;4;Futtererbsen, Z-Saatgut;Direktkosten;200,00;kg/ha;0,67;EUR/kg;134,40;4206
+KTBL073;5;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL073;6;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;340,00;kg/ha;0,32;EUR/kg;107,44;2686
+KTBL073;7;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;114,00;952
+KTBL073;8;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;28,10;95
+KTBL073;9;Hagelversicherung;Direktkosten;1000,00;EUR/ha;17,00;EUR/1000 EUR;17,00;0
+KTBL073;10;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL073;11;Zinskosten (3 Monate);Direktkosten;111,90;EUR/ha;0,03;EUR/EUR;3,36;0
+KTBL073;12;Summe Direktkosten;Summe;;;;;450,94;8415
+KTBL073;13;Direktkostenfreie Leistung;Summe;;;;;545,88;
+KTBL073;14;Variable Maschinenkosten;Arbeitserledigung;;;;;198,07;
+KTBL073;15;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL073;16;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL073;17;Zinskosten (3 Monate);Arbeitserledigung;49,82;EUR/ha;0,03;EUR/EUR;1,49;
+KTBL073;18;Summe variable Kosten;Summe;;;;;651,70;
+KTBL073;19;Deckungsbeitrag;Summe;;;;;345,12;
+KTBL073;20;Fixe Maschinenkosten;Arbeitserledigung;;;;;233,82;
+KTBL073;21;Fixe Lohnkosten;Arbeitserledigung;3,48;AKh/ha;26,00;EUR/AKh;90,53;
+KTBL073;22;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;976,05;
+KTBL073;23;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;20,77;
+KTBL073;24;Arbeitserledigungskosten;Summe;;;;;525,11;
+KTBL074;1;Futtererbsen;Leistung;3,45;t/ha;253,00;EUR/t;872,85;
+KTBL074;2;ME 13,32 MJ/kg;Leistung;45,95;GJ/ha;;;;
+KTBL074;3;Summe Leistung;Summe;;;;;872,85;
+KTBL074;4;Futtererbsen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,53;EUR/kg;53,00;500
+KTBL074;5;Futtererbsen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,67;EUR/kg;67,20;2103
+KTBL074;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL074;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;300,00;kg/ha;0,32;EUR/kg;94,80;2370
+KTBL074;8;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;106,00;761
+KTBL074;9;Hagelversicherung;Direktkosten;870,00;EUR/ha;17,00;EUR/1000 EUR;14,79;0
+KTBL074;10;Nachbaugebuehr Futtererbsen;Direktkosten;0,10;t/ha;53,40;EUR/t;5,34;0
+KTBL074;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL074;12;Zinskosten (3 Monate);Direktkosten;96,79;EUR/ha;0,03;EUR/EUR;2,90;0
+KTBL074;13;Summe Direktkosten;Summe;;;;;390,05;6209
+KTBL074;14;Direktkostenfreie Leistung;Summe;;;;;482,80;
+KTBL074;15;Variable Maschinenkosten;Arbeitserledigung;;;;;151,58;
+KTBL074;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL074;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL074;18;Zinskosten (3 Monate);Arbeitserledigung;38,20;EUR/ha;0,03;EUR/EUR;1,14;
+KTBL074;19;Summe variable Kosten;Summe;;;;;543,97;
+KTBL074;20;Deckungsbeitrag;Summe;;;;;328,88;
+KTBL074;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;191,56;
+KTBL074;22;Fixe Lohnkosten;Arbeitserledigung;2,58;AKh/ha;26,00;EUR/AKh;67,13;
+KTBL074;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;802,66;
+KTBL074;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;70,19;
+KTBL074;25;Arbeitserledigungskosten;Summe;;;;;412,61;
+KTBL075;1;Futtererbsen;Leistung;3,45;t/ha;253,00;EUR/t;872,85;
+KTBL075;2;ME 13,32 MJ/kg;Leistung;45,95;GJ/ha;;;;
+KTBL075;3;Summe Leistung;Summe;;;;;872,85;
+KTBL075;4;Futtererbsen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,53;EUR/kg;53,00;500
+KTBL075;5;Futtererbsen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,67;EUR/kg;67,20;2103
+KTBL075;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL075;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;300,00;kg/ha;0,32;EUR/kg;94,80;2370
+KTBL075;8;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;106,00;761
+KTBL075;9;Hagelversicherung;Direktkosten;870,00;EUR/ha;17,00;EUR/1000 EUR;14,79;0
+KTBL075;10;Nachbaugebuehr Futtererbsen;Direktkosten;0,10;t/ha;53,40;EUR/t;5,34;0
+KTBL075;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL075;12;Zinskosten (3 Monate);Direktkosten;96,79;EUR/ha;0,03;EUR/EUR;2,90;0
+KTBL075;13;Summe Direktkosten;Summe;;;;;390,05;6209
+KTBL075;14;Direktkostenfreie Leistung;Summe;;;;;482,80;
+KTBL075;15;Variable Maschinenkosten;Arbeitserledigung;;;;;172,39;
+KTBL075;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL075;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL075;18;Zinskosten (3 Monate);Arbeitserledigung;43,40;EUR/ha;0,03;EUR/EUR;1,30;
+KTBL075;19;Summe variable Kosten;Summe;;;;;564,94;
+KTBL075;20;Deckungsbeitrag;Summe;;;;;307,91;
+KTBL075;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;206,08;
+KTBL075;22;Fixe Lohnkosten;Arbeitserledigung;3,07;AKh/ha;26,00;EUR/AKh;79,87;
+KTBL075;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;850,89;
+KTBL075;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;21,96;
+KTBL075;25;Arbeitserledigungskosten;Summe;;;;;460,84;
+KTBL076;1;Futtererbsen;Leistung;3,45;t/ha;253,00;EUR/t;872,85;
+KTBL076;2;ME 13,32 MJ/kg;Leistung;45,95;GJ/ha;;;;
+KTBL076;3;Summe Leistung;Summe;;;;;872,85;
+KTBL076;4;Futtererbsen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,53;EUR/kg;53,00;500
+KTBL076;5;Futtererbsen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,67;EUR/kg;67,20;2103
+KTBL076;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL076;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;300,00;kg/ha;0,32;EUR/kg;94,80;2370
+KTBL076;8;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;106,00;761
+KTBL076;9;Hagelversicherung;Direktkosten;870,00;EUR/ha;17,00;EUR/1000 EUR;14,79;0
+KTBL076;10;Nachbaugebuehr Futtererbsen;Direktkosten;0,10;t/ha;53,40;EUR/t;5,34;0
+KTBL076;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL076;12;Zinskosten (3 Monate);Direktkosten;96,79;EUR/ha;0,03;EUR/EUR;2,90;0
+KTBL076;13;Summe Direktkosten;Summe;;;;;390,05;6209
+KTBL076;14;Direktkostenfreie Leistung;Summe;;;;;482,80;
+KTBL076;15;Variable Maschinenkosten;Arbeitserledigung;;;;;213,84;
+KTBL076;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL076;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL076;18;Zinskosten (3 Monate);Arbeitserledigung;53,76;EUR/ha;0,03;EUR/EUR;1,62;
+KTBL076;19;Summe variable Kosten;Summe;;;;;606,71;
+KTBL076;20;Deckungsbeitrag;Summe;;;;;266,14;
+KTBL076;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;215,88;
+KTBL076;22;Fixe Lohnkosten;Arbeitserledigung;3,02;AKh/ha;26,00;EUR/AKh;78,57;
+KTBL076;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;901,16;
+KTBL076;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-28,31;
+KTBL076;25;Arbeitserledigungskosten;Summe;;;;;511,11;
+KTBL077;1;Futtererbsen;Leistung;2,47;t/ha;253,00;EUR/t;624,91;
+KTBL077;2;ME 13,32 MJ/kg;Leistung;32,90;GJ/ha;;;;
+KTBL077;3;Summe Leistung;Summe;;;;;624,91;
+KTBL077;4;Futtererbsen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,53;EUR/kg;53,00;500
+KTBL077;5;Futtererbsen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,67;EUR/kg;67,20;2103
+KTBL077;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL077;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;200,00;kg/ha;0,32;EUR/kg;63,20;1580
+KTBL077;8;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;98,00;761
+KTBL077;9;Hagelversicherung;Direktkosten;620,00;EUR/ha;17,00;EUR/1000 EUR;10,54;0
+KTBL077;10;Nachbaugebuehr Futtererbsen;Direktkosten;0,10;t/ha;53,40;EUR/t;5,34;0
+KTBL077;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL077;12;Zinskosten (3 Monate);Direktkosten;85,83;EUR/ha;0,03;EUR/EUR;2,57;0
+KTBL077;13;Summe Direktkosten;Summe;;;;;345,87;5419
+KTBL077;14;Direktkostenfreie Leistung;Summe;;;;;279,04;
+KTBL077;15;Variable Maschinenkosten;Arbeitserledigung;;;;;154,46;
+KTBL077;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL077;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL077;18;Zinskosten (3 Monate);Arbeitserledigung;38,91;EUR/ha;0,03;EUR/EUR;1,17;
+KTBL077;19;Summe variable Kosten;Summe;;;;;502,70;
+KTBL077;20;Deckungsbeitrag;Summe;;;;;122,21;
+KTBL077;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;192,49;
+KTBL077;22;Fixe Lohnkosten;Arbeitserledigung;2,67;AKh/ha;26,00;EUR/AKh;69,46;
+KTBL077;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;764,65;
+KTBL077;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-139,74;
+KTBL077;25;Arbeitserledigungskosten;Summe;;;;;418,78;
+KTBL078;1;Futtererbsen;Leistung;2,47;t/ha;253,00;EUR/t;624,91;
+KTBL078;2;ME 13,32 MJ/kg;Leistung;32,90;GJ/ha;;;;
+KTBL078;3;Summe Leistung;Summe;;;;;624,91;
+KTBL078;4;Futtererbsen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,53;EUR/kg;53,00;500
+KTBL078;5;Futtererbsen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,67;EUR/kg;67,20;2103
+KTBL078;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL078;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;200,00;kg/ha;0,32;EUR/kg;63,20;1580
+KTBL078;8;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;98,00;761
+KTBL078;9;Hagelversicherung;Direktkosten;620,00;EUR/ha;17,00;EUR/1000 EUR;10,54;0
+KTBL078;10;Nachbaugebuehr Futtererbsen;Direktkosten;0,10;t/ha;53,40;EUR/t;5,34;0
+KTBL078;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL078;12;Zinskosten (3 Monate);Direktkosten;85,83;EUR/ha;0,03;EUR/EUR;2,57;0
+KTBL078;13;Summe Direktkosten;Summe;;;;;345,87;5419
+KTBL078;14;Direktkostenfreie Leistung;Summe;;;;;279,04;
+KTBL078;15;Variable Maschinenkosten;Arbeitserledigung;;;;;176,60;
+KTBL078;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL078;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL078;18;Zinskosten (3 Monate);Arbeitserledigung;44,45;EUR/ha;0,03;EUR/EUR;1,33;
+KTBL078;19;Summe variable Kosten;Summe;;;;;525,00;
+KTBL078;20;Deckungsbeitrag;Summe;;;;;99,91;
+KTBL078;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;207,43;
+KTBL078;22;Fixe Lohnkosten;Arbeitserledigung;3,19;AKh/ha;26,00;EUR/AKh;82,98;
+KTBL078;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;815,41;
+KTBL078;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-190,50;
+KTBL078;25;Arbeitserledigungskosten;Summe;;;;;469,54;
+KTBL079;1;Ackerbohnen;Leistung;4,93;t/ha;244,00;EUR/t;1202,92;
+KTBL079;2;ME 12,38 MJ/kg;Leistung;61,03;GJ/ha;;;;
+KTBL079;3;Summe Leistung;Summe;;;;;1202,92;
+KTBL079;4;Ackerbohnen, Z-Saatgut;Direktkosten;200,00;kg/ha;0,70;EUR/kg;139,20;4240
+KTBL079;5;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL079;6;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;400,00;kg/ha;0,32;EUR/kg;126,40;3159
+KTBL079;7;Fungizid, Intensitaetsstufe 3;Direktkosten;;;;;28,00;381
+KTBL079;8;Herbizid, Intensitaetsstufe 3;Direktkosten;;;;;114,00;952
+KTBL079;9;Insektizid, Intensitaetsstufe 3;Direktkosten;;;;;28,10;133
+KTBL079;10;Hagelversicherung;Direktkosten;1200,00;EUR/ha;17,00;EUR/1000 EUR;20,40;0
+KTBL079;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL079;12;Zinskosten (3 Monate);Direktkosten;125,69;EUR/ha;0,03;EUR/EUR;3,77;0
+KTBL079;13;Summe Direktkosten;Summe;;;;;506,51;9342
+KTBL079;14;Direktkostenfreie Leistung;Summe;;;;;696,41;
+KTBL079;15;Variable Maschinenkosten;Arbeitserledigung;;;;;209,04;
+KTBL079;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL079;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL079;18;Zinskosten (3 Monate);Arbeitserledigung;52,56;EUR/ha;0,03;EUR/EUR;1,58;
+KTBL079;19;Summe variable Kosten;Summe;;;;;718,33;
+KTBL079;20;Deckungsbeitrag;Summe;;;;;484,59;
+KTBL079;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;250,42;
+KTBL079;22;Fixe Lohnkosten;Arbeitserledigung;3,65;AKh/ha;26,00;EUR/AKh;94,97;
+KTBL079;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1063,71;
+KTBL079;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;139,21;
+KTBL079;25;Arbeitserledigungskosten;Summe;;;;;557,20;
+KTBL080;1;Ackerbohnen;Leistung;3,94;t/ha;244,00;EUR/t;961,36;
+KTBL080;2;ME 12,38 MJ/kg;Leistung;48,78;GJ/ha;;;;
+KTBL080;3;Summe Leistung;Summe;;;;;961,36;
+KTBL080;4;Ackerbohnen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,23;EUR/kg;22,50;500
+KTBL080;5;Ackerbohnen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,70;EUR/kg;69,60;2120
+KTBL080;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL080;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;360,00;kg/ha;0,32;EUR/kg;113,76;2843
+KTBL080;8;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;17,50;381
+KTBL080;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;106,00;761
+KTBL080;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;11,30;95
+KTBL080;11;Hagelversicherung;Direktkosten;960,00;EUR/ha;17,00;EUR/1000 EUR;16,32;0
+KTBL080;12;Nachbaugebuehr Ackerbohnen;Direktkosten;0,10;t/ha;52,70;EUR/t;5,27;0
+KTBL080;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL080;14;Zinskosten (3 Monate);Direktkosten;102,22;EUR/ha;0,03;EUR/EUR;3,07;0
+KTBL080;15;Summe Direktkosten;Summe;;;;;411,96;7178
+KTBL080;16;Direktkostenfreie Leistung;Summe;;;;;549,40;
+KTBL080;17;Variable Maschinenkosten;Arbeitserledigung;;;;;160,46;
+KTBL080;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL080;19;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL080;20;Zinskosten (3 Monate);Arbeitserledigung;40,41;EUR/ha;0,03;EUR/EUR;1,22;
+KTBL080;21;Summe variable Kosten;Summe;;;;;574,84;
+KTBL080;22;Deckungsbeitrag;Summe;;;;;386,52;
+KTBL080;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;201,81;
+KTBL080;24;Fixe Lohnkosten;Arbeitserledigung;2,78;AKh/ha;26,00;EUR/AKh;72,33;
+KTBL080;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;848,98;
+KTBL080;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;112,38;
+KTBL080;27;Arbeitserledigungskosten;Summe;;;;;437,02;
+KTBL081;1;Ackerbohnen;Leistung;3,94;t/ha;244,00;EUR/t;961,36;
+KTBL081;2;ME 12,38 MJ/kg;Leistung;48,78;GJ/ha;;;;
+KTBL081;3;Summe Leistung;Summe;;;;;961,36;
+KTBL081;4;Ackerbohnen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,23;EUR/kg;22,50;500
+KTBL081;5;Ackerbohnen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,70;EUR/kg;69,60;2120
+KTBL081;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL081;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;360,00;kg/ha;0,32;EUR/kg;113,76;2843
+KTBL081;8;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;17,50;381
+KTBL081;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;106,00;761
+KTBL081;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;11,30;95
+KTBL081;11;Hagelversicherung;Direktkosten;960,00;EUR/ha;17,00;EUR/1000 EUR;16,32;0
+KTBL081;12;Nachbaugebuehr Ackerbohnen;Direktkosten;0,10;t/ha;52,70;EUR/t;5,27;0
+KTBL081;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL081;14;Zinskosten (3 Monate);Direktkosten;102,22;EUR/ha;0,03;EUR/EUR;3,07;0
+KTBL081;15;Summe Direktkosten;Summe;;;;;411,96;7178
+KTBL081;16;Direktkostenfreie Leistung;Summe;;;;;549,40;
+KTBL081;17;Variable Maschinenkosten;Arbeitserledigung;;;;;181,27;
+KTBL081;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL081;19;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL081;20;Zinskosten (3 Monate);Arbeitserledigung;45,62;EUR/ha;0,03;EUR/EUR;1,37;
+KTBL081;21;Summe variable Kosten;Summe;;;;;595,80;
+KTBL081;22;Deckungsbeitrag;Summe;;;;;365,56;
+KTBL081;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;216,33;
+KTBL081;24;Fixe Lohnkosten;Arbeitserledigung;3,27;AKh/ha;26,00;EUR/AKh;85,07;
+KTBL081;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;897,20;
+KTBL081;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;64,16;
+KTBL081;27;Arbeitserledigungskosten;Summe;;;;;485,24;
+KTBL082;1;Ackerbohnen;Leistung;3,94;t/ha;244,00;EUR/t;961,36;
+KTBL082;2;ME 12,38 MJ/kg;Leistung;48,78;GJ/ha;;;;
+KTBL082;3;Summe Leistung;Summe;;;;;961,36;
+KTBL082;4;Ackerbohnen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,23;EUR/kg;22,50;500
+KTBL082;5;Ackerbohnen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,70;EUR/kg;69,60;2120
+KTBL082;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL082;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;360,00;kg/ha;0,32;EUR/kg;113,76;2843
+KTBL082;8;Fungizid, Intensitaetsstufe 2;Direktkosten;;;;;17,50;381
+KTBL082;9;Herbizid, Intensitaetsstufe 2;Direktkosten;;;;;106,00;761
+KTBL082;10;Insektizid, Intensitaetsstufe 2;Direktkosten;;;;;11,30;95
+KTBL082;11;Hagelversicherung;Direktkosten;960,00;EUR/ha;17,00;EUR/1000 EUR;16,32;0
+KTBL082;12;Nachbaugebuehr Ackerbohnen;Direktkosten;0,10;t/ha;52,70;EUR/t;5,27;0
+KTBL082;13;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,60;m3/ha;2,06;EUR/m3;1,24;4
+KTBL082;14;Zinskosten (3 Monate);Direktkosten;102,22;EUR/ha;0,03;EUR/EUR;3,07;0
+KTBL082;15;Summe Direktkosten;Summe;;;;;411,96;7178
+KTBL082;16;Direktkostenfreie Leistung;Summe;;;;;549,40;
+KTBL082;17;Variable Maschinenkosten;Arbeitserledigung;;;;;222,72;
+KTBL082;18;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL082;19;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL082;20;Zinskosten (3 Monate);Arbeitserledigung;55,98;EUR/ha;0,03;EUR/EUR;1,68;
+KTBL082;21;Summe variable Kosten;Summe;;;;;637,56;
+KTBL082;22;Deckungsbeitrag;Summe;;;;;323,80;
+KTBL082;23;Fixe Maschinenkosten;Arbeitserledigung;;;;;226,13;
+KTBL082;24;Fixe Lohnkosten;Arbeitserledigung;3,22;AKh/ha;26,00;EUR/AKh;83,77;
+KTBL082;25;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;947,46;
+KTBL082;26;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;13,90;
+KTBL082;27;Arbeitserledigungskosten;Summe;;;;;535,50;
+KTBL083;1;Ackerbohnen;Leistung;2,96;t/ha;244,00;EUR/t;722,24;
+KTBL083;2;ME 12,38 MJ/kg;Leistung;36,64;GJ/ha;;;;
+KTBL083;3;Summe Leistung;Summe;;;;;722,24;
+KTBL083;4;Ackerbohnen, Nachbau-Saatgut;Direktkosten;100,00;kg/ha;0,23;EUR/kg;22,50;500
+KTBL083;5;Ackerbohnen, Z-Saatgut;Direktkosten;100,00;kg/ha;0,70;EUR/kg;69,60;2120
+KTBL083;6;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL083;7;PK-Duenger (16 % P2O5, 16 % K2O), lose;Direktkosten;260,00;kg/ha;0,32;EUR/kg;82,16;2054
+KTBL083;8;Herbizid, Intensitaetsstufe 1;Direktkosten;;;;;98,00;761
+KTBL083;9;Hagelversicherung;Direktkosten;720,00;EUR/ha;17,00;EUR/1000 EUR;12,24;0
+KTBL083;10;Nachbaugebuehr Ackerbohnen;Direktkosten;0,10;t/ha;52,70;EUR/t;5,27;0
+KTBL083;11;Wasser, oeffentliches Trinkwassernetz ohne Abwassergebuehr;Direktkosten;0,30;m3/ha;2,06;EUR/m3;0,62;2
+KTBL083;12;Zinskosten (3 Monate);Direktkosten;83,95;EUR/ha;0,03;EUR/EUR;2,52;0
+KTBL083;13;Summe Direktkosten;Summe;;;;;338,31;5910
+KTBL083;14;Direktkostenfreie Leistung;Summe;;;;;383,93;
+KTBL083;15;Variable Maschinenkosten;Arbeitserledigung;;;;;158,39;
+KTBL083;16;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL083;17;Dienstleistungen;Arbeitserledigung;;;;;1,20;
+KTBL083;18;Zinskosten (3 Monate);Arbeitserledigung;39,90;EUR/ha;0,03;EUR/EUR;1,20;
+KTBL083;19;Summe variable Kosten;Summe;;;;;499,10;
+KTBL083;20;Deckungsbeitrag;Summe;;;;;223,14;
+KTBL083;21;Fixe Maschinenkosten;Arbeitserledigung;;;;;195,20;
+KTBL083;22;Fixe Lohnkosten;Arbeitserledigung;2,71;AKh/ha;26,00;EUR/AKh;70,50;
+KTBL083;23;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;764,80;
+KTBL083;24;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;-42,56;
+KTBL083;25;Arbeitserledigungskosten;Summe;;;;;426,49;
+KTBL084;1;Weidelgrassilage, 1. Schnitt;Leistung;11,60;t/ha;70,30;EUR/t;815,48;
+KTBL084;2;NEL 2,06 MJ/kg;Leistung;23,90;GJ/ha;;;;
+KTBL084;3;ME 3,49 MJ/kg;Leistung;40,48;GJ/ha;;;;
+KTBL084;4;Weidelgrassilage, 2. Schnitt ff.;Leistung;35,03;t/ha;66,30;EUR/t;2322,49;
+KTBL084;5;NEL 1,94 MJ/kg;Leistung;67,96;GJ/ha;;;;
+KTBL084;6;ME 3,28 MJ/kg;Leistung;114,90;GJ/ha;;;;
+KTBL084;7;Summe Leistung;Summe;;;;;3137,97;
+KTBL084;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL084;9;Guelle, Rind;Direktkosten;82,00;m3/ha;0,00;EUR/m3;0,00;20059
+KTBL084;10;Kali-Duenger (60 % K2O), lose;Direktkosten;200,00;kg/ha;0,39;EUR/kg;78,20;954
+KTBL084;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;380,00;kg/ha;0,35;EUR/kg;131,48;9221
+KTBL084;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL084;13;Zinskosten (3 Monate);Direktkosten;79,97;EUR/ha;0,03;EUR/EUR;2,40;0
+KTBL084;14;Summe Direktkosten;Summe;;;;;322,28;31417
+KTBL084;15;Direktkostenfreie Leistung;Summe;;;;;2815,69;
+KTBL084;16;Variable Maschinenkosten;Arbeitserledigung;;;;;578,72;
+KTBL084;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL084;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL084;19;Zinskosten (3 Monate);Arbeitserledigung;145,23;EUR/ha;0,03;EUR/EUR;4,36;
+KTBL084;20;Summe variable Kosten;Summe;;;;;907,56;
+KTBL084;21;Deckungsbeitrag;Summe;;;;;2230,41;
+KTBL084;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;711,22;
+KTBL084;23;Fixe Lohnkosten;Arbeitserledigung;16,56;AKh/ha;26,00;EUR/AKh;430,58;
+KTBL084;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;2049,36;
+KTBL084;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;1088,61;
+KTBL084;26;Arbeitserledigungskosten;Summe;;;;;1727,08;
+KTBL085;1;Weidelgrassilage, 1. Schnitt;Leistung;10,95;t/ha;70,30;EUR/t;769,79;
+KTBL085;2;NEL 2,06 MJ/kg;Leistung;22,56;GJ/ha;;;;
+KTBL085;3;ME 3,49 MJ/kg;Leistung;38,22;GJ/ha;;;;
+KTBL085;4;Weidelgrassilage, 2. Schnitt ff.;Leistung;30,65;t/ha;66,30;EUR/t;2032,10;
+KTBL085;5;NEL 1,94 MJ/kg;Leistung;59,46;GJ/ha;;;;
+KTBL085;6;ME 3,28 MJ/kg;Leistung;100,53;GJ/ha;;;;
+KTBL085;7;Summe Leistung;Summe;;;;;2801,89;
+KTBL085;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL085;9;Guelle, Rind;Direktkosten;67,00;m3/ha;0,00;EUR/m3;0,00;16390
+KTBL085;10;Kali-Duenger (60 % K2O), lose;Direktkosten;200,00;kg/ha;0,39;EUR/kg;78,20;954
+KTBL085;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;440,00;kg/ha;0,35;EUR/kg;152,24;10676
+KTBL085;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL085;13;Zinskosten (3 Monate);Direktkosten;85,16;EUR/ha;0,03;EUR/EUR;2,55;0
+KTBL085;14;Summe Direktkosten;Summe;;;;;343,19;29204
+KTBL085;15;Direktkostenfreie Leistung;Summe;;;;;2458,70;
+KTBL085;16;Variable Maschinenkosten;Arbeitserledigung;;;;;526,39;
+KTBL085;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL085;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL085;19;Zinskosten (3 Monate);Arbeitserledigung;132,15;EUR/ha;0,03;EUR/EUR;3,97;
+KTBL085;20;Summe variable Kosten;Summe;;;;;875,75;
+KTBL085;21;Deckungsbeitrag;Summe;;;;;1926,14;
+KTBL085;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;651,62;
+KTBL085;23;Fixe Lohnkosten;Arbeitserledigung;14,77;AKh/ha;26,00;EUR/AKh;384,07;
+KTBL085;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1911,44;
+KTBL085;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;890,45;
+KTBL085;26;Arbeitserledigungskosten;Summe;;;;;1568,25;
+KTBL086;1;Weidelgrassilage, 1. Schnitt;Leistung;9,19;t/ha;70,30;EUR/t;646,06;
+KTBL086;2;NEL 2,06 MJ/kg;Leistung;18,93;GJ/ha;;;;
+KTBL086;3;ME 3,49 MJ/kg;Leistung;32,07;GJ/ha;;;;
+KTBL086;4;Weidelgrassilage, 2. Schnitt ff.;Leistung;27,79;t/ha;66,30;EUR/t;1842,48;
+KTBL086;5;NEL 1,94 MJ/kg;Leistung;53,91;GJ/ha;;;;
+KTBL086;6;ME 3,28 MJ/kg;Leistung;91,15;GJ/ha;;;;
+KTBL086;7;Summe Leistung;Summe;;;;;2488,54;
+KTBL086;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL086;9;Guelle, Rind;Direktkosten;60,00;m3/ha;0,00;EUR/m3;0,00;14678
+KTBL086;10;Kali-Duenger (60 % K2O), lose;Direktkosten;200,00;kg/ha;0,39;EUR/kg;78,20;954
+KTBL086;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;360,00;kg/ha;0,35;EUR/kg;124,56;8735
+KTBL086;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL086;13;Zinskosten (3 Monate);Direktkosten;78,24;EUR/ha;0,03;EUR/EUR;2,35;0
+KTBL086;14;Summe Direktkosten;Summe;;;;;315,31;25550
+KTBL086;15;Direktkostenfreie Leistung;Summe;;;;;2173,23;
+KTBL086;16;Variable Maschinenkosten;Arbeitserledigung;;;;;493,42;
+KTBL086;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL086;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL086;19;Zinskosten (3 Monate);Arbeitserledigung;123,90;EUR/ha;0,03;EUR/EUR;3,72;
+KTBL086;20;Summe variable Kosten;Summe;;;;;814,65;
+KTBL086;21;Deckungsbeitrag;Summe;;;;;1673,89;
+KTBL086;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;602,16;
+KTBL086;23;Fixe Lohnkosten;Arbeitserledigung;13,71;AKh/ha;26,00;EUR/AKh;356,41;
+KTBL086;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1773,22;
+KTBL086;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;715,32;
+KTBL086;26;Arbeitserledigungskosten;Summe;;;;;1457,91;
+KTBL087;1;Bodenheu, grasbetont, 1. Schnitt, Mitte bis Ende Bluete;Leistung;6,83;t/ha;156,00;EUR/t;1065,48;
+KTBL087;2;NEL 4,58 MJ/kg;Leistung;31,28;GJ/ha;;;;
+KTBL087;3;ME 7,83 MJ/kg;Leistung;53,48;GJ/ha;;;;
+KTBL087;4;Bodenheu, grasbetont, 2. Schnitt ff.;Leistung;6,78;t/ha;155,00;EUR/t;1050,90;
+KTBL087;5;NEL 4,54 MJ/kg;Leistung;30,78;GJ/ha;;;;
+KTBL087;6;ME 7,78 MJ/kg;Leistung;52,75;GJ/ha;;;;
+KTBL087;7;Summe Leistung;Summe;;;;;2116,38;
+KTBL087;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL087;9;Guelle, Rind;Direktkosten;42,00;m3/ha;0,00;EUR/m3;0,00;10274
+KTBL087;10;Kali-Duenger (60 % K2O), lose;Direktkosten;200,00;kg/ha;0,39;EUR/kg;78,20;954
+KTBL087;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;430,00;kg/ha;0,35;EUR/kg;148,78;10434
+KTBL087;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL087;13;Zinskosten (3 Monate);Direktkosten;84,30;EUR/ha;0,03;EUR/EUR;2,53;0
+KTBL087;14;Summe Direktkosten;Summe;;;;;339,71;22845
+KTBL087;15;Direktkostenfreie Leistung;Summe;;;;;1776,67;
+KTBL087;16;Variable Maschinenkosten;Arbeitserledigung;;;;;404,50;
+KTBL087;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL087;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL087;19;Zinskosten (3 Monate);Arbeitserledigung;101,67;EUR/ha;0,03;EUR/EUR;3,05;
+KTBL087;20;Summe variable Kosten;Summe;;;;;749,46;
+KTBL087;21;Deckungsbeitrag;Summe;;;;;1366,92;
+KTBL087;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;352,99;
+KTBL087;23;Fixe Lohnkosten;Arbeitserledigung;14,42;AKh/ha;26,00;EUR/AKh;374,92;
+KTBL087;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1477,37;
+KTBL087;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;639,01;
+KTBL087;26;Arbeitserledigungskosten;Summe;;;;;1137,66;
+KTBL088;1;Bodenheu, grasbetont, 1. Schnitt, Mitte bis Ende Bluete;Leistung;6,83;t/ha;156,00;EUR/t;1065,48;
+KTBL088;2;NEL 4,58 MJ/kg;Leistung;31,28;GJ/ha;;;;
+KTBL088;3;ME 7,83 MJ/kg;Leistung;53,48;GJ/ha;;;;
+KTBL088;4;Bodenheu, grasbetont, 2. Schnitt ff.;Leistung;5,20;t/ha;155,00;EUR/t;806,00;
+KTBL088;5;NEL 4,54 MJ/kg;Leistung;23,61;GJ/ha;;;;
+KTBL088;6;ME 7,78 MJ/kg;Leistung;40,46;GJ/ha;;;;
+KTBL088;7;Summe Leistung;Summe;;;;;1871,48;
+KTBL088;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL088;9;Guelle, Rind;Direktkosten;42,00;m3/ha;0,00;EUR/m3;0,00;10274
+KTBL088;10;Kali-Duenger (60 % K2O), lose;Direktkosten;160,00;kg/ha;0,39;EUR/kg;62,56;763
+KTBL088;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;340,00;kg/ha;0,35;EUR/kg;117,64;8250
+KTBL088;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL088;13;Zinskosten (3 Monate);Direktkosten;72,60;EUR/ha;0,03;EUR/EUR;2,18;0
+KTBL088;14;Summe Direktkosten;Summe;;;;;292,58;20471
+KTBL088;15;Direktkostenfreie Leistung;Summe;;;;;1578,90;
+KTBL088;16;Variable Maschinenkosten;Arbeitserledigung;;;;;389,50;
+KTBL088;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL088;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL088;19;Zinskosten (3 Monate);Arbeitserledigung;97,92;EUR/ha;0,03;EUR/EUR;2,94;
+KTBL088;20;Summe variable Kosten;Summe;;;;;687,22;
+KTBL088;21;Deckungsbeitrag;Summe;;;;;1184,26;
+KTBL088;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;335,20;
+KTBL088;23;Fixe Lohnkosten;Arbeitserledigung;13,67;AKh/ha;26,00;EUR/AKh;355,42;
+KTBL088;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1377,84;
+KTBL088;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;493,64;
+KTBL088;26;Arbeitserledigungskosten;Summe;;;;;1085,26;
+KTBL089;1;Bodenheu, grasbetont, 1. Schnitt, Mitte bis Ende Bluete;Leistung;6,83;t/ha;156,00;EUR/t;1065,48;
+KTBL089;2;NEL 4,58 MJ/kg;Leistung;31,28;GJ/ha;;;;
+KTBL089;3;ME 7,83 MJ/kg;Leistung;53,48;GJ/ha;;;;
+KTBL089;4;Bodenheu, grasbetont, 2. Schnitt ff.;Leistung;5,20;t/ha;155,00;EUR/t;806,00;
+KTBL089;5;NEL 4,54 MJ/kg;Leistung;23,61;GJ/ha;;;;
+KTBL089;6;ME 7,78 MJ/kg;Leistung;40,46;GJ/ha;;;;
+KTBL089;7;Summe Leistung;Summe;;;;;1871,48;
+KTBL089;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL089;9;Guelle, Rind;Direktkosten;42,00;m3/ha;0,00;EUR/m3;0,00;10274
+KTBL089;10;Kali-Duenger (60 % K2O), lose;Direktkosten;160,00;kg/ha;0,39;EUR/kg;62,56;763
+KTBL089;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;340,00;kg/ha;0,35;EUR/kg;117,64;8250
+KTBL089;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL089;13;Zinskosten (3 Monate);Direktkosten;72,60;EUR/ha;0,03;EUR/EUR;2,18;0
+KTBL089;14;Summe Direktkosten;Summe;;;;;292,58;20471
+KTBL089;15;Direktkostenfreie Leistung;Summe;;;;;1578,90;
+KTBL089;16;Variable Maschinenkosten;Arbeitserledigung;;;;;394,56;
+KTBL089;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL089;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL089;19;Zinskosten (3 Monate);Arbeitserledigung;99,19;EUR/ha;0,03;EUR/EUR;2,98;
+KTBL089;20;Summe variable Kosten;Summe;;;;;692,32;
+KTBL089;21;Deckungsbeitrag;Summe;;;;;1179,16;
+KTBL089;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;339,05;
+KTBL089;23;Fixe Lohnkosten;Arbeitserledigung;13,73;AKh/ha;26,00;EUR/AKh;356,98;
+KTBL089;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1388,35;
+KTBL089;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;483,13;
+KTBL089;26;Arbeitserledigungskosten;Summe;;;;;1095,77;
+KTBL090;1;Bodenheu, grasbetont, 1. Schnitt, Mitte bis Ende Bluete;Leistung;6,83;t/ha;156,00;EUR/t;1065,48;
+KTBL090;2;NEL 4,58 MJ/kg;Leistung;31,28;GJ/ha;;;;
+KTBL090;3;ME 7,83 MJ/kg;Leistung;53,48;GJ/ha;;;;
+KTBL090;4;Bodenheu, grasbetont, 2. Schnitt ff.;Leistung;5,20;t/ha;155,00;EUR/t;806,00;
+KTBL090;5;NEL 4,54 MJ/kg;Leistung;23,61;GJ/ha;;;;
+KTBL090;6;ME 7,78 MJ/kg;Leistung;40,46;GJ/ha;;;;
+KTBL090;7;Summe Leistung;Summe;;;;;1871,48;
+KTBL090;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL090;9;Guelle, Rind;Direktkosten;42,00;m3/ha;0,00;EUR/m3;0,00;10274
+KTBL090;10;Kali-Duenger (60 % K2O), lose;Direktkosten;160,00;kg/ha;0,39;EUR/kg;62,56;763
+KTBL090;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;340,00;kg/ha;0,35;EUR/kg;117,64;8250
+KTBL090;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL090;13;Zinskosten (3 Monate);Direktkosten;72,60;EUR/ha;0,03;EUR/EUR;2,18;0
+KTBL090;14;Summe Direktkosten;Summe;;;;;292,58;20471
+KTBL090;15;Direktkostenfreie Leistung;Summe;;;;;1578,90;
+KTBL090;16;Variable Maschinenkosten;Arbeitserledigung;;;;;406,84;
+KTBL090;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL090;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL090;19;Zinskosten (3 Monate);Arbeitserledigung;102,26;EUR/ha;0,03;EUR/EUR;3,07;
+KTBL090;20;Summe variable Kosten;Summe;;;;;704,69;
+KTBL090;21;Deckungsbeitrag;Summe;;;;;1166,79;
+KTBL090;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;344,32;
+KTBL090;23;Fixe Lohnkosten;Arbeitserledigung;13,84;AKh/ha;26,00;EUR/AKh;359,84;
+KTBL090;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1408,85;
+KTBL090;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;462,63;
+KTBL090;26;Arbeitserledigungskosten;Summe;;;;;1116,27;
+KTBL091;1;Bodenheu, grasbetont, 1. Schnitt, Mitte bis Ende Bluete;Leistung;5,22;t/ha;156,00;EUR/t;814,32;
+KTBL091;2;NEL 4,58 MJ/kg;Leistung;23,91;GJ/ha;;;;
+KTBL091;3;ME 7,83 MJ/kg;Leistung;40,87;GJ/ha;;;;
+KTBL091;4;Bodenheu, grasbetont, 2. Schnitt ff.;Leistung;5,20;t/ha;155,00;EUR/t;806,00;
+KTBL091;5;NEL 4,54 MJ/kg;Leistung;23,61;GJ/ha;;;;
+KTBL091;6;ME 7,78 MJ/kg;Leistung;40,46;GJ/ha;;;;
+KTBL091;7;Summe Leistung;Summe;;;;;1620,32;
+KTBL091;8;Gras, Hybrid-Saatgut;Direktkosten;20,00;kg/ha;3,24;EUR/kg;64,80;711
+KTBL091;9;Guelle, Rind;Direktkosten;37,00;m3/ha;0,00;EUR/m3;0,00;9051
+KTBL091;10;Kali-Duenger (60 % K2O), lose;Direktkosten;160,00;kg/ha;0,39;EUR/kg;62,56;763
+KTBL091;11;Kalkammonsalpeter (27 % N), lose;Direktkosten;300,00;kg/ha;0,35;EUR/kg;103,80;7279
+KTBL091;12;Kohlensaurer Kalk, lose;Direktkosten;1,00;t/ha;45,40;EUR/t;45,40;473
+KTBL091;13;Zinskosten (3 Monate);Direktkosten;69,14;EUR/ha;0,03;EUR/EUR;2,07;0
+KTBL091;14;Summe Direktkosten;Summe;;;;;278,63;18277
+KTBL091;15;Direktkostenfreie Leistung;Summe;;;;;1341,69;
+KTBL091;16;Variable Maschinenkosten;Arbeitserledigung;;;;;368,81;
+KTBL091;17;Variable Lohnkosten;Arbeitserledigung;0,00;AKh/ha;16,50;EUR/AKh;0,00;
+KTBL091;18;Dienstleistungen;Arbeitserledigung;;;;;2,20;
+KTBL091;19;Zinskosten (3 Monate);Arbeitserledigung;92,75;EUR/ha;0,03;EUR/EUR;2,79;
+KTBL091;20;Summe variable Kosten;Summe;;;;;652,43;
+KTBL091;21;Deckungsbeitrag;Summe;;;;;967,89;
+KTBL091;22;Fixe Maschinenkosten;Arbeitserledigung;;;;;313,00;
+KTBL091;23;Fixe Lohnkosten;Arbeitserledigung;12,58;AKh/ha;26,00;EUR/AKh;327,08;
+KTBL091;24;Summe Direkt- und Arbeitserledigungskosten;Summe;;;;;1292,51;
+KTBL091;25;Direkt- und arbeitserledigungskostenfreie Leistung;Summe;;;;;327,81;
+KTBL091;26;Arbeitserledigungskosten;Summe;;;;;1013,88;

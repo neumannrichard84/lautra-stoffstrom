@@ -1,0 +1,92 @@
+verfahren_id;thuenen_code;ktbl_kultur;anbausystem;ertragsniveau;schlaggroesse_ha;mechanisierung_kw;entfernung_km;wirtschaftsart;quelle_id;abfrage_datum
+KTBL001;1101;Winterweizen - Backweizen (TRZAW);nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL002;1101;Winterweizen - Backweizen (TRZAW);nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL003;1101;Winterweizen - Backweizen (TRZAW);nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL004;1101;Winterweizen - Backweizen (TRZAW);nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL005;1101;Winterweizen - Backweizen (TRZAW);nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL006;1101;Winterweizen - Backweizen (TRZAW);nichtwendend, Kreiseleggensaat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL007;1101;Wintertriticale - Futtertriticale;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL008;1101;Wintertriticale - Futtertriticale;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL009;1101;Wintertriticale - Futtertriticale;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL010;1101;Wintertriticale - Futtertriticale;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL011;1101;Wintertriticale - Futtertriticale;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL012;1102;Wintergerste - Futtergerste;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL013;1102;Wintergerste - Futtergerste;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL014;1102;Wintergerste - Futtergerste;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL015;1102;Wintergerste - Futtergerste;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL016;1102;Wintergerste - Futtergerste;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL017;1102;Wintergerste - Futtergerste;nichtwendend, Kreiseleggensaat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL018;1103;Winterroggen - Mahl- und Brotroggen;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL019;1103;Winterroggen - Mahl- und Brotroggen;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL020;1103;Winterroggen - Mahl- und Brotroggen;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL021;1103;Winterroggen - Mahl- und Brotroggen;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL022;1103;Winterroggen - Mahl- und Brotroggen;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL023;1103;Winterroggen - Mahl- und Brotroggen;nichtwendend, Kreiseleggensaat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL024;1201;Sommergerste - Braugerste;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL025;1201;Sommergerste - Braugerste;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL026;1201;Sommergerste - Braugerste;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL027;1201;Sommergerste - Braugerste;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL028;1201;Sommergerste - Braugerste;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL029;1201;Sommergerste - Braugerste;nichtwendend, Kreiseleggensaat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL030;1202;Sommerhafer - Futterhafer;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL031;1202;Sommerhafer - Futterhafer;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL032;1202;Sommerhafer - Futterhafer;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL033;1202;Sommerhafer - Futterhafer;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL034;1202;Sommerhafer - Futterhafer;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL035;1300;Mais - Koernermais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL036;1300;Mais - Koernermais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL037;1300;Mais - Koernermais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL038;1300;Mais - Koernermais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL039;1300;Mais - Koernermais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL040;1300;Mais - Koernermais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL041;1300;Mais - Silomais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL042;1300;Mais - Silomais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL043;1300;Mais - Silomais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL044;1300;Mais - Silomais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL045;1300;Mais - Silomais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL046;1300;Mais - Silomais (ZEAMX);wendend, gezogene Saatbettbereitung, Saat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL047;1401;Kartoffeln - Speisekartoffeln, spaet;nichtwendend, Kreiseleggen, Legen, Zwischenfrucht;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL048;1401;Kartoffeln - Speisekartoffeln, spaet;nichtwendend, Kreiseleggen, Legen, Zwischenfrucht;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL049;1401;Kartoffeln - Speisekartoffeln, spaet;nichtwendend, Kreiseleggen, Legen, Zwischenfrucht;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL050;1401;Kartoffeln - Staerkekartoffeln;wendend, gezogene Saatbettbereitung, Legen;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL051;1401;Kartoffeln - Staerkekartoffeln;wendend, gezogene Saatbettbereitung, Legen;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL052;1401;Kartoffeln - Staerkekartoffeln;wendend, gezogene Saatbettbereitung, Legen;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL053;1401;Kartoffeln - Staerkekartoffeln;wendend, gezogene Saatbettbereitung, Legen;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL054;1401;Kartoffeln - Staerkekartoffeln;wendend, gezogene Saatbettbereitung, Legen;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL055;1402;Zuckerrueben;nichtwendend, Kreiseleggen, Saat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL056;1402;Zuckerrueben;nichtwendend, Kreiseleggen, Saat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL057;1402;Zuckerrueben;nichtwendend, Kreiseleggen, Saat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL058;1402;Zuckerrueben;nichtwendend, Kreiseleggen, Saat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL059;1402;Zuckerrueben;nichtwendend, Kreiseleggen, Saat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL060;1501;Winterraps;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL061;1501;Winterraps;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL062;1501;Winterraps;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL063;1501;Winterraps;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL064;1501;Winterraps;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL065;1501;Winterraps;nichtwendend, Kreiseleggensaat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL066;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;hoch, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL067;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL068;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;hoch, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL069;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL070;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL071;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL072;1502;Sonnenblumen - Koernersonnenblumen;wendend, gezogene Saatbettbereitung, Saat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL073;1611;Sommererbsen - Futtererbsen;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL074;1611;Sommererbsen - Futtererbsen;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL075;1611;Sommererbsen - Futtererbsen;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL076;1611;Sommererbsen - Futtererbsen;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL077;1611;Sommererbsen - Futtererbsen;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL078;1611;Sommererbsen - Futtererbsen;nichtwendend, Kreiseleggensaat;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL079;1612;Sommerackerbohnen - Koernergewinnung;nichtwendend, Kreiseleggensaat;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL080;1612;Sommerackerbohnen - Koernergewinnung;nichtwendend, Kreiseleggensaat;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL081;1612;Sommerackerbohnen - Koernergewinnung;nichtwendend, Kreiseleggensaat;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL082;1612;Sommerackerbohnen - Koernergewinnung;nichtwendend, Kreiseleggensaat;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL083;1612;Sommerackerbohnen - Koernergewinnung;nichtwendend, Kreiseleggensaat;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL084;1602;Ackergras - Anwelksilage;Haecksler;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL085;1602;Ackergras - Anwelksilage;Haecksler;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL086;1602;Ackergras - Anwelksilage;Haecksler;niedrig, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL087;proxy_hanf;Ackergras - Bodenheu;Ladewagen;hoch, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL088;proxy_hanf;Ackergras - Bodenheu;Ladewagen;mittel, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL089;proxy_hanf;Ackergras - Bodenheu;Ladewagen;mittel, mittlerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL090;proxy_hanf;Ackergras - Bodenheu;Ladewagen;mittel, schwerer Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
+KTBL091;proxy_hanf;Ackergras - Bodenheu;Ladewagen;niedrig, leichter Boden;20;120;2;integriert;KTBL_LKR;2026-12-08
